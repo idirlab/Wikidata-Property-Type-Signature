@@ -1,0 +1,33 @@
+{
+  "pid": "P7936",
+  "property_label": "business model",
+  "tau": 0.5,
+  "n_candidates": 2352,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "video game (Q7889)",
+    "range": "business model (Q815823)",
+    "coverage": 0.9787,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "video game (Q7889)",
+      "range": "business model (Q815823)",
+      "coverage": 0.9787,
+      "depth": 0.3333
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "software development process (Q2904257)",
+      "coverage": 0.6036,
+      "depth": 0.3833
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "software version type (Q28530564)",
+      "coverage": 0.6036,
+      "depth": 0.3333
+    }
+  ]
+}

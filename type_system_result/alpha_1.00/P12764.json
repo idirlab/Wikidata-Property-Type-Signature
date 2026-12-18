@@ -1,0 +1,57 @@
+{
+  "pid": "P12764",
+  "property_label": "replaced synonym of",
+  "tau": 0.5,
+  "n_candidates": 35,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.6773,
+    "depth": 0.4396
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6773,
+      "depth": 0.4396
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9978,
+      "depth": 0.2857
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6029,
+      "depth": 0.3242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6029,
+      "depth": 0.3242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6051,
+      "depth": 0.0385
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6051,
+      "depth": 0.0385
+    }
+  ]
+}

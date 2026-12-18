@@ -1,0 +1,33 @@
+{
+  "pid": "P12949",
+  "property_label": "denomination",
+  "tau": 0.5,
+  "n_candidates": 3639,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "coin type (Q113813711)",
+    "range": "denomination (Q918448)",
+    "coverage": 0.8969,
+    "depth": 0.5619
+  },
+  "skyline": [
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "denomination (Q918448)",
+      "coverage": 0.8969,
+      "depth": 0.5619
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "denomination (Q918448)",
+      "coverage": 0.9352,
+      "depth": 0.5286
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "coin type (Q113813711)",
+      "coverage": 0.5285,
+      "depth": 0.3857
+    }
+  ]
+}

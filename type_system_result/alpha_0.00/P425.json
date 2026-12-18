@@ -1,0 +1,33 @@
+{
+  "pid": "P425",
+  "property_label": "field of this occupation",
+  "tau": 0.5,
+  "n_candidates": 73,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "occupation (Q12737077)",
+    "range": "class (Q16889133)",
+    "coverage": 0.5373,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "occupation (Q12737077)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5373,
+      "depth": 0.3
+    },
+    {
+      "domain": "profession (Q28640)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5278,
+      "depth": 0.2667
+    },
+    {
+      "domain": "profession (Q28640)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5033,
+      "depth": 0.2667
+    }
+  ]
+}

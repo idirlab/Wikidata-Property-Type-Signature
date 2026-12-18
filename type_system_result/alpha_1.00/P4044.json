@@ -1,0 +1,399 @@
+{
+  "pid": "P4044",
+  "property_label": "therapeutic area",
+  "tau": 0.5,
+  "n_candidates": 320,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "mixture (Q169336)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.8073,
+    "depth": 0.6239
+  },
+  "skyline": [
+    {
+      "domain": "mixture (Q169336)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8073,
+      "depth": 0.6239
+    },
+    {
+      "domain": "chemical substance (Q79529)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.808,
+      "depth": 0.5855
+    },
+    {
+      "domain": "mixture (Q169336)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8784,
+      "depth": 0.5128
+    },
+    {
+      "domain": "chemical substance (Q79529)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8798,
+      "depth": 0.4744
+    },
+    {
+      "domain": "mixture (Q169336)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8791,
+      "depth": 0.4017
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.83,
+      "depth": 0.4316
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8286,
+      "depth": 0.4316
+    },
+    {
+      "domain": "chemical substance (Q79529)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8805,
+      "depth": 0.3632
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8321,
+      "depth": 0.3932
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8293,
+      "depth": 0.3932
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8293,
+      "depth": 0.3932
+    },
+    {
+      "domain": "mixture (Q169336)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8805,
+      "depth": 0.3462
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9139,
+      "depth": 0.3205
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9111,
+      "depth": 0.3205
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.83,
+      "depth": 0.3547
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8293,
+      "depth": 0.3547
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9282,
+      "depth": 0.2821
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9239,
+      "depth": 0.2821
+    },
+    {
+      "domain": "chemical substance (Q79529)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8819,
+      "depth": 0.3077
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9168,
+      "depth": 0.2821
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9154,
+      "depth": 0.2821
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8336,
+      "depth": 0.3162
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8307,
+      "depth": 0.3162
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8307,
+      "depth": 0.3162
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9289,
+      "depth": 0.2436
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9275,
+      "depth": 0.2436
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9161,
+      "depth": 0.2436
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8947,
+      "depth": 0.2436
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8343,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9331,
+      "depth": 0.2051
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9289,
+      "depth": 0.2051
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9253,
+      "depth": 0.2051
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9253,
+      "depth": 0.2051
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9147,
+      "depth": 0.2094
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9118,
+      "depth": 0.2094
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9289,
+      "depth": 0.1709
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9339,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9246,
+      "depth": 0.1709
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9175,
+      "depth": 0.1709
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9161,
+      "depth": 0.1709
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9168,
+      "depth": 0.1538
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9132,
+      "depth": 0.1538
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9296,
+      "depth": 0.1325
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9282,
+      "depth": 0.1325
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9168,
+      "depth": 0.1325
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9303,
+      "depth": 0.1154
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.926,
+      "depth": 0.1154
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8954,
+      "depth": 0.1325
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9196,
+      "depth": 0.1154
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9175,
+      "depth": 0.1154
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9339,
+      "depth": 0.094
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9296,
+      "depth": 0.094
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.926,
+      "depth": 0.094
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.926,
+      "depth": 0.094
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9317,
+      "depth": 0.0769
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9296,
+      "depth": 0.0769
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9182,
+      "depth": 0.0769
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9346,
+      "depth": 0.0556
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8969,
+      "depth": 0.0769
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.936,
+      "depth": 0.0385
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9317,
+      "depth": 0.0385
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9282,
+      "depth": 0.0385
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9275,
+      "depth": 0.0385
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9367,
+      "depth": 0.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P3355",
+  "property_label": "negative therapeutic predictor for",
+  "tau": 0.5,
+  "n_candidates": 168,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sequence variant (Q15304597)",
+    "range": "type of chemical entity (Q113145171)",
+    "coverage": 0.8369,
+    "depth": 0.4231
+  },
+  "skyline": [
+    {
+      "domain": "sequence variant (Q15304597)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.8369,
+      "depth": 0.4231
+    },
+    {
+      "domain": "missense mutation (Q2656896)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.541,
+      "depth": 0.4615
+    }
+  ]
+}

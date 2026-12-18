@@ -1,0 +1,27 @@
+{
+  "pid": "P1547",
+  "property_label": "depends on software",
+  "tau": 0.5,
+  "n_candidates": 3245,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "computer program (Q40056)",
+    "range": "software library (Q188860)",
+    "coverage": 0.5081,
+    "depth": 0.3485
+  },
+  "skyline": [
+    {
+      "domain": "computer program (Q40056)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5081,
+      "depth": 0.3485
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5006,
+      "depth": 0.2818
+    }
+  ]
+}

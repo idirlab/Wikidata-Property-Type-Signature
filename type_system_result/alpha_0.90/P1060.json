@@ -1,0 +1,39 @@
+{
+  "pid": "P1060",
+  "property_label": "disease transmission process",
+  "tau": 0.5,
+  "n_candidates": 30,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "infectious disease (Q18123741)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5398,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "infectious disease (Q18123741)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5398,
+      "depth": 0.4375
+    },
+    {
+      "domain": "disease (Q12136)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6136,
+      "depth": 0.375
+    },
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "entity (Q35120)",
+      "coverage": 0.587,
+      "depth": 0.3125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7493,
+      "depth": 0.1875
+    }
+  ]
+}

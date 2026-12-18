@@ -1,0 +1,33 @@
+{
+  "pid": "P3450",
+  "property_label": "sports season of league or competition",
+  "tau": 0.5,
+  "n_candidates": 6110,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports season (Q27020041)",
+    "range": "sports competition (Q13406554)",
+    "coverage": 0.817,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "sports season (Q27020041)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.817,
+      "depth": 0.3667
+    },
+    {
+      "domain": "recurring sporting event edition (Q114609228)",
+      "range": "recurring sporting event (Q18608583)",
+      "coverage": 0.7171,
+      "depth": 0.4167
+    },
+    {
+      "domain": "sports season (Q27020041)",
+      "range": "recurring sporting event (Q18608583)",
+      "coverage": 0.6401,
+      "depth": 0.4167
+    }
+  ]
+}

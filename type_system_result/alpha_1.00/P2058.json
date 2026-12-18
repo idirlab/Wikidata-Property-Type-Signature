@@ -1,0 +1,471 @@
+{
+  "pid": "P2058",
+  "property_label": "depositary",
+  "tau": 0.5,
+  "n_candidates": 1240,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal instrument (Q3150005)",
+    "range": "continuant (Q103940464)",
+    "coverage": 0.9892,
+    "depth": 0.3444
+  },
+  "skyline": [
+    {
+      "domain": "legal instrument (Q3150005)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9892,
+      "depth": 0.3444
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9865,
+      "depth": 0.3444
+    },
+    {
+      "domain": "contract (Q93288)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9838,
+      "depth": 0.3444
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9919,
+      "depth": 0.2889
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9919,
+      "depth": 0.2889
+    },
+    {
+      "domain": "agreement (Q2006324)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9865,
+      "depth": 0.2889
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9838,
+      "depth": 0.2889
+    },
+    {
+      "domain": "treaty (Q131569)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9811,
+      "depth": 0.2889
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9946,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9946,
+      "depth": 0.2333
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9865,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9946,
+      "depth": 0.1778
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9919,
+      "depth": 0.1778
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9865,
+      "depth": 0.1778
+    },
+    {
+      "domain": "treaty (Q131569)",
+      "range": "position (Q4164871)",
+      "coverage": 0.5216,
+      "depth": 0.4556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9973,
+      "depth": 0.1222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9973,
+      "depth": 0.1222
+    },
+    {
+      "domain": "legal instrument (Q3150005)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5027,
+      "depth": 0.3778
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5,
+      "depth": 0.3778
+    },
+    {
+      "domain": "legal instrument (Q3150005)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5,
+      "depth": 0.3778
+    },
+    {
+      "domain": "treaty (Q131569)",
+      "range": "realizable entity (Q123241435)",
+      "coverage": 0.527,
+      "depth": 0.3556
+    },
+    {
+      "domain": "legal instrument (Q3150005)",
+      "range": "system (Q58778)",
+      "coverage": 0.5027,
+      "depth": 0.3444
+    },
+    {
+      "domain": "legal instrument (Q3150005)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5027,
+      "depth": 0.3444
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "system (Q58778)",
+      "coverage": 0.5,
+      "depth": 0.3444
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5,
+      "depth": 0.3444
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5054,
+      "depth": 0.3222
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5054,
+      "depth": 0.3222
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5027,
+      "depth": 0.3222
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5027,
+      "depth": 0.3222
+    },
+    {
+      "domain": "agreement (Q2006324)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5,
+      "depth": 0.3222
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "system (Q58778)",
+      "coverage": 0.5054,
+      "depth": 0.2889
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5054,
+      "depth": 0.2889
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "system (Q58778)",
+      "coverage": 0.5054,
+      "depth": 0.2889
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5054,
+      "depth": 0.2889
+    },
+    {
+      "domain": "agreement (Q2006324)",
+      "range": "system (Q58778)",
+      "coverage": 0.5,
+      "depth": 0.2889
+    },
+    {
+      "domain": "agreement (Q2006324)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5,
+      "depth": 0.2889
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5081,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5081,
+      "depth": 0.2667
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5054,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5054,
+      "depth": 0.2667
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5027,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5027,
+      "depth": 0.2667
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5,
+      "depth": 0.2667
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "system (Q58778)",
+      "coverage": 0.5081,
+      "depth": 0.2333
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5081,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.5081,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5081,
+      "depth": 0.2333
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "system (Q58778)",
+      "coverage": 0.5027,
+      "depth": 0.2333
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5027,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "system (Q58778)",
+      "coverage": 0.5027,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5027,
+      "depth": 0.2333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "system (Q58778)",
+      "coverage": 0.5,
+      "depth": 0.2333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5081,
+      "depth": 0.2111
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5054,
+      "depth": 0.2111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5054,
+      "depth": 0.2111
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5027,
+      "depth": 0.2111
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5,
+      "depth": 0.2111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "system (Q58778)",
+      "coverage": 0.5081,
+      "depth": 0.1778
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5081,
+      "depth": 0.1778
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "system (Q58778)",
+      "coverage": 0.5054,
+      "depth": 0.1778
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5054,
+      "depth": 0.1778
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "system (Q58778)",
+      "coverage": 0.5,
+      "depth": 0.1778
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5,
+      "depth": 0.1778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5108,
+      "depth": 0.1556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5108,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5081,
+      "depth": 0.1556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5081,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.5108,
+      "depth": 0.1222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5108,
+      "depth": 0.1222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.5108,
+      "depth": 0.1222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5108,
+      "depth": 0.1222
+    }
+  ]
+}

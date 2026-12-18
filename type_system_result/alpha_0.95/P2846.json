@@ -1,0 +1,81 @@
+{
+  "pid": "P2846",
+  "property_label": "disabled accessibility",
+  "tau": 0.5,
+  "n_candidates": 136,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "quality (Q1207505)",
+    "coverage": 0.7481,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7481,
+      "depth": 0.4667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7431,
+      "depth": 0.3833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5069,
+      "depth": 0.5083
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5421,
+      "depth": 0.4667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9262,
+      "depth": 0.225
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9234,
+      "depth": 0.225
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8385,
+      "depth": 0.2667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9235,
+      "depth": 0.1833
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8824,
+      "depth": 0.1833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5642,
+      "depth": 0.3083
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6008,
+      "depth": 0.2667
+    }
+  ]
+}

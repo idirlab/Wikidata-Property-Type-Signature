@@ -1,0 +1,657 @@
+{
+  "pid": "P3137",
+  "property_label": "parent peak",
+  "tau": 0.5,
+  "n_candidates": 784,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "landform (Q271669)",
+    "range": "landform (Q271669)",
+    "coverage": 0.9986,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "landform (Q271669)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9986,
+      "depth": 0.4
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9996,
+      "depth": 0.35
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9993,
+      "depth": 0.35
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9989,
+      "depth": 0.35
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9989,
+      "depth": 0.35
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9942,
+      "depth": 0.35
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9937,
+      "depth": 0.35
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9935,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9924,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9924,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "landform (Q271669)",
+      "coverage": 0.992,
+      "depth": 0.35
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8265,
+      "depth": 0.4
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 1.0,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9996,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9996,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9953,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9949,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9948,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9944,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9939,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9939,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9928,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9928,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9928,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9928,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9926,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9924,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9924,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9893,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9888,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9884,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9883,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9881,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9881,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9879,
+      "depth": 0.3
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9877,
+      "depth": 0.3
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7564,
+      "depth": 0.4
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8276,
+      "depth": 0.35
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8272,
+      "depth": 0.35
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.822,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8213,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8211,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8209,
+      "depth": 0.35
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.7159,
+      "depth": 0.4
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7053,
+      "depth": 0.4
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "object (Q488383)",
+      "coverage": 0.9949,
+      "depth": 0.25
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9939,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9939,
+      "depth": 0.25
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.993,
+      "depth": 0.25
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.993,
+      "depth": 0.25
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "landform (Q271669)",
+      "coverage": 0.9924,
+      "depth": 0.25
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9884,
+      "depth": 0.25
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9881,
+      "depth": 0.25
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7568,
+      "depth": 0.35
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7568,
+      "depth": 0.35
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7526,
+      "depth": 0.35
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.7523,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8213,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7058,
+      "depth": 0.35
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7056,
+      "depth": 0.35
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7006,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7004,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7004,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7002,
+      "depth": 0.35
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.5967,
+      "depth": 0.4
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.996,
+      "depth": 0.2
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "object (Q488383)",
+      "coverage": 0.9957,
+      "depth": 0.2
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9949,
+      "depth": 0.2
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9946,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9942,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9942,
+      "depth": 0.2
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9928,
+      "depth": 0.2
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9928,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "object (Q488383)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "object (Q488383)",
+      "coverage": 0.989,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "part (Q13196193)",
+      "coverage": 0.989,
+      "depth": 0.2
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "object (Q488383)",
+      "coverage": 0.9888,
+      "depth": 0.2
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9884,
+      "depth": 0.2
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9883,
+      "depth": 0.2
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9881,
+      "depth": 0.2
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.9879,
+      "depth": 0.2
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9879,
+      "depth": 0.2
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "landform (Q271669)",
+      "coverage": 0.5571,
+      "depth": 0.4
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.5295,
+      "depth": 0.4
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.5235,
+      "depth": 0.4
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8222,
+      "depth": 0.25
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.8211,
+      "depth": 0.25
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "object (Q488383)",
+      "coverage": 0.9892,
+      "depth": 0.15
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9883,
+      "depth": 0.15
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5573,
+      "depth": 0.35
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5573,
+      "depth": 0.35
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5542,
+      "depth": 0.35
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.554,
+      "depth": 0.35
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "object (Q488383)",
+      "coverage": 0.7533,
+      "depth": 0.25
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "part (Q13196193)",
+      "coverage": 0.7524,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7008,
+      "depth": 0.25
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7004,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9904,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9893,
+      "depth": 0.1
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "object (Q488383)",
+      "coverage": 0.9892,
+      "depth": 0.1
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9881,
+      "depth": 0.1
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "object (Q488383)",
+      "coverage": 0.5549,
+      "depth": 0.25
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5542,
+      "depth": 0.25
+    }
+  ]
+}

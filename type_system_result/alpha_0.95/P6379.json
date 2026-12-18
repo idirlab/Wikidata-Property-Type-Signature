@@ -1,0 +1,39 @@
+{
+  "pid": "P6379",
+  "property_label": "has works in the collection",
+  "tau": 0.5,
+  "n_candidates": 2277,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "museum (Q33506)",
+    "coverage": 0.8294,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "museum (Q33506)",
+      "coverage": 0.8294,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "work (Q386724)",
+      "coverage": 0.9166,
+      "depth": 0.3
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "museum of culture (Q28737012)",
+      "coverage": 0.6263,
+      "depth": 0.4
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "art museum (Q207694)",
+      "coverage": 0.5083,
+      "depth": 0.4
+    }
+  ]
+}

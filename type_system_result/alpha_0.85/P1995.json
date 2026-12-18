@@ -1,0 +1,33 @@
+{
+  "pid": "P1995",
+  "property_label": "health specialty",
+  "tau": 0.5,
+  "n_candidates": 165,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "medical specialty (Q930752)",
+    "coverage": 0.7308,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "medical specialty (Q930752)",
+      "coverage": 0.7308,
+      "depth": 0.4
+    },
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "medical specialty (Q930752)",
+      "coverage": 0.543,
+      "depth": 0.4667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.5327,
+      "depth": 0.35
+    }
+  ]
+}

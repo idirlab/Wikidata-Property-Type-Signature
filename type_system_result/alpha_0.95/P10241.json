@@ -1,0 +1,33 @@
+{
+  "pid": "P10241",
+  "property_label": "individual of taxon",
+  "tau": 0.5,
+  "n_candidates": 165,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "individual organism (Q10855152)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.9085,
+    "depth": 0.3101
+  },
+  "skyline": [
+    {
+      "domain": "individual organism (Q10855152)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9085,
+      "depth": 0.3101
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9796,
+      "depth": 0.2476
+    },
+    {
+      "domain": "remarkable tree (Q811534)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.826,
+      "depth": 0.2788
+    }
+  ]
+}

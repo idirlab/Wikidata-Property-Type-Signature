@@ -1,0 +1,57 @@
+{
+  "pid": "P1531",
+  "property_label": "hybrid of",
+  "tau": 0.5,
+  "n_candidates": 314,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.9187,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9187,
+      "depth": 0.2667
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "plant (Q756)",
+      "coverage": 0.5037,
+      "depth": 0.3
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "plant (Q756)",
+      "coverage": 0.503,
+      "depth": 0.3
+    },
+    {
+      "domain": "cultivar (Q4886)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5114,
+      "depth": 0.2667
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5016,
+      "depth": 0.2
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5016,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5008,
+      "depth": 0.1
+    }
+  ]
+}

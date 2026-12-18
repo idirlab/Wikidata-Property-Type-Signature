@@ -1,0 +1,27 @@
+{
+  "pid": "P2371",
+  "property_label": "FAO risk status",
+  "tau": 0.5,
+  "n_candidates": 48,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "breed (Q38829)",
+    "range": "FAO risk status (Q21601419)",
+    "coverage": 0.9962,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "breed (Q38829)",
+      "range": "FAO risk status (Q21601419)",
+      "coverage": 0.9962,
+      "depth": 0.625
+    },
+    {
+      "domain": "breed (Q38829)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9975,
+      "depth": 0.125
+    }
+  ]
+}

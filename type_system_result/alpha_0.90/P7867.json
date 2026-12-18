@@ -1,0 +1,39 @@
+{
+  "pid": "P7867",
+  "property_label": "category for maps or plans",
+  "tau": 0.5,
+  "n_candidates": 4148,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "administrative territorial entity of a specific level (Q1799794)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9136,
+    "depth": 0.3542
+  },
+  "skyline": [
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9136,
+      "depth": 0.3542
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9109,
+      "depth": 0.3542
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8058,
+      "depth": 0.3542
+    },
+    {
+      "domain": "commune of France (Q484170)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7008,
+      "depth": 0.3875
+    }
+  ]
+}

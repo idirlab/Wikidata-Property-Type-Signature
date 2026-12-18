@@ -1,0 +1,69 @@
+{
+  "pid": "P199",
+  "property_label": "organizational division",
+  "tau": 0.5,
+  "n_candidates": 567,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "organization (Q43229)",
+    "coverage": 0.7303,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7303,
+      "depth": 0.2667
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6005,
+      "depth": 0.3
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5058,
+      "depth": 0.3556
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5192,
+      "depth": 0.3
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "system (Q58778)",
+      "coverage": 0.5182,
+      "depth": 0.2444
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5027,
+      "depth": 0.2444
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.547,
+      "depth": 0.1778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5045,
+      "depth": 0.1778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5096,
+      "depth": 0.1556
+    }
+  ]
+}

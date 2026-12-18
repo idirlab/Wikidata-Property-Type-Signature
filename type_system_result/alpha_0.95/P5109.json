@@ -1,0 +1,39 @@
+{
+  "pid": "P5109",
+  "property_label": "has grammatical gender",
+  "tau": 0.5,
+  "n_candidates": 56,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "languoid (Q17376908)",
+    "range": "grammatical gender (Q162378)",
+    "coverage": 1.0,
+    "depth": 0.5909
+  },
+  "skyline": [
+    {
+      "domain": "languoid (Q17376908)",
+      "range": "grammatical gender (Q162378)",
+      "coverage": 1.0,
+      "depth": 0.5909
+    },
+    {
+      "domain": "human language (Q20162172)",
+      "range": "grammatical gender (Q162378)",
+      "coverage": 0.8722,
+      "depth": 0.6818
+    },
+    {
+      "domain": "modern language (Q1288568)",
+      "range": "grammatical gender (Q162378)",
+      "coverage": 0.6269,
+      "depth": 0.7273
+    },
+    {
+      "domain": "natural language (Q33742)",
+      "range": "grammatical gender (Q162378)",
+      "coverage": 0.5734,
+      "depth": 0.7273
+    }
+  ]
+}

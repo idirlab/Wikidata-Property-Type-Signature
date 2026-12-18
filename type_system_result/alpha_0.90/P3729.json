@@ -1,0 +1,261 @@
+{
+  "pid": "P3729",
+  "property_label": "next lower rank",
+  "tau": 0.5,
+  "n_candidates": 487,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "role (Q4897819)",
+    "range": "role (Q4897819)",
+    "coverage": 0.6639,
+    "depth": 0.4773
+  },
+  "skyline": [
+    {
+      "domain": "role (Q4897819)",
+      "range": "role (Q4897819)",
+      "coverage": 0.6639,
+      "depth": 0.4773
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "role (Q4897819)",
+      "coverage": 0.668,
+      "depth": 0.3409
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6733,
+      "depth": 0.3273
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "role (Q4897819)",
+      "coverage": 0.5248,
+      "depth": 0.3864
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9083,
+      "depth": 0.1909
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "role (Q4897819)",
+      "coverage": 0.5161,
+      "depth": 0.3864
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "award (Q618779)",
+      "coverage": 0.5303,
+      "depth": 0.3773
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5198,
+      "depth": 0.3773
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "award (Q618779)",
+      "coverage": 0.686,
+      "depth": 0.2864
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8746,
+      "depth": 0.1909
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.873,
+      "depth": 0.1909
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8725,
+      "depth": 0.1909
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "role (Q4897819)",
+      "coverage": 0.6415,
+      "depth": 0.2955
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "role (Q4897819)",
+      "coverage": 0.6334,
+      "depth": 0.2955
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6405,
+      "depth": 0.2773
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6335,
+      "depth": 0.2773
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5348,
+      "depth": 0.2864
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "award (Q618779)",
+      "coverage": 0.5306,
+      "depth": 0.2864
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5259,
+      "depth": 0.2864
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5204,
+      "depth": 0.2864
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.764,
+      "depth": 0.1455
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7626,
+      "depth": 0.1455
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7598,
+      "depth": 0.1409
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7581,
+      "depth": 0.1409
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5362,
+      "depth": 0.2409
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5325,
+      "depth": 0.2409
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5377,
+      "depth": 0.2364
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7159,
+      "depth": 0.1455
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5342,
+      "depth": 0.2364
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7121,
+      "depth": 0.1455
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.7118,
+      "depth": 0.1409
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.7081,
+      "depth": 0.1409
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7536,
+      "depth": 0.0955
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "award (Q618779)",
+      "coverage": 0.5346,
+      "depth": 0.1955
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5226,
+      "depth": 0.1955
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.53,
+      "depth": 0.1864
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5189,
+      "depth": 0.1864
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6849,
+      "depth": 0.0955
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6835,
+      "depth": 0.0955
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.677,
+      "depth": 0.0955
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5018,
+      "depth": 0.0955
+    }
+  ]
+}

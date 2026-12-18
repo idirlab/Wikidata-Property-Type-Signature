@@ -1,0 +1,141 @@
+{
+  "pid": "P2522",
+  "property_label": "competition won",
+  "tau": 0.5,
+  "n_candidates": 1215,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "competition (Q476300)",
+    "coverage": 0.9621,
+    "depth": 0.3229
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "competition (Q476300)",
+      "coverage": 0.9621,
+      "depth": 0.3229
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9625,
+      "depth": 0.2896
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "competition (Q476300)",
+      "coverage": 0.9768,
+      "depth": 0.1979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9777,
+      "depth": 0.1646
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "competition (Q476300)",
+      "coverage": 0.6411,
+      "depth": 0.3542
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "set (Q36161)",
+      "coverage": 0.7081,
+      "depth": 0.2896
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "event (Q1656682)",
+      "coverage": 0.6415,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "competition (Q476300)",
+      "coverage": 0.5829,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "event (Q1656682)",
+      "coverage": 0.5833,
+      "depth": 0.3208
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7045,
+      "depth": 0.2229
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.5805,
+      "depth": 0.2896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.5176,
+      "depth": 0.3229
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.5616,
+      "depth": 0.2896
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "set (Q36161)",
+      "coverage": 0.5035,
+      "depth": 0.3208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.719,
+      "depth": 0.1646
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5015,
+      "depth": 0.2875
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.5002,
+      "depth": 0.2542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7136,
+      "depth": 0.0979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.5919,
+      "depth": 0.1646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.5288,
+      "depth": 0.1979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.5697,
+      "depth": 0.1646
+    }
+  ]
+}

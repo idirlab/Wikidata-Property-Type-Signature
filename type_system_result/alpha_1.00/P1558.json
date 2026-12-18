@@ -1,0 +1,81 @@
+{
+  "pid": "P1558",
+  "property_label": "tempo marking",
+  "tau": 0.5,
+  "n_candidates": 45,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "musical work/composition (Q105543609)",
+    "range": "musical concept (Q115211517)",
+    "coverage": 0.6682,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "musical work/composition (Q105543609)",
+      "range": "musical concept (Q115211517)",
+      "coverage": 0.6682,
+      "depth": 0.4375
+    },
+    {
+      "domain": "musical work/composition (Q105543609)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7399,
+      "depth": 0.3438
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "musical concept (Q115211517)",
+      "coverage": 0.6816,
+      "depth": 0.375
+    },
+    {
+      "domain": "musical work/composition (Q105543609)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7444,
+      "depth": 0.3125
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7578,
+      "depth": 0.2812
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "concept (Q151885)",
+      "coverage": 0.6861,
+      "depth": 0.3125
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7623,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "musical concept (Q115211517)",
+      "coverage": 0.6861,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7713,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "concept (Q151885)",
+      "coverage": 0.6951,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7758,
+      "depth": 0.0
+    }
+  ]
+}

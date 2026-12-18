@@ -1,0 +1,33 @@
+{
+  "pid": "P3774",
+  "property_label": "blocker of",
+  "tau": 0.5,
+  "n_candidates": 313,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "entity (Q35120)",
+    "coverage": 1.0,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.3
+    },
+    {
+      "domain": "class of chemical entities with similar applications or functions (Q56256173)",
+      "range": "protein family (Q417841)",
+      "coverage": 0.5,
+      "depth": 0.6538
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "protein (Q8054)",
+      "coverage": 0.5,
+      "depth": 0.5308
+    }
+  ]
+}

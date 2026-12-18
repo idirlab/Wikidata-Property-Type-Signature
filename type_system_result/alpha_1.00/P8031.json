@@ -1,0 +1,1767 @@
+{
+  "pid": "P8031",
+  "property_label": "perpetrator",
+  "tau": 0.5,
+  "n_candidates": 421,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.8663,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8663,
+      "depth": 0.3667
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8208,
+      "depth": 0.3667
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8168,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8673,
+      "depth": 0.3333
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6874,
+      "depth": 0.4
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6436,
+      "depth": 0.4
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8814,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8683,
+      "depth": 0.3
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6124,
+      "depth": 0.4
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6094,
+      "depth": 0.4
+    },
+    {
+      "domain": "problem (Q621184)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6888,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9099,
+      "depth": 0.2667
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8224,
+      "depth": 0.3
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8211,
+      "depth": 0.3
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8184,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8995,
+      "depth": 0.2667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7353,
+      "depth": 0.3333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8931,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6446,
+      "depth": 0.3667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.795,
+      "depth": 0.3
+    },
+    {
+      "domain": "aggression (Q191797)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7102,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8693,
+      "depth": 0.2667
+    },
+    {
+      "domain": "destructive behavior (Q60971579)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7042,
+      "depth": 0.3333
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7032,
+      "depth": 0.3333
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.864,
+      "depth": 0.2667
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6998,
+      "depth": 0.3333
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.86,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6891,
+      "depth": 0.3333
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6034,
+      "depth": 0.3667
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7662,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9116,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9109,
+      "depth": 0.2333
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7461,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9032,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6533,
+      "depth": 0.3333
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7307,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8834,
+      "depth": 0.2333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8814,
+      "depth": 0.2333
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6352,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "object (Q488383)",
+      "coverage": 0.8734,
+      "depth": 0.2333
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8653,
+      "depth": 0.2333
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8613,
+      "depth": 0.2333
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6127,
+      "depth": 0.3333
+    },
+    {
+      "domain": "problem (Q621184)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6905,
+      "depth": 0.3
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5226,
+      "depth": 0.3667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.925,
+      "depth": 0.2
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9203,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9166,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6683,
+      "depth": 0.3
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9126,
+      "depth": 0.2
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7477,
+      "depth": 0.2667
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "object (Q488383)",
+      "coverage": 0.8271,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6626,
+      "depth": 0.3
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "object (Q488383)",
+      "coverage": 0.8231,
+      "depth": 0.2333
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8228,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9015,
+      "depth": 0.2
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.737,
+      "depth": 0.2667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5735,
+      "depth": 0.3333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8951,
+      "depth": 0.2
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.732,
+      "depth": 0.2667
+    },
+    {
+      "domain": "problem (Q621184)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.732,
+      "depth": 0.2667
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6425,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.797,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "object (Q488383)",
+      "coverage": 0.8747,
+      "depth": 0.2
+    },
+    {
+      "domain": "aggression (Q191797)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7112,
+      "depth": 0.2667
+    },
+    {
+      "domain": "delict (Q1184244)",
+      "range": "entity (Q35120)",
+      "coverage": 0.874,
+      "depth": 0.2
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5481,
+      "depth": 0.3333
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "entity (Q35120)",
+      "coverage": 0.87,
+      "depth": 0.2
+    },
+    {
+      "domain": "destructive behavior (Q60971579)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7052,
+      "depth": 0.2667
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7042,
+      "depth": 0.2667
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7015,
+      "depth": 0.2667
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8643,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.943,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7799,
+      "depth": 0.2333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7779,
+      "depth": 0.2333
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "object (Q488383)",
+      "coverage": 0.6938,
+      "depth": 0.2667
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5303,
+      "depth": 0.3333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9367,
+      "depth": 0.1667
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7678,
+      "depth": 0.2333
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6044,
+      "depth": 0.3
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6838,
+      "depth": 0.2667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9266,
+      "depth": 0.1667
+    },
+    {
+      "domain": "manner of death (Q2438541)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5149,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9216,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8385,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9186,
+      "depth": 0.1667
+    },
+    {
+      "domain": "aggression (Q191797)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7528,
+      "depth": 0.2333
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5082,
+      "depth": 0.3333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.671,
+      "depth": 0.2667
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7477,
+      "depth": 0.2333
+    },
+    {
+      "domain": "destructive behavior (Q60971579)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7467,
+      "depth": 0.2333
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7457,
+      "depth": 0.2333
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.743,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9052,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "entity (Q35120)",
+      "coverage": 0.74,
+      "depth": 0.2333
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6559,
+      "depth": 0.2667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6533,
+      "depth": 0.2667
+    },
+    {
+      "domain": "problem (Q621184)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7333,
+      "depth": 0.2333
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6499,
+      "depth": 0.2667
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8094,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.809,
+      "depth": 0.2
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6446,
+      "depth": 0.2667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "object (Q488383)",
+      "coverage": 0.8888,
+      "depth": 0.1667
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7253,
+      "depth": 0.2333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8834,
+      "depth": 0.1667
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6362,
+      "depth": 0.2667
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7896,
+      "depth": 0.2
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8657,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9467,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9447,
+      "depth": 0.1333
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7002,
+      "depth": 0.2333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7792,
+      "depth": 0.2
+    },
+    {
+      "domain": "problem (Q621184)",
+      "range": "object (Q488383)",
+      "coverage": 0.6951,
+      "depth": 0.2333
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.532,
+      "depth": 0.3
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9384,
+      "depth": 0.1333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9357,
+      "depth": 0.1333
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5243,
+      "depth": 0.3
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9253,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6784,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8402,
+      "depth": 0.1667
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6767,
+      "depth": 0.2333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7578,
+      "depth": 0.2
+    },
+    {
+      "domain": "killing (Q844482)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5126,
+      "depth": 0.3
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5119,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9186,
+      "depth": 0.1333
+    },
+    {
+      "domain": "aggression (Q191797)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7541,
+      "depth": 0.2
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7494,
+      "depth": 0.2
+    },
+    {
+      "domain": "destructive behavior (Q60971579)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7481,
+      "depth": 0.2
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7471,
+      "depth": 0.2
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "object (Q488383)",
+      "coverage": 0.8275,
+      "depth": 0.1667
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7444,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9072,
+      "depth": 0.1333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "object (Q488383)",
+      "coverage": 0.742,
+      "depth": 0.2
+    },
+    {
+      "domain": "problem (Q621184)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7414,
+      "depth": 0.2
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "object (Q488383)",
+      "coverage": 0.9008,
+      "depth": 0.1333
+    },
+    {
+      "domain": "failure (Q1121708)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6509,
+      "depth": 0.2333
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8111,
+      "depth": 0.1667
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6449,
+      "depth": 0.2333
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6436,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5598,
+      "depth": 0.2667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "object (Q488383)",
+      "coverage": 0.8027,
+      "depth": 0.1667
+    },
+    {
+      "domain": "aggression (Q191797)",
+      "range": "object (Q488383)",
+      "coverage": 0.7162,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9605,
+      "depth": 0.1
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5524,
+      "depth": 0.2667
+    },
+    {
+      "domain": "transgression (Q3537603)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8744,
+      "depth": 0.1333
+    },
+    {
+      "domain": "destructive behavior (Q60971579)",
+      "range": "object (Q488383)",
+      "coverage": 0.7102,
+      "depth": 0.2
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7913,
+      "depth": 0.1667
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7913,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9541,
+      "depth": 0.1
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "object (Q488383)",
+      "coverage": 0.7092,
+      "depth": 0.2
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "object (Q488383)",
+      "coverage": 0.7062,
+      "depth": 0.2
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7873,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9484,
+      "depth": 0.1
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9477,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7816,
+      "depth": 0.1667
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "object (Q488383)",
+      "coverage": 0.7735,
+      "depth": 0.1667
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "object (Q488383)",
+      "coverage": 0.6087,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8489,
+      "depth": 0.1333
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6848,
+      "depth": 0.2
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6841,
+      "depth": 0.2
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.927,
+      "depth": 0.1
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5183,
+      "depth": 0.2667
+    },
+    {
+      "domain": "aggression (Q191797)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7625,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6801,
+      "depth": 0.2
+    },
+    {
+      "domain": "manner of death (Q2438541)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5159,
+      "depth": 0.2667
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6777,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9206,
+      "depth": 0.1
+    },
+    {
+      "domain": "destructive behavior (Q60971579)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7564,
+      "depth": 0.1667
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7554,
+      "depth": 0.1667
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5092,
+      "depth": 0.2667
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "object (Q488383)",
+      "coverage": 0.7531,
+      "depth": 0.1667
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7524,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5859,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "object (Q488383)",
+      "coverage": 0.9109,
+      "depth": 0.1
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5022,
+      "depth": 0.2667
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6623,
+      "depth": 0.2
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8235,
+      "depth": 0.1333
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.657,
+      "depth": 0.2
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8198,
+      "depth": 0.1333
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6513,
+      "depth": 0.2
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6509,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8107,
+      "depth": 0.1333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7263,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.8888,
+      "depth": 0.1
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7256,
+      "depth": 0.1667
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "object (Q488383)",
+      "coverage": 0.6405,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9642,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9628,
+      "depth": 0.0667
+    },
+    {
+      "domain": "manner of death (Q2438541)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5554,
+      "depth": 0.2333
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7997,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9578,
+      "depth": 0.0667
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5487,
+      "depth": 0.2333
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.793,
+      "depth": 0.1333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5447,
+      "depth": 0.2333
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7012,
+      "depth": 0.1667
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6975,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q35120)",
+      "coverage": 0.936,
+      "depth": 0.0667
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6915,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8526,
+      "depth": 0.1
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5253,
+      "depth": 0.2333
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6854,
+      "depth": 0.1667
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7668,
+      "depth": 0.1333
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6851,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9246,
+      "depth": 0.0667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7588,
+      "depth": 0.1333
+    },
+    {
+      "domain": "killing (Q844482)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5136,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.595,
+      "depth": 0.2
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5129,
+      "depth": 0.2333
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "object (Q488383)",
+      "coverage": 0.7548,
+      "depth": 0.1333
+    },
+    {
+      "domain": "unnatural death (Q855919)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5095,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8251,
+      "depth": 0.1
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.742,
+      "depth": 0.1333
+    },
+    {
+      "domain": "failure (Q1121708)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6519,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9742,
+      "depth": 0.0333
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "object (Q488383)",
+      "coverage": 0.6479,
+      "depth": 0.1667
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5648,
+      "depth": 0.2
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7266,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9672,
+      "depth": 0.0333
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8017,
+      "depth": 0.1
+    },
+    {
+      "domain": "manner of death (Q2438541)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5558,
+      "depth": 0.2
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7997,
+      "depth": 0.1
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5534,
+      "depth": 0.2
+    },
+    {
+      "domain": "killing (Q844482)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5531,
+      "depth": 0.2
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5524,
+      "depth": 0.2
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5491,
+      "depth": 0.2
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.7869,
+      "depth": 0.1
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6985,
+      "depth": 0.1333
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6928,
+      "depth": 0.1333
+    },
+    {
+      "domain": "failure (Q1121708)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6925,
+      "depth": 0.1333
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6925,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8549,
+      "depth": 0.0667
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "object (Q488383)",
+      "coverage": 0.6894,
+      "depth": 0.1333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7682,
+      "depth": 0.1
+    },
+    {
+      "domain": "manner of death (Q2438541)",
+      "range": "object (Q488383)",
+      "coverage": 0.5203,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9266,
+      "depth": 0.0333
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "object (Q488383)",
+      "coverage": 0.5136,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.593,
+      "depth": 0.1667
+    },
+    {
+      "domain": "unnatural death (Q855919)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5099,
+      "depth": 0.2
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8338,
+      "depth": 0.0667
+    },
+    {
+      "domain": "murder (Q132821)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5059,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5042,
+      "depth": 0.2
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6633,
+      "depth": 0.1333
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.743,
+      "depth": 0.1
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "object (Q488383)",
+      "coverage": 0.6613,
+      "depth": 0.1333
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "object (Q488383)",
+      "coverage": 0.6553,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.8164,
+      "depth": 0.0667
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7347,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9772,
+      "depth": 0.0
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "object (Q488383)",
+      "coverage": 0.7313,
+      "depth": 0.1
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5652,
+      "depth": 0.1667
+    },
+    {
+      "domain": "manner of death (Q2438541)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5621,
+      "depth": 0.1667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.801,
+      "depth": 0.0667
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5554,
+      "depth": 0.1667
+    },
+    {
+      "domain": "killing (Q844482)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5534,
+      "depth": 0.1667
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5528,
+      "depth": 0.1667
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7062,
+      "depth": 0.1
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "object (Q488383)",
+      "coverage": 0.7059,
+      "depth": 0.1
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7042,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.864,
+      "depth": 0.0333
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7002,
+      "depth": 0.1
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7762,
+      "depth": 0.0667
+    },
+    {
+      "domain": "failure (Q1121708)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6935,
+      "depth": 0.1
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "object (Q488383)",
+      "coverage": 0.5296,
+      "depth": 0.1667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "object (Q488383)",
+      "coverage": 0.7642,
+      "depth": 0.0667
+    },
+    {
+      "domain": "killing (Q844482)",
+      "range": "object (Q488383)",
+      "coverage": 0.5179,
+      "depth": 0.1667
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "object (Q488383)",
+      "coverage": 0.5173,
+      "depth": 0.1667
+    },
+    {
+      "domain": "unnatural death (Q855919)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5159,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5966,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5936,
+      "depth": 0.1333
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7511,
+      "depth": 0.0667
+    },
+    {
+      "domain": "murder (Q132821)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5062,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5052,
+      "depth": 0.1667
+    },
+    {
+      "domain": "failure (Q1121708)",
+      "range": "object (Q488383)",
+      "coverage": 0.6563,
+      "depth": 0.1
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5715,
+      "depth": 0.1333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8094,
+      "depth": 0.0333
+    },
+    {
+      "domain": "killing (Q844482)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5598,
+      "depth": 0.1333
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5591,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.5581,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6365,
+      "depth": 0.1
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7052,
+      "depth": 0.0667
+    },
+    {
+      "domain": "failure (Q1121708)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7015,
+      "depth": 0.0667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6,
+      "depth": 0.1
+    },
+    {
+      "domain": "murder (Q132821)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5122,
+      "depth": 0.1333
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "object (Q488383)",
+      "coverage": 0.668,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.5049,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6372,
+      "depth": 0.0667
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7136,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.6013,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.5059,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6439,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5079,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5095,
+      "depth": 0.0333
+    }
+  ]
+}

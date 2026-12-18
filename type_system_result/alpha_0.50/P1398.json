@@ -1,0 +1,75 @@
+{
+  "pid": "P1398",
+  "property_label": "structure replaces",
+  "tau": 0.5,
+  "n_candidates": 1212,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "architectural structure (Q811979)",
+    "coverage": 0.53,
+    "depth": 0.4091
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.53,
+      "depth": 0.4091
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "building (Q41176)",
+      "coverage": 0.5074,
+      "depth": 0.4091
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5384,
+      "depth": 0.3636
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5337,
+      "depth": 0.3636
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5086,
+      "depth": 0.3636
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5184,
+      "depth": 0.2273
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5174,
+      "depth": 0.2273
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5193,
+      "depth": 0.1818
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.5155,
+      "depth": 0.1818
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5042,
+      "depth": 0.1818
+    }
+  ]
+}

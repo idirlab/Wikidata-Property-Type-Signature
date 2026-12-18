@@ -1,0 +1,75 @@
+{
+  "pid": "P466",
+  "property_label": "occupant",
+  "tau": 0.5,
+  "n_candidates": 761,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.5173,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5173,
+      "depth": 0.3667
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5027,
+      "depth": 0.3667
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "organization (Q43229)",
+      "coverage": 0.82,
+      "depth": 0.2333
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6829,
+      "depth": 0.2667
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5642,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5118,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5003,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.5235,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5007,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5,
+      "depth": 0.0667
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "pid": "P8097",
+  "property_label": "network bands",
+  "tau": 0.5,
+  "n_candidates": 377,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "set (Q36161)",
+    "coverage": 0.7714,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "set (Q36161)",
+      "coverage": 0.7714,
+      "depth": 0.4375
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "set (Q36161)",
+      "coverage": 0.7571,
+      "depth": 0.4375
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "set (Q36161)",
+      "coverage": 0.6429,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.8,
+      "depth": 0.375
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "work (Q386724)",
+      "coverage": 0.6714,
+      "depth": 0.4375
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7571,
+      "depth": 0.3125
+    },
+    {
+      "domain": "cell phone model (Q19723444)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5286,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8,
+      "depth": 0.25
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6714,
+      "depth": 0.3125
+    },
+    {
+      "domain": "machine (Q11019)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5143,
+      "depth": 0.1875
+    }
+  ]
+}

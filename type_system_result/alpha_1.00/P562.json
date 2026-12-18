@@ -1,0 +1,861 @@
+{
+  "pid": "P562",
+  "property_label": "central bank/issuer",
+  "tau": 0.5,
+  "n_candidates": 2145,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.9859,
+    "depth": 0.5417
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9859,
+      "depth": 0.5417
+    },
+    {
+      "domain": "legal tender (Q1643989)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9867,
+      "depth": 0.4792
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9864,
+      "depth": 0.4792
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9861,
+      "depth": 0.475
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8548,
+      "depth": 0.575
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9853,
+      "depth": 0.4167
+    },
+    {
+      "domain": "legal tender (Q1643989)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.987,
+      "depth": 0.4125
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9867,
+      "depth": 0.4125
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9864,
+      "depth": 0.4083
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "object (Q488383)",
+      "coverage": 0.9861,
+      "depth": 0.4083
+    },
+    {
+      "domain": "legal tender (Q1643989)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.855,
+      "depth": 0.5125
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8548,
+      "depth": 0.5125
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8877,
+      "depth": 0.4792
+    },
+    {
+      "domain": "financial asset (Q2823610)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8877,
+      "depth": 0.4792
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9867,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.992,
+      "depth": 0.3542
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9867,
+      "depth": 0.3542
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9861,
+      "depth": 0.3542
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9856,
+      "depth": 0.3542
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9856,
+      "depth": 0.35
+    },
+    {
+      "domain": "legal tender (Q1643989)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9873,
+      "depth": 0.3458
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.987,
+      "depth": 0.3458
+    },
+    {
+      "domain": "legal tender (Q1643989)",
+      "range": "object (Q488383)",
+      "coverage": 0.987,
+      "depth": 0.3458
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "object (Q488383)",
+      "coverage": 0.9867,
+      "depth": 0.3458
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8542,
+      "depth": 0.45
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8886,
+      "depth": 0.4167
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8875,
+      "depth": 0.4167
+    },
+    {
+      "domain": "cash (Q693464)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8875,
+      "depth": 0.4167
+    },
+    {
+      "domain": "legal tender (Q1643989)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9875,
+      "depth": 0.3125
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7603,
+      "depth": 0.5125
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9873,
+      "depth": 0.3125
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "human (Q5)",
+      "coverage": 0.7403,
+      "depth": 0.5125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9922,
+      "depth": 0.2875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9873,
+      "depth": 0.2917
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9873,
+      "depth": 0.2917
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.987,
+      "depth": 0.2875
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9864,
+      "depth": 0.2875
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9812,
+      "depth": 0.2917
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9859,
+      "depth": 0.2875
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9859,
+      "depth": 0.2833
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "object (Q488383)",
+      "coverage": 0.9856,
+      "depth": 0.2833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8586,
+      "depth": 0.3875
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.855,
+      "depth": 0.3875
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8548,
+      "depth": 0.3875
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8545,
+      "depth": 0.3875
+    },
+    {
+      "domain": "asset (Q46737)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8889,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8877,
+      "depth": 0.3542
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8814,
+      "depth": 0.3542
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "object (Q488383)",
+      "coverage": 0.8877,
+      "depth": 0.3458
+    },
+    {
+      "domain": "financial asset (Q2823610)",
+      "range": "object (Q488383)",
+      "coverage": 0.8877,
+      "depth": 0.3458
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.806,
+      "depth": 0.4167
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7605,
+      "depth": 0.45
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.76,
+      "depth": 0.45
+    },
+    {
+      "domain": "cash (Q693464)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.76,
+      "depth": 0.45
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9861,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9922,
+      "depth": 0.2292
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "human (Q5)",
+      "coverage": 0.7403,
+      "depth": 0.45
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9875,
+      "depth": 0.2292
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9925,
+      "depth": 0.2208
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9875,
+      "depth": 0.225
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9875,
+      "depth": 0.225
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.9922,
+      "depth": 0.2208
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q35120)",
+      "coverage": 0.888,
+      "depth": 0.3125
+    },
+    {
+      "domain": "financial asset (Q2823610)",
+      "range": "entity (Q35120)",
+      "coverage": 0.888,
+      "depth": 0.3125
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9873,
+      "depth": 0.2208
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "object (Q488383)",
+      "coverage": 0.987,
+      "depth": 0.2208
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9867,
+      "depth": 0.2208
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9864,
+      "depth": 0.2208
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9814,
+      "depth": 0.225
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9861,
+      "depth": 0.2208
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "object (Q488383)",
+      "coverage": 0.9859,
+      "depth": 0.2208
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8562,
+      "depth": 0.325
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8556,
+      "depth": 0.325
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8501,
+      "depth": 0.325
+    },
+    {
+      "domain": "collectable (Q2342494)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8875,
+      "depth": 0.2917
+    },
+    {
+      "domain": "asset (Q46737)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8891,
+      "depth": 0.2875
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7425,
+      "depth": 0.4125
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8889,
+      "depth": 0.2833
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "object (Q488383)",
+      "coverage": 0.8886,
+      "depth": 0.2833
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "object (Q488383)",
+      "coverage": 0.8875,
+      "depth": 0.2833
+    },
+    {
+      "domain": "cash (Q693464)",
+      "range": "object (Q488383)",
+      "coverage": 0.8875,
+      "depth": 0.2833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9928,
+      "depth": 0.1875
+    },
+    {
+      "domain": "asset (Q46737)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7611,
+      "depth": 0.3875
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9875,
+      "depth": 0.1875
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7603,
+      "depth": 0.3875
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.987,
+      "depth": 0.1875
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9864,
+      "depth": 0.1875
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7539,
+      "depth": 0.3875
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6777,
+      "depth": 0.45
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9931,
+      "depth": 0.1667
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "human (Q5)",
+      "coverage": 0.671,
+      "depth": 0.45
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.7411,
+      "depth": 0.3875
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "human (Q5)",
+      "coverage": 0.7406,
+      "depth": 0.3875
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "human (Q5)",
+      "coverage": 0.7406,
+      "depth": 0.3875
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "human (Q5)",
+      "coverage": 0.74,
+      "depth": 0.3875
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "human (Q5)",
+      "coverage": 0.7397,
+      "depth": 0.3875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9925,
+      "depth": 0.1625
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8891,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9878,
+      "depth": 0.1625
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8877,
+      "depth": 0.25
+    },
+    {
+      "domain": "cash (Q693464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8877,
+      "depth": 0.25
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9878,
+      "depth": 0.1583
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9878,
+      "depth": 0.1583
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9875,
+      "depth": 0.1583
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9875,
+      "depth": 0.1583
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9817,
+      "depth": 0.1583
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "object (Q488383)",
+      "coverage": 0.9814,
+      "depth": 0.1583
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8589,
+      "depth": 0.2625
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7425,
+      "depth": 0.35
+    },
+    {
+      "domain": "asset (Q46737)",
+      "range": "object (Q488383)",
+      "coverage": 0.8891,
+      "depth": 0.2208
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.8877,
+      "depth": 0.2208
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "object (Q488383)",
+      "coverage": 0.8814,
+      "depth": 0.2208
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9881,
+      "depth": 0.125
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9881,
+      "depth": 0.125
+    },
+    {
+      "domain": "collectable (Q2342494)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.76,
+      "depth": 0.325
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "object (Q488383)",
+      "coverage": 0.806,
+      "depth": 0.2833
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q35120)",
+      "coverage": 0.982,
+      "depth": 0.125
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "human (Q5)",
+      "coverage": 0.7403,
+      "depth": 0.325
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9933,
+      "depth": 0.1
+    },
+    {
+      "domain": "asset (Q46737)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8894,
+      "depth": 0.1875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9928,
+      "depth": 0.0958
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9925,
+      "depth": 0.0958
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.888,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9881,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9878,
+      "depth": 0.0958
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8817,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8598,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7436,
+      "depth": 0.2875
+    },
+    {
+      "domain": "manifestation (Q286583)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7428,
+      "depth": 0.2875
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7428,
+      "depth": 0.2875
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.6716,
+      "depth": 0.35
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7411,
+      "depth": 0.2875
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7409,
+      "depth": 0.2875
+    },
+    {
+      "domain": "collectable (Q2342494)",
+      "range": "object (Q488383)",
+      "coverage": 0.8875,
+      "depth": 0.1583
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9931,
+      "depth": 0.0625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9884,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9936,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9933,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collectable (Q2342494)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8877,
+      "depth": 0.125
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7425,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9939,
+      "depth": 0.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P8702",
+  "property_label": "parallel street",
+  "tau": 0.5,
+  "n_candidates": 6561,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "road (Q34442)",
+    "range": "road (Q34442)",
+    "coverage": 0.9368,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "road (Q34442)",
+      "range": "road (Q34442)",
+      "coverage": 0.9368,
+      "depth": 0.5556
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "street (Q79007)",
+      "coverage": 0.858,
+      "depth": 0.4444
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P1657",
+  "property_label": "MPA film rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "moving image (Q10301427)",
+    "range": "MPA classification category (Q23660208)",
+    "coverage": 0.9998,
+    "depth": 0.6667
+  },
+  "skyline": [
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "MPA classification category (Q23660208)",
+      "coverage": 0.9998,
+      "depth": 0.6667
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "MPA classification category (Q23660208)",
+      "coverage": 0.9998,
+      "depth": 0.6667
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "MPA classification category (Q23660208)",
+      "coverage": 0.9995,
+      "depth": 0.6667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.4
+    }
+  ]
+}

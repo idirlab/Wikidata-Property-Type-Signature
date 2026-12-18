@@ -1,0 +1,261 @@
+{
+  "pid": "P834",
+  "property_label": "train depot",
+  "tau": 0.5,
+  "n_candidates": 1767,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "building (Q41176)",
+    "coverage": 0.5029,
+    "depth": 0.6125
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "building (Q41176)",
+      "coverage": 0.5029,
+      "depth": 0.6125
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.502,
+      "depth": 0.55
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "transport infrastructure (Q376799)",
+      "coverage": 0.5,
+      "depth": 0.4875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "vehicle depot (Q11936122)",
+      "coverage": 0.5982,
+      "depth": 0.4125
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "building (Q41176)",
+      "coverage": 0.5167,
+      "depth": 0.4625
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "vehicle depot (Q11936122)",
+      "coverage": 0.5933,
+      "depth": 0.4125
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "vehicle depot (Q11936122)",
+      "coverage": 0.5138,
+      "depth": 0.4625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "railway building (Q39917125)",
+      "coverage": 0.5138,
+      "depth": 0.4625
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "railway building (Q39917125)",
+      "coverage": 0.5884,
+      "depth": 0.4125
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "building (Q41176)",
+      "coverage": 0.5049,
+      "depth": 0.4625
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "railway building (Q39917125)",
+      "coverage": 0.5776,
+      "depth": 0.4125
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "building (Q41176)",
+      "coverage": 0.5,
+      "depth": 0.4625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "vehicle depot (Q11936122)",
+      "coverage": 0.6208,
+      "depth": 0.3625
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "building (Q41176)",
+      "coverage": 0.5334,
+      "depth": 0.4125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "railway building (Q39917125)",
+      "coverage": 0.6002,
+      "depth": 0.3625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "vehicle depot (Q11936122)",
+      "coverage": 0.5953,
+      "depth": 0.3625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "railway building (Q39917125)",
+      "coverage": 0.5904,
+      "depth": 0.3625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "railway facility (Q800279)",
+      "coverage": 0.5216,
+      "depth": 0.4
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "transport facility (Q55006986)",
+      "coverage": 0.5128,
+      "depth": 0.4
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "maintenance facility (Q113493738)",
+      "coverage": 0.5029,
+      "depth": 0.4
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "transport facility (Q55006986)",
+      "coverage": 0.501,
+      "depth": 0.4
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "maintenance facility (Q113493738)",
+      "coverage": 0.5776,
+      "depth": 0.35
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "maintenance facility (Q113493738)",
+      "coverage": 0.5776,
+      "depth": 0.35
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5167,
+      "depth": 0.3875
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.5147,
+      "depth": 0.3875
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "work (Q386724)",
+      "coverage": 0.5138,
+      "depth": 0.3875
+    },
+    {
+      "domain": "transport service (Q2806437)",
+      "range": "work (Q386724)",
+      "coverage": 0.5118,
+      "depth": 0.3875
+    },
+    {
+      "domain": "transport service (Q2806437)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5108,
+      "depth": 0.3875
+    },
+    {
+      "domain": "transport service (Q2806437)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.5088,
+      "depth": 0.3875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "maintenance facility (Q113493738)",
+      "coverage": 0.6002,
+      "depth": 0.3
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "railway facility (Q800279)",
+      "coverage": 0.5128,
+      "depth": 0.35
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "maintenance facility (Q113493738)",
+      "coverage": 0.5796,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "storage (Q9158768)",
+      "coverage": 0.502,
+      "depth": 0.3375
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "infrastructure (Q121359)",
+      "coverage": 0.5,
+      "depth": 0.3375
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5,
+      "depth": 0.3375
+    },
+    {
+      "domain": "transport service (Q2806437)",
+      "range": "system (Q58778)",
+      "coverage": 0.502,
+      "depth": 0.325
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5187,
+      "depth": 0.2625
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5128,
+      "depth": 0.2125
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.5,
+      "depth": 0.2125
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5,
+      "depth": 0.2125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5285,
+      "depth": 0.1625
+    }
+  ]
+}

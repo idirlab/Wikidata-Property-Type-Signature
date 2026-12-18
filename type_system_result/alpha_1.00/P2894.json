@@ -1,0 +1,591 @@
+{
+  "pid": "P2894",
+  "property_label": "day of week",
+  "tau": 0.5,
+  "n_candidates": 2340,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "point in time (Q186408)",
+    "range": "day of the week (Q41825)",
+    "coverage": 0.9969,
+    "depth": 0.6071
+  },
+  "skyline": [
+    {
+      "domain": "point in time (Q186408)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9969,
+      "depth": 0.6071
+    },
+    {
+      "domain": "calendar day of a given year (Q47150325)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9763,
+      "depth": 0.6071
+    },
+    {
+      "domain": "calendar date (Q205892)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.979,
+      "depth": 0.5655
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "day (Q573)",
+      "coverage": 0.9969,
+      "depth": 0.5357
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9982,
+      "depth": 0.5238
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9972,
+      "depth": 0.5238
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9807,
+      "depth": 0.5238
+    },
+    {
+      "domain": "day (Q573)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9794,
+      "depth": 0.5238
+    },
+    {
+      "domain": "recurring time interval (Q138341156)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9792,
+      "depth": 0.5238
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9981,
+      "depth": 0.4821
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "scalar quantity (Q181175)",
+      "coverage": 0.9988,
+      "depth": 0.4702
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9809,
+      "depth": 0.4821
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9808,
+      "depth": 0.4821
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9803,
+      "depth": 0.4821
+    },
+    {
+      "domain": "duration (Q2199864)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9796,
+      "depth": 0.4821
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9795,
+      "depth": 0.4821
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9969,
+      "depth": 0.4643
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "scalar quantity (Q181175)",
+      "coverage": 0.9813,
+      "depth": 0.4702
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "scalar quantity (Q181175)",
+      "coverage": 0.9811,
+      "depth": 0.4702
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "day (Q573)",
+      "coverage": 0.9982,
+      "depth": 0.4524
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "day (Q573)",
+      "coverage": 0.9972,
+      "depth": 0.4524
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9985,
+      "depth": 0.4405
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9982,
+      "depth": 0.4405
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "day (Q573)",
+      "coverage": 0.9807,
+      "depth": 0.4524
+    },
+    {
+      "domain": "day (Q573)",
+      "range": "day (Q573)",
+      "coverage": 0.9794,
+      "depth": 0.4524
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "scalar quantity (Q181175)",
+      "coverage": 0.9988,
+      "depth": 0.4286
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9813,
+      "depth": 0.4405
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9806,
+      "depth": 0.4405
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "day (Q573)",
+      "coverage": 0.9981,
+      "depth": 0.4107
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9969,
+      "depth": 0.4107
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "set (Q36161)",
+      "coverage": 0.9969,
+      "depth": 0.4107
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "day (Q573)",
+      "coverage": 0.9969,
+      "depth": 0.4107
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9987,
+      "depth": 0.3988
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9986,
+      "depth": 0.3988
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "day (Q573)",
+      "coverage": 0.9809,
+      "depth": 0.4107
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "day (Q573)",
+      "coverage": 0.9808,
+      "depth": 0.4107
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "day (Q573)",
+      "coverage": 0.9803,
+      "depth": 0.4107
+    },
+    {
+      "domain": "duration (Q2199864)",
+      "range": "day (Q573)",
+      "coverage": 0.9796,
+      "depth": 0.4107
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9813,
+      "depth": 0.3988
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9811,
+      "depth": 0.3988
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9982,
+      "depth": 0.381
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9972,
+      "depth": 0.381
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "day (Q573)",
+      "coverage": 0.9985,
+      "depth": 0.369
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9982,
+      "depth": 0.369
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "set (Q36161)",
+      "coverage": 0.9982,
+      "depth": 0.369
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "day (Q573)",
+      "coverage": 0.9982,
+      "depth": 0.369
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9807,
+      "depth": 0.381
+    },
+    {
+      "domain": "day (Q573)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9794,
+      "depth": 0.381
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "day of the week (Q41825)",
+      "coverage": 0.9988,
+      "depth": 0.3571
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "day (Q573)",
+      "coverage": 0.9813,
+      "depth": 0.369
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "day (Q573)",
+      "coverage": 0.9806,
+      "depth": 0.369
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9981,
+      "depth": 0.3393
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9987,
+      "depth": 0.3274
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.9987,
+      "depth": 0.3274
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "day (Q573)",
+      "coverage": 0.9987,
+      "depth": 0.3274
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9987,
+      "depth": 0.3274
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "set (Q36161)",
+      "coverage": 0.9987,
+      "depth": 0.3274
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "day (Q573)",
+      "coverage": 0.9987,
+      "depth": 0.3274
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9809,
+      "depth": 0.3393
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9808,
+      "depth": 0.3393
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9803,
+      "depth": 0.3393
+    },
+    {
+      "domain": "duration (Q2199864)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9796,
+      "depth": 0.3393
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "day (Q573)",
+      "coverage": 0.9813,
+      "depth": 0.3274
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "day (Q573)",
+      "coverage": 0.9811,
+      "depth": 0.3274
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9985,
+      "depth": 0.2976
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9982,
+      "depth": 0.2976
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9988,
+      "depth": 0.2857
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9988,
+      "depth": 0.2857
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "day (Q573)",
+      "coverage": 0.9988,
+      "depth": 0.2857
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9813,
+      "depth": 0.2976
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9806,
+      "depth": 0.2976
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9987,
+      "depth": 0.256
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9986,
+      "depth": 0.256
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9813,
+      "depth": 0.256
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9811,
+      "depth": 0.256
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9988,
+      "depth": 0.2143
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9981,
+      "depth": 0.1964
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9809,
+      "depth": 0.1964
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9985,
+      "depth": 0.1548
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9807,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9813,
+      "depth": 0.1548
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9988,
+      "depth": 0.1131
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9987,
+      "depth": 0.1131
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9809,
+      "depth": 0.125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9809,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9813,
+      "depth": 0.1131
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9985,
+      "depth": 0.0833
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9982,
+      "depth": 0.0833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9988,
+      "depth": 0.0714
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9813,
+      "depth": 0.0833
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9991,
+      "depth": 0.0417
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9987,
+      "depth": 0.0417
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9816,
+      "depth": 0.0417
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9814,
+      "depth": 0.0417
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9992,
+      "depth": 0.0
+    }
+  ]
+}

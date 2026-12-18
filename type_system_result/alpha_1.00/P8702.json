@@ -1,0 +1,849 @@
+{
+  "pid": "P8702",
+  "property_label": "parallel street",
+  "tau": 0.5,
+  "n_candidates": 6561,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "transport route (Q1297806)",
+    "range": "transport route (Q1297806)",
+    "coverage": 0.9439,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9439,
+      "depth": 0.5556
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "road (Q34442)",
+      "coverage": 0.9403,
+      "depth": 0.5556
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9403,
+      "depth": 0.5556
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "road (Q34442)",
+      "coverage": 0.9368,
+      "depth": 0.5556
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9678,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9666,
+      "depth": 0.5
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "road (Q34442)",
+      "coverage": 0.9642,
+      "depth": 0.5
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.963,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "set (Q36161)",
+      "coverage": 0.9439,
+      "depth": 0.5
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9439,
+      "depth": 0.5
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "set (Q36161)",
+      "coverage": 0.9403,
+      "depth": 0.5
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "road (Q34442)",
+      "coverage": 0.9403,
+      "depth": 0.5
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9976,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.969,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9678,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9678,
+      "depth": 0.4444
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "set (Q36161)",
+      "coverage": 0.9678,
+      "depth": 0.4444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9666,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "road (Q34442)",
+      "coverage": 0.9654,
+      "depth": 0.4444
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9642,
+      "depth": 0.4444
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9642,
+      "depth": 0.4444
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.8854,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "street (Q79007)",
+      "coverage": 0.8819,
+      "depth": 0.5
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "road (Q34442)",
+      "coverage": 0.8819,
+      "depth": 0.5
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "street (Q79007)",
+      "coverage": 0.8783,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9463,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9463,
+      "depth": 0.4444
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9451,
+      "depth": 0.4444
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9451,
+      "depth": 0.4444
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9439,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9439,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9439,
+      "depth": 0.4444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "set (Q36161)",
+      "coverage": 0.9439,
+      "depth": 0.4444
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.9439,
+      "depth": 0.4444
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9427,
+      "depth": 0.4444
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9427,
+      "depth": 0.4444
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "road (Q34442)",
+      "coverage": 0.9415,
+      "depth": 0.4444
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "road (Q34442)",
+      "coverage": 0.9415,
+      "depth": 0.4444
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "road (Q34442)",
+      "coverage": 0.9403,
+      "depth": 0.4444
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9403,
+      "depth": 0.4444
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9403,
+      "depth": 0.4444
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "road (Q34442)",
+      "coverage": 0.9403,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9988,
+      "depth": 0.3889
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9988,
+      "depth": 0.3889
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9988,
+      "depth": 0.3889
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9021,
+      "depth": 0.4444
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9726,
+      "depth": 0.3889
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "street (Q79007)",
+      "coverage": 0.8998,
+      "depth": 0.4444
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9702,
+      "depth": 0.3889
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9702,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "set (Q36161)",
+      "coverage": 0.969,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.969,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "system (Q58778)",
+      "coverage": 0.9678,
+      "depth": 0.3889
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9678,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9678,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9678,
+      "depth": 0.3889
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9678,
+      "depth": 0.3889
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9678,
+      "depth": 0.3889
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9666,
+      "depth": 0.3889
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9666,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "road (Q34442)",
+      "coverage": 0.9654,
+      "depth": 0.3889
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "system (Q58778)",
+      "coverage": 0.9642,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9463,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9463,
+      "depth": 0.3889
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "set (Q36161)",
+      "coverage": 0.9451,
+      "depth": 0.3889
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "set (Q36161)",
+      "coverage": 0.9451,
+      "depth": 0.3889
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "set (Q36161)",
+      "coverage": 0.9439,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9439,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9439,
+      "depth": 0.3889
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "set (Q36161)",
+      "coverage": 0.9439,
+      "depth": 0.3889
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "street (Q79007)",
+      "coverage": 0.858,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "physical object (Q223557)",
+      "coverage": 1.0,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "thoroughfare (Q83620)",
+      "coverage": 0.9988,
+      "depth": 0.3333
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "system (Q58778)",
+      "coverage": 0.9988,
+      "depth": 0.3333
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9033,
+      "depth": 0.3889
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9033,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9737,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9714,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9714,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9714,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.969,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.969,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "change (Q1150070)",
+      "coverage": 0.969,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "relation (Q930933)",
+      "coverage": 0.969,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "set (Q36161)",
+      "coverage": 0.969,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9678,
+      "depth": 0.3333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9678,
+      "depth": 0.3333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9678,
+      "depth": 0.3333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "system (Q58778)",
+      "coverage": 0.9678,
+      "depth": 0.3333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9678,
+      "depth": 0.3333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9678,
+      "depth": 0.3333
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9642,
+      "depth": 0.3333
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8878,
+      "depth": 0.3889
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8878,
+      "depth": 0.3889
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "change (Q1150070)",
+      "coverage": 0.8854,
+      "depth": 0.3889
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8854,
+      "depth": 0.3889
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "street (Q79007)",
+      "coverage": 0.8831,
+      "depth": 0.3889
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "street (Q79007)",
+      "coverage": 0.8831,
+      "depth": 0.3889
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "street (Q79007)",
+      "coverage": 0.8819,
+      "depth": 0.3889
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "street (Q79007)",
+      "coverage": 0.8819,
+      "depth": 0.3889
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9499,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9475,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9475,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9475,
+      "depth": 0.3333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9463,
+      "depth": 0.3333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9463,
+      "depth": 0.3333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9463,
+      "depth": 0.3333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9463,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9451,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9451,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9451,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9451,
+      "depth": 0.3333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9439,
+      "depth": 0.3333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9439,
+      "depth": 0.3333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "change (Q1150070)",
+      "coverage": 0.9439,
+      "depth": 0.3333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9439,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "physical object (Q223557)",
+      "coverage": 1.0,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.2778
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9988,
+      "depth": 0.2778
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "system (Q58778)",
+      "coverage": 0.9033,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9737,
+      "depth": 0.2778
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "system (Q58778)",
+      "coverage": 0.9714,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9714,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "system (Q58778)",
+      "coverage": 0.969,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "change (Q1150070)",
+      "coverage": 0.969,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "relation (Q930933)",
+      "coverage": 0.969,
+      "depth": 0.2778
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "system (Q58778)",
+      "coverage": 0.9678,
+      "depth": 0.2778
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9678,
+      "depth": 0.2778
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "system (Q58778)",
+      "coverage": 0.9678,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.2222
+    },
+    {
+      "domain": "street (Q79007)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9033,
+      "depth": 0.2778
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9714,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.969,
+      "depth": 0.2222
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9678,
+      "depth": 0.2222
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9678,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.1667
+    }
+  ]
+}

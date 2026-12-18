@@ -1,0 +1,129 @@
+{
+  "pid": "P7604",
+  "property_label": "supervised by",
+  "tau": 0.5,
+  "n_candidates": 81,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "public office (Q294414)",
+    "range": "public office (Q294414)",
+    "coverage": 0.5646,
+    "depth": 0.5333
+  },
+  "skyline": [
+    {
+      "domain": "public office (Q294414)",
+      "range": "public office (Q294414)",
+      "coverage": 0.5646,
+      "depth": 0.5333
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "public office (Q294414)",
+      "coverage": 0.5858,
+      "depth": 0.5
+    },
+    {
+      "domain": "public office (Q294414)",
+      "range": "position (Q4164871)",
+      "coverage": 0.5731,
+      "depth": 0.5
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "position (Q4164871)",
+      "coverage": 0.625,
+      "depth": 0.4667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "public office (Q294414)",
+      "coverage": 0.5922,
+      "depth": 0.3333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9513,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "position (Q4164871)",
+      "coverage": 0.6398,
+      "depth": 0.3
+    },
+    {
+      "domain": "public office (Q294414)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5742,
+      "depth": 0.3333
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6271,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9714,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.982,
+      "depth": 0.0667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9534,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "position (Q4164871)",
+      "coverage": 0.6409,
+      "depth": 0.2333
+    },
+    {
+      "domain": "public office (Q294414)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5763,
+      "depth": 0.2667
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6292,
+      "depth": 0.2333
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6282,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9735,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9894,
+      "depth": 0.0
+    },
+    {
+      "domain": "role (Q4897819)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6303,
+      "depth": 0.1667
+    }
+  ]
+}

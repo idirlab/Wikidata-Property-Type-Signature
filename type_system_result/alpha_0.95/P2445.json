@@ -1,0 +1,39 @@
+{
+  "pid": "P2445",
+  "property_label": "metasubclass of",
+  "tau": 0.5,
+  "n_candidates": 42,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "class (Q16889133)",
+    "coverage": 0.8696,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8696,
+      "depth": 0.4167
+    },
+    {
+      "domain": "metaclass (Q19478619)",
+      "range": "metaclass (Q19478619)",
+      "coverage": 0.6087,
+      "depth": 0.5556
+    },
+    {
+      "domain": "metaclass (Q19478619)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6522,
+      "depth": 0.4722
+    },
+    {
+      "domain": "fixed-order class (Q23959932)",
+      "range": "metaclass (Q19478619)",
+      "coverage": 0.5217,
+      "depth": 0.5556
+    }
+  ]
+}

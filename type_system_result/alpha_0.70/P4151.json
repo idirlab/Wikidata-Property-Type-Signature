@@ -1,0 +1,69 @@
+{
+  "pid": "P4151",
+  "property_label": "game mechanics",
+  "tau": 0.5,
+  "n_candidates": 366,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "game (Q11410)",
+    "range": "game mechanic (Q1751513)",
+    "coverage": 0.769,
+    "depth": 0.6182
+  },
+  "skyline": [
+    {
+      "domain": "game (Q11410)",
+      "range": "game mechanic (Q1751513)",
+      "coverage": 0.769,
+      "depth": 0.6182
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "game mechanic (Q1751513)",
+      "coverage": 0.7067,
+      "depth": 0.5727
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "game mechanic (Q1751513)",
+      "coverage": 0.7545,
+      "depth": 0.4364
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "game mechanic (Q1751513)",
+      "coverage": 0.7698,
+      "depth": 0.3909
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "game mechanic (Q1751513)",
+      "coverage": 0.6613,
+      "depth": 0.3909
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5751,
+      "depth": 0.3364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5156,
+      "depth": 0.2318
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5834,
+      "depth": 0.1864
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5765,
+      "depth": 0.1864
+    }
+  ]
+}

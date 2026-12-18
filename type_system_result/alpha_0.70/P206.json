@@ -1,0 +1,75 @@
+{
+  "pid": "P206",
+  "property_label": "located in or next to body of water",
+  "tau": 0.5,
+  "n_candidates": 955,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "region (Q82794)",
+    "range": "water area (Q2507626)",
+    "coverage": 0.6849,
+    "depth": 0.2167
+  },
+  "skyline": [
+    {
+      "domain": "region (Q82794)",
+      "range": "water area (Q2507626)",
+      "coverage": 0.6849,
+      "depth": 0.2167
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "water area (Q2507626)",
+      "coverage": 0.7595,
+      "depth": 0.1833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "water area (Q2507626)",
+      "coverage": 0.9005,
+      "depth": 0.1167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "open water (Q2479431)",
+      "coverage": 0.5067,
+      "depth": 0.2667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "water area (Q2507626)",
+      "coverage": 0.603,
+      "depth": 0.1833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "open water (Q2479431)",
+      "coverage": 0.5002,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "water area (Q2507626)",
+      "coverage": 0.5273,
+      "depth": 0.1833
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "land waters (Q863944)",
+      "coverage": 0.5034,
+      "depth": 0.1917
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "land waters (Q863944)",
+      "coverage": 0.511,
+      "depth": 0.1583
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "water area (Q2507626)",
+      "coverage": 0.5285,
+      "depth": 0.15
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P7486",
+  "property_label": "grammatical aspect",
+  "tau": 0.5,
+  "n_candidates": 120,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "idea (Q131841)",
+    "range": "abstract entity (Q7048977)",
+    "coverage": 1.0,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "idea (Q131841)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.625
+    },
+    {
+      "domain": "idea (Q131841)",
+      "range": "grammatical aspect (Q208084)",
+      "coverage": 0.5,
+      "depth": 1.0
+    },
+    {
+      "domain": "idea (Q131841)",
+      "range": "part of speech (Q82042)",
+      "coverage": 0.5,
+      "depth": 1.0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P546",
+  "property_label": "docking port",
+  "tau": 0.5,
+  "n_candidates": 2774,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q136433660)",
+    "range": "space station module (Q18812508)",
+    "coverage": 0.9783,
+    "depth": 0.4881
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q136433660)",
+      "range": "space station module (Q18812508)",
+      "coverage": 0.9783,
+      "depth": 0.4881
+    },
+    {
+      "domain": "spacecraft (Q40218)",
+      "range": "space station module (Q18812508)",
+      "coverage": 0.6957,
+      "depth": 0.7024
+    },
+    {
+      "domain": "space mission (Q2133344)",
+      "range": "space station module (Q18812508)",
+      "coverage": 0.5217,
+      "depth": 0.8452
+    }
+  ]
+}

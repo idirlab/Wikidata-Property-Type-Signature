@@ -1,0 +1,33 @@
+{
+  "pid": "P2389",
+  "property_label": "organization directed by the office or position",
+  "tau": 0.5,
+  "n_candidates": 208,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "position (Q4164871)",
+    "range": "organization (Q43229)",
+    "coverage": 0.9647,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "position (Q4164871)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9647,
+      "depth": 0.3333
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.611,
+      "depth": 0.4667
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.5526,
+      "depth": 0.4
+    }
+  ]
+}

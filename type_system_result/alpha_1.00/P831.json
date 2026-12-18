@@ -1,0 +1,861 @@
+{
+  "pid": "P831",
+  "property_label": "parent club",
+  "tau": 0.5,
+  "n_candidates": 1452,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.9499,
+    "depth": 0.6042
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9499,
+      "depth": 0.6042
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.95,
+      "depth": 0.5708
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9503,
+      "depth": 0.5375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.947,
+      "depth": 0.5375
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9472,
+      "depth": 0.5042
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9472,
+      "depth": 0.5042
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "club (Q988108)",
+      "coverage": 0.9497,
+      "depth": 0.4792
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9494,
+      "depth": 0.4792
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9503,
+      "depth": 0.4708
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9473,
+      "depth": 0.4708
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "club (Q988108)",
+      "coverage": 0.9233,
+      "depth": 0.4792
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9231,
+      "depth": 0.4792
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "multisports club (Q13580678)",
+      "coverage": 0.7761,
+      "depth": 0.575
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9962,
+      "depth": 0.4167
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "club (Q988108)",
+      "coverage": 0.9499,
+      "depth": 0.4458
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9496,
+      "depth": 0.4458
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "club (Q988108)",
+      "coverage": 0.9467,
+      "depth": 0.4458
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9464,
+      "depth": 0.4458
+    },
+    {
+      "domain": "college sports team (Q18558301)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.7538,
+      "depth": 0.575
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "multisports club (Q13580678)",
+      "coverage": 0.7913,
+      "depth": 0.5417
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9682,
+      "depth": 0.4167
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "multisports club (Q13580678)",
+      "coverage": 0.7758,
+      "depth": 0.5417
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.7652,
+      "depth": 0.5417
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9499,
+      "depth": 0.4167
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9967,
+      "depth": 0.3833
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.7588,
+      "depth": 0.5417
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "club (Q988108)",
+      "coverage": 0.9502,
+      "depth": 0.4125
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "club (Q988108)",
+      "coverage": 0.8014,
+      "depth": 0.5125
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.8012,
+      "depth": 0.5125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9499,
+      "depth": 0.4125
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9925,
+      "depth": 0.3833
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "club (Q988108)",
+      "coverage": 0.9469,
+      "depth": 0.4125
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "multisports club (Q13580678)",
+      "coverage": 0.8041,
+      "depth": 0.5083
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9466,
+      "depth": 0.4125
+    },
+    {
+      "domain": "student society (Q1685451)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.754,
+      "depth": 0.5417
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.997,
+      "depth": 0.3542
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9967,
+      "depth": 0.3542
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.7666,
+      "depth": 0.5083
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.95,
+      "depth": 0.3833
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.997,
+      "depth": 0.35
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9469,
+      "depth": 0.3833
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9926,
+      "depth": 0.35
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "club (Q988108)",
+      "coverage": 0.947,
+      "depth": 0.3792
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "club (Q988108)",
+      "coverage": 0.947,
+      "depth": 0.3792
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "club (Q988108)",
+      "coverage": 0.7982,
+      "depth": 0.4792
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.798,
+      "depth": 0.4792
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9467,
+      "depth": 0.3792
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9467,
+      "depth": 0.3792
+    },
+    {
+      "domain": "student organization (Q18457896)",
+      "range": "multisports club (Q13580678)",
+      "coverage": 0.7541,
+      "depth": 0.5083
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9685,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "club (Q988108)",
+      "coverage": 0.9242,
+      "depth": 0.3792
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.924,
+      "depth": 0.3792
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "non-governmental organization (Q79913)",
+      "coverage": 0.7679,
+      "depth": 0.4792
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "student society (Q1685451)",
+      "coverage": 0.7678,
+      "depth": 0.4792
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.8063,
+      "depth": 0.45
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9974,
+      "depth": 0.3208
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9971,
+      "depth": 0.3208
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "non-governmental organization (Q79913)",
+      "coverage": 0.7601,
+      "depth": 0.4792
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "student society (Q1685451)",
+      "coverage": 0.7598,
+      "depth": 0.4792
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9503,
+      "depth": 0.35
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.8015,
+      "depth": 0.45
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9929,
+      "depth": 0.3208
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9926,
+      "depth": 0.3208
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.947,
+      "depth": 0.35
+    },
+    {
+      "domain": "non-governmental organization (Q79913)",
+      "range": "non-governmental organization (Q79913)",
+      "coverage": 0.7541,
+      "depth": 0.4792
+    },
+    {
+      "domain": "non-governmental organization (Q79913)",
+      "range": "club (Q988108)",
+      "coverage": 0.7541,
+      "depth": 0.4792
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "club (Q988108)",
+      "coverage": 0.9502,
+      "depth": 0.3458
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9499,
+      "depth": 0.3458
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9931,
+      "depth": 0.3167
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9928,
+      "depth": 0.3167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "club (Q988108)",
+      "coverage": 0.9472,
+      "depth": 0.3458
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9469,
+      "depth": 0.3458
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9695,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "club (Q988108)",
+      "coverage": 0.9237,
+      "depth": 0.3458
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9236,
+      "depth": 0.3458
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "non-governmental organization (Q79913)",
+      "coverage": 0.7698,
+      "depth": 0.4458
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "student society (Q1685451)",
+      "coverage": 0.7693,
+      "depth": 0.4458
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.2875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9974,
+      "depth": 0.2875
+    },
+    {
+      "domain": "college sports team (Q18558301)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.754,
+      "depth": 0.45
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.8024,
+      "depth": 0.4167
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9934,
+      "depth": 0.2875
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9931,
+      "depth": 0.2875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.997,
+      "depth": 0.2833
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9472,
+      "depth": 0.3167
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9472,
+      "depth": 0.3167
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.7983,
+      "depth": 0.4167
+    },
+    {
+      "domain": "student organization (Q18457896)",
+      "range": "student society (Q1685451)",
+      "coverage": 0.7541,
+      "depth": 0.4458
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9932,
+      "depth": 0.2833
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.969,
+      "depth": 0.2833
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8066,
+      "depth": 0.3875
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "student organization (Q18457896)",
+      "coverage": 0.76,
+      "depth": 0.4167
+    },
+    {
+      "domain": "non-governmental organization (Q79913)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.7543,
+      "depth": 0.4167
+    },
+    {
+      "domain": "student society (Q1685451)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.7541,
+      "depth": 0.4167
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9938,
+      "depth": 0.2542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9503,
+      "depth": 0.2833
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9935,
+      "depth": 0.2542
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9935,
+      "depth": 0.2542
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9932,
+      "depth": 0.2542
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.9473,
+      "depth": 0.2833
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9699,
+      "depth": 0.2542
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9696,
+      "depth": 0.2542
+    },
+    {
+      "domain": "conceptual system (Q3622126)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9687,
+      "depth": 0.2542
+    },
+    {
+      "domain": "conceptual system (Q3622126)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9684,
+      "depth": 0.2542
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "student organization (Q18457896)",
+      "coverage": 0.7695,
+      "depth": 0.3833
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.997,
+      "depth": 0.2292
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.997,
+      "depth": 0.2292
+    },
+    {
+      "domain": "club (Q988108)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8027,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9974,
+      "depth": 0.2208
+    },
+    {
+      "domain": "student organization (Q18457896)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.7543,
+      "depth": 0.3833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.994,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9937,
+      "depth": 0.2208
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "object (Q488383)",
+      "coverage": 0.9685,
+      "depth": 0.2292
+    },
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9685,
+      "depth": 0.2292
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9695,
+      "depth": 0.2208
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9691,
+      "depth": 0.2208
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "object (Q488383)",
+      "coverage": 0.9974,
+      "depth": 0.1958
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9974,
+      "depth": 0.1958
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "object (Q488383)",
+      "coverage": 0.9929,
+      "depth": 0.1958
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9929,
+      "depth": 0.1958
+    },
+    {
+      "domain": "non-governmental organization (Q79913)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7544,
+      "depth": 0.3542
+    },
+    {
+      "domain": "voluntary association (Q48204)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7543,
+      "depth": 0.3542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9977,
+      "depth": 0.1625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9977,
+      "depth": 0.1625
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.9934,
+      "depth": 0.1625
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9934,
+      "depth": 0.1625
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "object (Q488383)",
+      "coverage": 0.9938,
+      "depth": 0.1292
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9938,
+      "depth": 0.1292
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.9935,
+      "depth": 0.1292
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9935,
+      "depth": 0.1292
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9699,
+      "depth": 0.1292
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9699,
+      "depth": 0.1292
+    },
+    {
+      "domain": "conceptual system (Q3622126)",
+      "range": "object (Q488383)",
+      "coverage": 0.9687,
+      "depth": 0.1292
+    },
+    {
+      "domain": "conceptual system (Q3622126)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9687,
+      "depth": 0.1292
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9977,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9977,
+      "depth": 0.0958
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.994,
+      "depth": 0.0958
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.994,
+      "depth": 0.0958
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9695,
+      "depth": 0.0958
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9695,
+      "depth": 0.0958
+    }
+  ]
+}

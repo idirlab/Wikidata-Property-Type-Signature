@@ -1,0 +1,63 @@
+{
+  "pid": "P6803",
+  "property_label": "taxon found at location",
+  "tau": 0.5,
+  "n_candidates": 185,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "territory (Q4835091)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.7839,
+    "depth": 0.4943
+  },
+  "skyline": [
+    {
+      "domain": "territory (Q4835091)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7839,
+      "depth": 0.4943
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9378,
+      "depth": 0.3693
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8682,
+      "depth": 0.3693
+    },
+    {
+      "domain": "landscape (Q107425)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5309,
+      "depth": 0.5568
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7052,
+      "depth": 0.3693
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5025,
+      "depth": 0.4318
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5035,
+      "depth": 0.3693
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5,
+      "depth": 0.3068
+    }
+  ]
+}

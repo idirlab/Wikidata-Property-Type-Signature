@@ -1,0 +1,99 @@
+{
+  "pid": "P1582",
+  "property_label": "natural product of taxon",
+  "tau": 0.5,
+  "n_candidates": 18,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.7109,
+    "depth": 0.1818
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7109,
+      "depth": 0.1818
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5015,
+      "depth": 0.2131
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7256,
+      "depth": 0.1364
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5039,
+      "depth": 0.1989
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5135,
+      "depth": 0.1676
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7261,
+      "depth": 0.0909
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5044,
+      "depth": 0.1534
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.514,
+      "depth": 0.1222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7293,
+      "depth": 0.0455
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5065,
+      "depth": 0.108
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5164,
+      "depth": 0.0767
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7311,
+      "depth": 0.0
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5071,
+      "depth": 0.0625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5172,
+      "depth": 0.0312
+    }
+  ]
+}

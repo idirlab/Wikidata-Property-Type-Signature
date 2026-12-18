@@ -1,0 +1,63 @@
+{
+  "pid": "P5872",
+  "property_label": "smells of",
+  "tau": 0.5,
+  "n_candidates": 31,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "product (Q2424752)",
+    "range": "odor (Q485537)",
+    "coverage": 0.5159,
+    "depth": 0.2103
+  },
+  "skyline": [
+    {
+      "domain": "product (Q2424752)",
+      "range": "odor (Q485537)",
+      "coverage": 0.5159,
+      "depth": 0.2103
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "odor (Q485537)",
+      "coverage": 0.5151,
+      "depth": 0.2103
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "odor (Q485537)",
+      "coverage": 0.5159,
+      "depth": 0.1718
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5814,
+      "depth": 0.0769
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5763,
+      "depth": 0.0769
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8565,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5822,
+      "depth": 0.0385
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5092,
+      "depth": 0.0385
+    }
+  ]
+}

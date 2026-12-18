@@ -1,0 +1,75 @@
+{
+  "pid": "P1049",
+  "property_label": "worshipped by",
+  "tau": 0.5,
+  "n_candidates": 114,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "mythical character (Q4271324)",
+    "range": "point of view (Q12558574)",
+    "coverage": 0.6934,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "mythical character (Q4271324)",
+      "range": "point of view (Q12558574)",
+      "coverage": 0.6934,
+      "depth": 0.2667
+    },
+    {
+      "domain": "mythical entity (Q24334685)",
+      "range": "point of view (Q12558574)",
+      "coverage": 0.7381,
+      "depth": 0.2333
+    },
+    {
+      "domain": "deity (Q178885)",
+      "range": "point of view (Q12558574)",
+      "coverage": 0.562,
+      "depth": 0.2667
+    },
+    {
+      "domain": "mythical character (Q4271324)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7976,
+      "depth": 0.1
+    },
+    {
+      "domain": "mythical entity (Q24334685)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8448,
+      "depth": 0.0667
+    },
+    {
+      "domain": "deity (Q178885)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6631,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8916,
+      "depth": 0.0333
+    },
+    {
+      "domain": "mythical entity (Q24334685)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5045,
+      "depth": 0.1
+    },
+    {
+      "domain": "fictional entity (Q14897293)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5017,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5631,
+      "depth": 0.0333
+    }
+  ]
+}

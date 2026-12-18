@@ -1,0 +1,33 @@
+{
+  "pid": "P3781",
+  "property_label": "has active ingredient",
+  "tau": 0.5,
+  "n_candidates": 196,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "pharmaceutical product (Q28885102)",
+    "range": "type of chemical entity (Q113145171)",
+    "coverage": 0.7496,
+    "depth": 0.3205
+  },
+  "skyline": [
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7496,
+      "depth": 0.3205
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8366,
+      "depth": 0.2538
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9301,
+      "depth": 0.1538
+    }
+  ]
+}

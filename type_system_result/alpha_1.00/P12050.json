@@ -1,0 +1,33 @@
+{
+  "pid": "P12050",
+  "property_label": "demo of",
+  "tau": 0.5,
+  "n_candidates": 2016,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "game demo (Q1755420)",
+    "range": "video game (Q7889)",
+    "coverage": 0.974,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "game demo (Q1755420)",
+      "range": "video game (Q7889)",
+      "coverage": 0.974,
+      "depth": 0.5625
+    },
+    {
+      "domain": "trial version (Q118869418)",
+      "range": "video game (Q7889)",
+      "coverage": 0.987,
+      "depth": 0.5
+    },
+    {
+      "domain": "trial version (Q118869418)",
+      "range": "software (Q7397)",
+      "coverage": 1.0,
+      "depth": 0.4375
+    }
+  ]
+}

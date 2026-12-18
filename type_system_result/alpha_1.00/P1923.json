@@ -1,0 +1,3693 @@
+{
+  "pid": "P1923",
+  "property_label": "participating team",
+  "tau": 0.5,
+  "n_candidates": 1313,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.9895,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9895,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9893,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9902,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9898,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9897,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9877,
+      "depth": 0.3333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9811,
+      "depth": 0.3333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9811,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9672,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9672,
+      "depth": 0.3333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9924,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9923,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9919,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9918,
+      "depth": 0.3
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9906,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9903,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9898,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9897,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9893,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9893,
+      "depth": 0.3
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9893,
+      "depth": 0.3
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9892,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9892,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9892,
+      "depth": 0.3
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9881,
+      "depth": 0.3
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9836,
+      "depth": 0.3
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9836,
+      "depth": 0.3
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9819,
+      "depth": 0.3
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9812,
+      "depth": 0.3
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9812,
+      "depth": 0.3
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.981,
+      "depth": 0.3
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.981,
+      "depth": 0.3
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9807,
+      "depth": 0.3
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "being (Q24229398)",
+      "coverage": 0.968,
+      "depth": 0.3
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9668,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7953,
+      "depth": 0.3667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9931,
+      "depth": 0.2667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9926,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9925,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9923,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9919,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9919,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9907,
+      "depth": 0.2667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9907,
+      "depth": 0.2667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9906,
+      "depth": 0.2667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9902,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9901,
+      "depth": 0.2667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "being (Q24229398)",
+      "coverage": 0.99,
+      "depth": 0.2667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "being (Q24229398)",
+      "coverage": 0.99,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9899,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9897,
+      "depth": 0.2667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9897,
+      "depth": 0.2667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9897,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9897,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9897,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9893,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "system (Q58778)",
+      "coverage": 0.9893,
+      "depth": 0.2667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9881,
+      "depth": 0.2667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9877,
+      "depth": 0.2667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9876,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9847,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9846,
+      "depth": 0.2667
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9844,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9837,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9837,
+      "depth": 0.2667
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9832,
+      "depth": 0.2667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "being (Q24229398)",
+      "coverage": 0.982,
+      "depth": 0.2667
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.982,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9818,
+      "depth": 0.2667
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9811,
+      "depth": 0.2667
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9811,
+      "depth": 0.2667
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.981,
+      "depth": 0.2667
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.981,
+      "depth": 0.2667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9808,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9806,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9681,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9672,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9672,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7957,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "team (Q327245)",
+      "coverage": 0.7953,
+      "depth": 0.3333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7884,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7826,
+      "depth": 0.3333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9945,
+      "depth": 0.2333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9943,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9942,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9941,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9932,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9932,
+      "depth": 0.2333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9927,
+      "depth": 0.2333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9927,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9925,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9924,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9923,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9923,
+      "depth": 0.2333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9918,
+      "depth": 0.2333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9918,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9914,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9914,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9907,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9907,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9907,
+      "depth": 0.2333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9905,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9905,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9903,
+      "depth": 0.2333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9903,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9902,
+      "depth": 0.2333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9901,
+      "depth": 0.2333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9901,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9897,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9897,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9897,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "system (Q58778)",
+      "coverage": 0.9897,
+      "depth": 0.2333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9892,
+      "depth": 0.2333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9881,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9881,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9855,
+      "depth": 0.2333
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9845,
+      "depth": 0.2333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9845,
+      "depth": 0.2333
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9836,
+      "depth": 0.2333
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9836,
+      "depth": 0.2333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9832,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9831,
+      "depth": 0.2333
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9821,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9819,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9819,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9818,
+      "depth": 0.2333
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9812,
+      "depth": 0.2333
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9812,
+      "depth": 0.2333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9811,
+      "depth": 0.2333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9811,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9811,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "system (Q58778)",
+      "coverage": 0.9811,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.981,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "organization (Q43229)",
+      "coverage": 0.981,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9806,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.968,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9672,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "system (Q58778)",
+      "coverage": 0.9672,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.798,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7975,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7957,
+      "depth": 0.3
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "team (Q327245)",
+      "coverage": 0.7957,
+      "depth": 0.3
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7953,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7953,
+      "depth": 0.3
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7905,
+      "depth": 0.3
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7884,
+      "depth": 0.3
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7883,
+      "depth": 0.3
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9953,
+      "depth": 0.2
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9949,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9948,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9946,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9943,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9942,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9933,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9933,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9931,
+      "depth": 0.2
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9928,
+      "depth": 0.2
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9927,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9926,
+      "depth": 0.2
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9925,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9923,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9923,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9923,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "system (Q58778)",
+      "coverage": 0.9923,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9922,
+      "depth": 0.2
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9919,
+      "depth": 0.2
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9919,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9919,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "system (Q58778)",
+      "coverage": 0.9918,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9918,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9917,
+      "depth": 0.2
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9908,
+      "depth": 0.2
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "object (Q488383)",
+      "coverage": 0.9907,
+      "depth": 0.2
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9907,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9907,
+      "depth": 0.2
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9906,
+      "depth": 0.2
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9906,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9905,
+      "depth": 0.2
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9904,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.99,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "being (Q24229398)",
+      "coverage": 0.99,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.99,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9899,
+      "depth": 0.2
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "system (Q58778)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9893,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "system (Q58778)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "system (Q58778)",
+      "coverage": 0.9892,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9877,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9856,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9847,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9846,
+      "depth": 0.2
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9845,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9844,
+      "depth": 0.2
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9837,
+      "depth": 0.2
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9837,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9836,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "system (Q58778)",
+      "coverage": 0.9836,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.982,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "object (Q488383)",
+      "coverage": 0.982,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.982,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9819,
+      "depth": 0.2
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9819,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9819,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9818,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9812,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "system (Q58778)",
+      "coverage": 0.9812,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9811,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.981,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "system (Q58778)",
+      "coverage": 0.981,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "organization (Q43229)",
+      "coverage": 0.981,
+      "depth": 0.2
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9807,
+      "depth": 0.2
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9681,
+      "depth": 0.2
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "object (Q488383)",
+      "coverage": 0.9681,
+      "depth": 0.2
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9681,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.798,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7977,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7976,
+      "depth": 0.2667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7958,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7957,
+      "depth": 0.2667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "team (Q327245)",
+      "coverage": 0.7957,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "information (Q11028)",
+      "coverage": 0.7954,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7954,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7954,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7907,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7905,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9981,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.998,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9956,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9954,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9951,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.995,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9943,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9943,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9941,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9941,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9934,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "object (Q488383)",
+      "coverage": 0.9932,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9932,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9932,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9931,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.993,
+      "depth": 0.1667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9928,
+      "depth": 0.1667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "object (Q488383)",
+      "coverage": 0.9927,
+      "depth": 0.1667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9927,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9927,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9926,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9925,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9924,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9924,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "system (Q58778)",
+      "coverage": 0.9923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9919,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "system (Q58778)",
+      "coverage": 0.9919,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9914,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9914,
+      "depth": 0.1667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9908,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "object (Q488383)",
+      "coverage": 0.9907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9906,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9905,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9905,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9902,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9902,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "being (Q24229398)",
+      "coverage": 0.99,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "system (Q58778)",
+      "coverage": 0.9897,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9897,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "system (Q58778)",
+      "coverage": 0.9897,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5731,
+      "depth": 0.3333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9892,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9892,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9877,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9854,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9847,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.9847,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9845,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "object (Q488383)",
+      "coverage": 0.9845,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9845,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9844,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9837,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "system (Q58778)",
+      "coverage": 0.9837,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9821,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "object (Q488383)",
+      "coverage": 0.9821,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9821,
+      "depth": 0.1667
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "entity (Q35120)",
+      "coverage": 0.982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9819,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9819,
+      "depth": 0.1667
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9818,
+      "depth": 0.1667
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9811,
+      "depth": 0.1667
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9811,
+      "depth": 0.1667
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9811,
+      "depth": 0.1667
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "system (Q58778)",
+      "coverage": 0.981,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9681,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.8,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7997,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7981,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.798,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "team (Q327245)",
+      "coverage": 0.798,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7978,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7975,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "information (Q11028)",
+      "coverage": 0.7958,
+      "depth": 0.2333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "team (Q327245)",
+      "coverage": 0.7958,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7957,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7957,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7953,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7896,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "information (Q11028)",
+      "coverage": 0.7884,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7884,
+      "depth": 0.2333
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7884,
+      "depth": 0.2333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7884,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7837,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "information (Q11028)",
+      "coverage": 0.7826,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7826,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7826,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9989,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9963,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9957,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9952,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9951,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9946,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9946,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9943,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "system (Q58778)",
+      "coverage": 0.9943,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9942,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9942,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9941,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "system (Q58778)",
+      "coverage": 0.9941,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9933,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9933,
+      "depth": 0.1333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9933,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9932,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9931,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9928,
+      "depth": 0.1333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9928,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.9928,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9928,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9926,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9924,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "system (Q58778)",
+      "coverage": 0.9924,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9922,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9917,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9917,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9915,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "system (Q58778)",
+      "coverage": 0.9914,
+      "depth": 0.1333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9908,
+      "depth": 0.1333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "object (Q488383)",
+      "coverage": 0.9908,
+      "depth": 0.1333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9908,
+      "depth": 0.1333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9907,
+      "depth": 0.1333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9906,
+      "depth": 0.1333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "object (Q488383)",
+      "coverage": 0.9906,
+      "depth": 0.1333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9906,
+      "depth": 0.1333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.1333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9901,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.99,
+      "depth": 0.1333
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "being (Q24229398)",
+      "coverage": 0.5735,
+      "depth": 0.3
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.5731,
+      "depth": 0.3
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9892,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9892,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "system (Q58778)",
+      "coverage": 0.9892,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9892,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9856,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9856,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9856,
+      "depth": 0.1333
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9846,
+      "depth": 0.1333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9846,
+      "depth": 0.1333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "object (Q488383)",
+      "coverage": 0.9846,
+      "depth": 0.1333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9846,
+      "depth": 0.1333
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9821,
+      "depth": 0.1333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.982,
+      "depth": 0.1333
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.982,
+      "depth": 0.1333
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "object (Q488383)",
+      "coverage": 0.9819,
+      "depth": 0.1333
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9819,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9819,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9811,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "system (Q58778)",
+      "coverage": 0.9811,
+      "depth": 0.1333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8004,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.8002,
+      "depth": 0.2
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "team (Q327245)",
+      "coverage": 0.8,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7999,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7999,
+      "depth": 0.2
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7982,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7981,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "information (Q11028)",
+      "coverage": 0.798,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "concept (Q151885)",
+      "coverage": 0.798,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.798,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "team (Q327245)",
+      "coverage": 0.798,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7977,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7977,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7977,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "information (Q11028)",
+      "coverage": 0.7976,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7976,
+      "depth": 0.2
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7976,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "information (Q11028)",
+      "coverage": 0.7958,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7958,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7958,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "information (Q11028)",
+      "coverage": 0.7954,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7954,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7954,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "information (Q11028)",
+      "coverage": 0.7954,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7953,
+      "depth": 0.2
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7953,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7953,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7918,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "information (Q11028)",
+      "coverage": 0.7906,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7906,
+      "depth": 0.2
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7906,
+      "depth": 0.2
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7897,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7896,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7895,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "information (Q11028)",
+      "coverage": 0.7885,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7884,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7884,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "information (Q11028)",
+      "coverage": 0.7884,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7884,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7884,
+      "depth": 0.2
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7837,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.999,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.998,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.998,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9954,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.9954,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9954,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9952,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9951,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.995,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.995,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.995,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9947,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.9946,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9942,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system (Q58778)",
+      "coverage": 0.9942,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9934,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "object (Q488383)",
+      "coverage": 0.9934,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9934,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9933,
+      "depth": 0.1
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9929,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9925,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9924,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9923,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9923,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9917,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9917,
+      "depth": 0.1
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9909,
+      "depth": 0.1
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9907,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9901,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9901,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.99,
+      "depth": 0.1
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5735,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5731,
+      "depth": 0.2667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9892,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.9892,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9856,
+      "depth": 0.1
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9846,
+      "depth": 0.1
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.982,
+      "depth": 0.1
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "object (Q488383)",
+      "coverage": 0.982,
+      "depth": 0.1
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.982,
+      "depth": 0.1
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "entity (Q35120)",
+      "coverage": 0.982,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.8033,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8005,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8004,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "team (Q327245)",
+      "coverage": 0.8002,
+      "depth": 0.1667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7982,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "information (Q11028)",
+      "coverage": 0.798,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "concept (Q151885)",
+      "coverage": 0.798,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.798,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7978,
+      "depth": 0.1667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7978,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "information (Q11028)",
+      "coverage": 0.7976,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7976,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7976,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "information (Q11028)",
+      "coverage": 0.7958,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "information (Q11028)",
+      "coverage": 0.7958,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7958,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7958,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7958,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7958,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7931,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rivalry (Q1139327)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7919,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7918,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "information (Q11028)",
+      "coverage": 0.7907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "information (Q11028)",
+      "coverage": 0.7906,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7906,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7906,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7897,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7896,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9988,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.998,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.998,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9957,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9957,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9956,
+      "depth": 0.0667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9954,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9952,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9952,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9951,
+      "depth": 0.0667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9951,
+      "depth": 0.0667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9935,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9927,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9926,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9926,
+      "depth": 0.0667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9924,
+      "depth": 0.0667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9901,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9901,
+      "depth": 0.0667
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.5735,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "system (Q58778)",
+      "coverage": 0.5731,
+      "depth": 0.2333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9821,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "team (Q327245)",
+      "coverage": 0.8033,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8024,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8022,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8005,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8004,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8001,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "information (Q11028)",
+      "coverage": 0.8001,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7999,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "information (Q11028)",
+      "coverage": 0.7998,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7998,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7998,
+      "depth": 0.1333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7983,
+      "depth": 0.1333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7983,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "information (Q11028)",
+      "coverage": 0.7981,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "concept (Q151885)",
+      "coverage": 0.798,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.798,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7977,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "information (Q11028)",
+      "coverage": 0.7976,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7975,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7975,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "information (Q11028)",
+      "coverage": 0.7954,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7954,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7954,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7932,
+      "depth": 0.1333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7919,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7896,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "information (Q11028)",
+      "coverage": 0.7884,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7884,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7884,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.999,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.999,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9989,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9958,
+      "depth": 0.0333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9953,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9927,
+      "depth": 0.0333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.0333
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5735,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "object (Q488383)",
+      "coverage": 0.5735,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5735,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8026,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8025,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8023,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8023,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8005,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "information (Q11028)",
+      "coverage": 0.8003,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8003,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8003,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8001,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "information (Q11028)",
+      "coverage": 0.7999,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7999,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7999,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7978,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "information (Q11028)",
+      "coverage": 0.7978,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7978,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7978,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7977,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "information (Q11028)",
+      "coverage": 0.7954,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "concept (Q151885)",
+      "coverage": 0.7954,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.7954,
+      "depth": 0.1
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7897,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9991,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8058,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "information (Q11028)",
+      "coverage": 0.8034,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8033,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8033,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8027,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8024,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8002,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7978,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8059,
+      "depth": 0.0333
+    }
+  ]
+}

@@ -1,0 +1,1281 @@
+{
+  "pid": "P5248",
+  "property_label": "medical evacuation to",
+  "tau": 0.5,
+  "n_candidates": 3065,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "social issue (Q1920219)",
+    "range": "building (Q41176)",
+    "coverage": 0.8689,
+    "depth": 0.7014
+  },
+  "skyline": [
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "building (Q41176)",
+      "coverage": 0.8689,
+      "depth": 0.7014
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.8607,
+      "depth": 0.7014
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.8525,
+      "depth": 0.7014
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.8279,
+      "depth": 0.7014
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "building (Q41176)",
+      "coverage": 0.9672,
+      "depth": 0.5903
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.959,
+      "depth": 0.5903
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9508,
+      "depth": 0.5903
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.877,
+      "depth": 0.6389
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9262,
+      "depth": 0.5903
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.8607,
+      "depth": 0.6389
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.8361,
+      "depth": 0.6389
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9754,
+      "depth": 0.5278
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.959,
+      "depth": 0.5278
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9344,
+      "depth": 0.5278
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "building (Q41176)",
+      "coverage": 0.9836,
+      "depth": 0.4792
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "building (Q41176)",
+      "coverage": 0.9836,
+      "depth": 0.4792
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8525,
+      "depth": 0.5764
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.9754,
+      "depth": 0.4792
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.9754,
+      "depth": 0.4792
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9672,
+      "depth": 0.4792
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9672,
+      "depth": 0.4792
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9836,
+      "depth": 0.4653
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "building (Q41176)",
+      "coverage": 0.9508,
+      "depth": 0.4792
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9672,
+      "depth": 0.4653
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9426,
+      "depth": 0.4792
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.9426,
+      "depth": 0.4792
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9426,
+      "depth": 0.4792
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "organization (Q43229)",
+      "coverage": 0.959,
+      "depth": 0.4653
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9344,
+      "depth": 0.4792
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "building (Q41176)",
+      "coverage": 0.8525,
+      "depth": 0.5347
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.8443,
+      "depth": 0.5347
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "building (Q41176)",
+      "coverage": 0.9836,
+      "depth": 0.4236
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9918,
+      "depth": 0.4167
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9918,
+      "depth": 0.4167
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9098,
+      "depth": 0.4792
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.8361,
+      "depth": 0.5347
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.9754,
+      "depth": 0.4236
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9672,
+      "depth": 0.4236
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "building (Q41176)",
+      "coverage": 0.9672,
+      "depth": 0.4236
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.9754,
+      "depth": 0.4167
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.9754,
+      "depth": 0.4167
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.959,
+      "depth": 0.4236
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.8115,
+      "depth": 0.5347
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9836,
+      "depth": 0.4028
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "system (Q58778)",
+      "coverage": 0.9836,
+      "depth": 0.4028
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9508,
+      "depth": 0.4236
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.959,
+      "depth": 0.4167
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9426,
+      "depth": 0.4236
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9508,
+      "depth": 0.4167
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9508,
+      "depth": 0.4167
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "building (Q41176)",
+      "coverage": 0.8689,
+      "depth": 0.4792
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.9426,
+      "depth": 0.4167
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.8607,
+      "depth": 0.4792
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9262,
+      "depth": 0.4236
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.8525,
+      "depth": 0.4792
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.8607,
+      "depth": 0.4722
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "building (Q41176)",
+      "coverage": 0.9836,
+      "depth": 0.3681
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "building (Q41176)",
+      "coverage": 0.9836,
+      "depth": 0.3681
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9918,
+      "depth": 0.3611
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.3542
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.3542
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.918,
+      "depth": 0.4167
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.8443,
+      "depth": 0.4722
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.6148,
+      "depth": 0.6458
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "building (Q41176)",
+      "coverage": 0.6148,
+      "depth": 0.6458
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.9754,
+      "depth": 0.3681
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.9754,
+      "depth": 0.3681
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.8279,
+      "depth": 0.4792
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.6066,
+      "depth": 0.6458
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.6066,
+      "depth": 0.6458
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "building (Q41176)",
+      "coverage": 0.6066,
+      "depth": 0.6458
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9672,
+      "depth": 0.3681
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.9672,
+      "depth": 0.3681
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.9754,
+      "depth": 0.3611
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9754,
+      "depth": 0.3611
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9836,
+      "depth": 0.3542
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9836,
+      "depth": 0.3542
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.5984,
+      "depth": 0.6458
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "building (Q41176)",
+      "coverage": 0.8852,
+      "depth": 0.4236
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9754,
+      "depth": 0.3542
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9754,
+      "depth": 0.3542
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.8197,
+      "depth": 0.4722
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.959,
+      "depth": 0.3611
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.877,
+      "depth": 0.4236
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9672,
+      "depth": 0.3542
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.582,
+      "depth": 0.6458
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9426,
+      "depth": 0.3681
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.9426,
+      "depth": 0.3681
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9508,
+      "depth": 0.3611
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.8689,
+      "depth": 0.4236
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.877,
+      "depth": 0.4167
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5738,
+      "depth": 0.6458
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9508,
+      "depth": 0.3542
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9344,
+      "depth": 0.3611
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9426,
+      "depth": 0.3542
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.8607,
+      "depth": 0.4167
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.6311,
+      "depth": 0.5903
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "building (Q41176)",
+      "coverage": 0.6311,
+      "depth": 0.5903
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.8443,
+      "depth": 0.4236
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.623,
+      "depth": 0.5903
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9918,
+      "depth": 0.3056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9918,
+      "depth": 0.3056
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.2986
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.623,
+      "depth": 0.5833
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.2917
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.2917
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.2917
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.2917
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.8361,
+      "depth": 0.4167
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9344,
+      "depth": 0.3403
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.6066,
+      "depth": 0.5903
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "building (Q41176)",
+      "coverage": 0.6066,
+      "depth": 0.5903
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.6148,
+      "depth": 0.5833
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.6148,
+      "depth": 0.5833
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.9754,
+      "depth": 0.3056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.9754,
+      "depth": 0.3056
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9836,
+      "depth": 0.2986
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9836,
+      "depth": 0.2986
+    },
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8361,
+      "depth": 0.4097
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.6721,
+      "depth": 0.5347
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "building (Q41176)",
+      "coverage": 0.6721,
+      "depth": 0.5347
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.5984,
+      "depth": 0.5903
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5984,
+      "depth": 0.5903
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.6066,
+      "depth": 0.5833
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9754,
+      "depth": 0.2986
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.8934,
+      "depth": 0.3611
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.6639,
+      "depth": 0.5347
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.5902,
+      "depth": 0.5903
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "building (Q41176)",
+      "coverage": 0.5902,
+      "depth": 0.5903
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9672,
+      "depth": 0.2986
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.582,
+      "depth": 0.5903
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.5902,
+      "depth": 0.5833
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9508,
+      "depth": 0.3056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.9508,
+      "depth": 0.3056
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "organization (Q43229)",
+      "coverage": 0.959,
+      "depth": 0.2986
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.877,
+      "depth": 0.3611
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9672,
+      "depth": 0.2917
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "system (Q58778)",
+      "coverage": 0.9672,
+      "depth": 0.2917
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5738,
+      "depth": 0.5903
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.582,
+      "depth": 0.5833
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.6393,
+      "depth": 0.5347
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.6393,
+      "depth": 0.5278
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.5574,
+      "depth": 0.5903
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "building (Q41176)",
+      "coverage": 0.5574,
+      "depth": 0.5903
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5574,
+      "depth": 0.5903
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.8525,
+      "depth": 0.3611
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "health care structure (Q30139652)",
+      "coverage": 0.623,
+      "depth": 0.5347
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "building (Q41176)",
+      "coverage": 0.623,
+      "depth": 0.5347
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.6311,
+      "depth": 0.5278
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.5492,
+      "depth": 0.5903
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.2431
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 1.0,
+      "depth": 0.2431
+    },
+    {
+      "domain": "cause of death (Q1931388)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8525,
+      "depth": 0.3542
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.6148,
+      "depth": 0.5347
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.2361
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.2361
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.6148,
+      "depth": 0.5278
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9836,
+      "depth": 0.2431
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9836,
+      "depth": 0.2431
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.6803,
+      "depth": 0.4722
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.6066,
+      "depth": 0.5278
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.6066,
+      "depth": 0.5278
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5246,
+      "depth": 0.5903
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9754,
+      "depth": 0.2431
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9754,
+      "depth": 0.2431
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9836,
+      "depth": 0.2361
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "system (Q58778)",
+      "coverage": 0.9836,
+      "depth": 0.2361
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.6721,
+      "depth": 0.4722
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5902,
+      "depth": 0.5347
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5984,
+      "depth": 0.5278
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5902,
+      "depth": 0.5278
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5984,
+      "depth": 0.5208
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.582,
+      "depth": 0.5278
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5902,
+      "depth": 0.5208
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.6475,
+      "depth": 0.4722
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8689,
+      "depth": 0.2986
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5656,
+      "depth": 0.5278
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.5656,
+      "depth": 0.5278
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9508,
+      "depth": 0.2292
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9508,
+      "depth": 0.2292
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.6311,
+      "depth": 0.4722
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5574,
+      "depth": 0.5278
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.623,
+      "depth": 0.4722
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.1806
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.1806
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.1806
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.1806
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "building (Q41176)",
+      "coverage": 0.5328,
+      "depth": 0.5347
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6148,
+      "depth": 0.4653
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.5328,
+      "depth": 0.5278
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.918,
+      "depth": 0.2292
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "medical organization (Q4287745)",
+      "coverage": 0.5984,
+      "depth": 0.4722
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.5164,
+      "depth": 0.5347
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "building (Q41176)",
+      "coverage": 0.5082,
+      "depth": 0.5347
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5902,
+      "depth": 0.4653
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6557,
+      "depth": 0.4097
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5738,
+      "depth": 0.4653
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9508,
+      "depth": 0.1736
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9344,
+      "depth": 0.1736
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "organization (Q43229)",
+      "coverage": 0.541,
+      "depth": 0.4653
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6066,
+      "depth": 0.4097
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5246,
+      "depth": 0.4722
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5,
+      "depth": 0.4722
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9508,
+      "depth": 0.1181
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9508,
+      "depth": 0.1181
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "building (Q41176)",
+      "coverage": 0.5738,
+      "depth": 0.3681
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5082,
+      "depth": 0.4097
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.5574,
+      "depth": 0.3681
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5328,
+      "depth": 0.3681
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5656,
+      "depth": 0.3056
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5492,
+      "depth": 0.2431
+    }
+  ]
+}

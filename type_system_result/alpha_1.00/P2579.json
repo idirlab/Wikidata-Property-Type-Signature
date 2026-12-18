@@ -1,0 +1,105 @@
+{
+  "pid": "P2579",
+  "property_label": "studied by",
+  "tau": 0.5,
+  "n_candidates": 17,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "type (Q21146257)",
+    "coverage": 0.5486,
+    "depth": 0.1333
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5486,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.5465,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5509,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.5485,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.5474,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5663,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.5531,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "information (Q11028)",
+      "coverage": 0.5524,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "concept (Q151885)",
+      "coverage": 0.5518,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "content (Q12488383)",
+      "coverage": 0.551,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.5506,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.5691,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5615,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5584,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5774,
+      "depth": 0.0
+    }
+  ]
+}

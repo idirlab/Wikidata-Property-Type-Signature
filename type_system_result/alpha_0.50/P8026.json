@@ -1,0 +1,27 @@
+{
+  "pid": "P8026",
+  "property_label": "LiverTox likelihood score",
+  "tau": 0.5,
+  "n_candidates": 266,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "LiverTox toxicity likelihood category (Q112845071)",
+    "coverage": 0.8525,
+    "depth": 0.5673
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.8525,
+      "depth": 0.5673
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.8525,
+      "depth": 0.5048
+    }
+  ]
+}

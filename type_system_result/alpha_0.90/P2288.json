@@ -1,0 +1,45 @@
+{
+  "pid": "P2288",
+  "property_label": "lymphatic drainage",
+  "tau": 0.5,
+  "n_candidates": 155,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "organ part (Q27162596)",
+    "coverage": 0.7403,
+    "depth": 0.3125
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "organ part (Q27162596)",
+      "coverage": 0.7403,
+      "depth": 0.3125
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "lymph node (Q170758)",
+      "coverage": 0.5195,
+      "depth": 0.4167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "general anatomical term (Q28843519)",
+      "coverage": 0.7273,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "lymph node (Q170758)",
+      "coverage": 0.6234,
+      "depth": 0.3056
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "particular anatomical entity (Q112826975)",
+      "coverage": 0.7403,
+      "depth": 0.1875
+    }
+  ]
+}

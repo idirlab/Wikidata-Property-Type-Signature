@@ -1,0 +1,27 @@
+{
+  "pid": "P2500",
+  "property_label": "league level below",
+  "tau": 0.5,
+  "n_candidates": 8836,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports season (Q27020041)",
+    "range": "recurring sporting event (Q18608583)",
+    "coverage": 0.8101,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "sports season (Q27020041)",
+      "range": "recurring sporting event (Q18608583)",
+      "coverage": 0.8101,
+      "depth": 0.5556
+    },
+    {
+      "domain": "sports season (Q27020041)",
+      "range": "sports season (Q27020041)",
+      "coverage": 0.6322,
+      "depth": 0.5556
+    }
+  ]
+}

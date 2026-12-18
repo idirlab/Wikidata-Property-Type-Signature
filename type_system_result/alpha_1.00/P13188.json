@@ -1,0 +1,1875 @@
+{
+  "pid": "P13188",
+  "property_label": "meeting of",
+  "tau": 0.5,
+  "n_candidates": 4022,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "meeting (Q2761147)",
+    "range": "state power (Q2324993)",
+    "coverage": 0.9068,
+    "depth": 0.7222
+  },
+  "skyline": [
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.9068,
+      "depth": 0.7222
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.9065,
+      "depth": 0.7222
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9884,
+      "depth": 0.5556
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9843,
+      "depth": 0.5556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.9064,
+      "depth": 0.6111
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.9058,
+      "depth": 0.6111
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9887,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9771,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9768,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.9758,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.9754,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9066,
+      "depth": 0.5556
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9063,
+      "depth": 0.5556
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.7758,
+      "depth": 0.6667
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.7757,
+      "depth": 0.6667
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.7755,
+      "depth": 0.6667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9888,
+      "depth": 0.4444
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9885,
+      "depth": 0.4444
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9883,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9844,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9842,
+      "depth": 0.4444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9834,
+      "depth": 0.4444
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9831,
+      "depth": 0.4444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "state power (Q2324993)",
+      "coverage": 0.9069,
+      "depth": 0.5
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9888,
+      "depth": 0.3889
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9886,
+      "depth": 0.3889
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "system (Q58778)",
+      "coverage": 0.9884,
+      "depth": 0.3889
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "system (Q58778)",
+      "coverage": 0.9843,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9774,
+      "depth": 0.3889
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9773,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9764,
+      "depth": 0.3889
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9759,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.9753,
+      "depth": 0.3889
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.975,
+      "depth": 0.3889
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.849,
+      "depth": 0.5
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.8485,
+      "depth": 0.5
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9062,
+      "depth": 0.4444
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9056,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.841,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7448,
+      "depth": 0.5556
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7443,
+      "depth": 0.5556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9898,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9893,
+      "depth": 0.3333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9893,
+      "depth": 0.3333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9891,
+      "depth": 0.3333
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "object (Q488383)",
+      "coverage": 0.989,
+      "depth": 0.3333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9889,
+      "depth": 0.3333
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9888,
+      "depth": 0.3333
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9888,
+      "depth": 0.3333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9887,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "system (Q58778)",
+      "coverage": 0.9887,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9847,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9846,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "object (Q488383)",
+      "coverage": 0.9846,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9846,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9834,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9833,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9831,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.983,
+      "depth": 0.3333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "system (Q58778)",
+      "coverage": 0.9774,
+      "depth": 0.3333
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.977,
+      "depth": 0.3333
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9769,
+      "depth": 0.3333
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "property (Q937228)",
+      "coverage": 0.9074,
+      "depth": 0.3889
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "property (Q937228)",
+      "coverage": 0.9069,
+      "depth": 0.3889
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.843,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8429,
+      "depth": 0.4444
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.8424,
+      "depth": 0.4444
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.8423,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.842,
+      "depth": 0.4444
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.8413,
+      "depth": 0.4444
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.8412,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.8409,
+      "depth": 0.4444
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.7756,
+      "depth": 0.5
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.7755,
+      "depth": 0.5
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.7753,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.701,
+      "depth": 0.5556
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.7007,
+      "depth": 0.5556
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9326,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9318,
+      "depth": 0.3333
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7451,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7447,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9913,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9901,
+      "depth": 0.2778
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.9893,
+      "depth": 0.2778
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9891,
+      "depth": 0.2778
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9891,
+      "depth": 0.2778
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "system (Q58778)",
+      "coverage": 0.9888,
+      "depth": 0.2778
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9851,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.9834,
+      "depth": 0.2778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "system (Q58778)",
+      "coverage": 0.9831,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9777,
+      "depth": 0.2778
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9775,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9775,
+      "depth": 0.2778
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9774,
+      "depth": 0.2778
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9773,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.9772,
+      "depth": 0.2778
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "system (Q58778)",
+      "coverage": 0.977,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.9763,
+      "depth": 0.2778
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.9762,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.9762,
+      "depth": 0.2778
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.849,
+      "depth": 0.3889
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8489,
+      "depth": 0.3889
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8485,
+      "depth": 0.3889
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8484,
+      "depth": 0.3889
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "property (Q937228)",
+      "coverage": 0.9075,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9067,
+      "depth": 0.3333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "property (Q937228)",
+      "coverage": 0.906,
+      "depth": 0.3333
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8433,
+      "depth": 0.3889
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8432,
+      "depth": 0.3889
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "system (Q58778)",
+      "coverage": 0.843,
+      "depth": 0.3889
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8429,
+      "depth": 0.3889
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8428,
+      "depth": 0.3889
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "social group (Q874405)",
+      "coverage": 0.7019,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "social group (Q874405)",
+      "coverage": 0.7015,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "popular assembly (Q280783)",
+      "coverage": 0.7012,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "popular assembly (Q280783)",
+      "coverage": 0.7008,
+      "depth": 0.5
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9328,
+      "depth": 0.2778
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7464,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7457,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7452,
+      "depth": 0.4444
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7452,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.7451,
+      "depth": 0.4444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9307,
+      "depth": 0.2778
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7442,
+      "depth": 0.4444
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7442,
+      "depth": 0.4444
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9917,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9899,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9896,
+      "depth": 0.2222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9894,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9894,
+      "depth": 0.2222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9894,
+      "depth": 0.2222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "organization (Q43229)",
+      "coverage": 0.989,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9848,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9846,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9836,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9835,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9835,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9833,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9832,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.9832,
+      "depth": 0.2222
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.6711,
+      "depth": 0.5
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.671,
+      "depth": 0.5
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9778,
+      "depth": 0.2222
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "system (Q58778)",
+      "coverage": 0.9774,
+      "depth": 0.2222
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "system (Q58778)",
+      "coverage": 0.849,
+      "depth": 0.3333
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "system (Q58778)",
+      "coverage": 0.8485,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "property (Q937228)",
+      "coverage": 0.9066,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8439,
+      "depth": 0.3333
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "property (Q937228)",
+      "coverage": 0.9059,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8438,
+      "depth": 0.3333
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "system (Q58778)",
+      "coverage": 0.8433,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "system (Q58778)",
+      "coverage": 0.8429,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "property (Q937228)",
+      "coverage": 0.7756,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.7006,
+      "depth": 0.4444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "social group (Q874405)",
+      "coverage": 0.7003,
+      "depth": 0.4444
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.7002,
+      "depth": 0.4444
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.6275,
+      "depth": 0.5
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.6274,
+      "depth": 0.5
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7466,
+      "depth": 0.3889
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7453,
+      "depth": 0.3889
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7453,
+      "depth": 0.3889
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7452,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9314,
+      "depth": 0.2222
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7446,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7446,
+      "depth": 0.3889
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7443,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7443,
+      "depth": 0.3889
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9305,
+      "depth": 0.2222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9918,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9902,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.99,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.9893,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system (Q58778)",
+      "coverage": 0.9893,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.9891,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.9847,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.984,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9837,
+      "depth": 0.1667
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7965,
+      "depth": 0.3333
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "institution (Q178706)",
+      "coverage": 0.6712,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "institution (Q178706)",
+      "coverage": 0.6711,
+      "depth": 0.4444
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9774,
+      "depth": 0.1667
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8491,
+      "depth": 0.2778
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8486,
+      "depth": 0.2778
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "property (Q937228)",
+      "coverage": 0.906,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "system (Q58778)",
+      "coverage": 0.8439,
+      "depth": 0.2778
+    },
+    {
+      "domain": "legislature (Q11204)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8434,
+      "depth": 0.2778
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "property (Q937228)",
+      "coverage": 0.7759,
+      "depth": 0.3333
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "property (Q937228)",
+      "coverage": 0.7758,
+      "depth": 0.3333
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "property (Q937228)",
+      "coverage": 0.7756,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "social group (Q874405)",
+      "coverage": 0.701,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "social group (Q874405)",
+      "coverage": 0.7008,
+      "depth": 0.3889
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "social group (Q874405)",
+      "coverage": 0.6277,
+      "depth": 0.4444
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "social group (Q874405)",
+      "coverage": 0.6276,
+      "depth": 0.4444
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "social group (Q874405)",
+      "coverage": 0.6275,
+      "depth": 0.4444
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7467,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7454,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7453,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7453,
+      "depth": 0.3333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7452,
+      "depth": 0.3333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "political institution (Q18810687)",
+      "coverage": 0.7452,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7451,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7451,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.745,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7449,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.7448,
+      "depth": 0.3333
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9307,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9905,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9903,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9903,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9901,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.99,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.99,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9899,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9899,
+      "depth": 0.1111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9898,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9898,
+      "depth": 0.1111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9895,
+      "depth": 0.1111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9895,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.985,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.985,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.985,
+      "depth": 0.1111
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7974,
+      "depth": 0.2778
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7969,
+      "depth": 0.2778
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7966,
+      "depth": 0.2778
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7964,
+      "depth": 0.2778
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6719,
+      "depth": 0.3889
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.6717,
+      "depth": 0.3889
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6714,
+      "depth": 0.3889
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "institution (Q178706)",
+      "coverage": 0.6714,
+      "depth": 0.3889
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6714,
+      "depth": 0.3889
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9778,
+      "depth": 0.1111
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8496,
+      "depth": 0.2222
+    },
+    {
+      "domain": "governing body (Q895526)",
+      "range": "entity (Q35120)",
+      "coverage": 0.849,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.9077,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.9076,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.9076,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.9071,
+      "depth": 0.1667
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8438,
+      "depth": 0.2222
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8433,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "property (Q937228)",
+      "coverage": 0.7757,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.7011,
+      "depth": 0.3333
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "social group (Q874405)",
+      "coverage": 0.7003,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "social group (Q874405)",
+      "coverage": 0.6277,
+      "depth": 0.3889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.934,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9336,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9334,
+      "depth": 0.1111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9332,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7457,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.932,
+      "depth": 0.1111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7456,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7456,
+      "depth": 0.2778
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7454,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7452,
+      "depth": 0.2778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.745,
+      "depth": 0.2778
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7446,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9928,
+      "depth": 0.0556
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7445,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9925,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9924,
+      "depth": 0.0556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9921,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9908,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9908,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9906,
+      "depth": 0.0556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9855,
+      "depth": 0.0556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7967,
+      "depth": 0.2222
+    },
+    {
+      "domain": "assembly (Q1752346)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.6718,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6717,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.6712,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.9078,
+      "depth": 0.1111
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8443,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "social group (Q874405)",
+      "coverage": 0.702,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "popular assembly (Q280783)",
+      "coverage": 0.7014,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9343,
+      "depth": 0.0556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7476,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7472,
+      "depth": 0.2222
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group (Q16887380)",
+      "coverage": 0.747,
+      "depth": 0.2222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group (Q16887380)",
+      "coverage": 0.747,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7462,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.7461,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7458,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "institution (Q178706)",
+      "coverage": 0.7458,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7458,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.7457,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9933,
+      "depth": 0.0
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.6715,
+      "depth": 0.2778
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5251,
+      "depth": 0.3889
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.525,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group (Q16887380)",
+      "coverage": 0.7477,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7464,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7464,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "social structure (Q211606)",
+      "coverage": 0.7462,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7459,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7457,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7457,
+      "depth": 0.1667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5251,
+      "depth": 0.3333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5249,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.7465,
+      "depth": 0.1111
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.525,
+      "depth": 0.2778
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5248,
+      "depth": 0.2778
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5249,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5254,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5252,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5252,
+      "depth": 0.1667
+    }
+  ]
+}

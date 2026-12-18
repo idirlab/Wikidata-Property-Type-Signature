@@ -1,0 +1,909 @@
+{
+  "pid": "P7374",
+  "property_label": "educational stage",
+  "tau": 0.5,
+  "n_candidates": 546,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational facility (Q20860083)",
+    "range": "educational stage (Q18189)",
+    "coverage": 0.8549,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8549,
+      "depth": 0.4444
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7317,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8561,
+      "depth": 0.4111
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7321,
+      "depth": 0.4667
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8551,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8661,
+      "depth": 0.3778
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8658,
+      "depth": 0.3778
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8564,
+      "depth": 0.3778
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7319,
+      "depth": 0.4444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7322,
+      "depth": 0.4333
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7322,
+      "depth": 0.4333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8562,
+      "depth": 0.3556
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8658,
+      "depth": 0.3444
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8561,
+      "depth": 0.3444
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7323,
+      "depth": 0.4111
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8551,
+      "depth": 0.3333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7322,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8676,
+      "depth": 0.3222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8676,
+      "depth": 0.3222
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8673,
+      "depth": 0.3222
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8673,
+      "depth": 0.3222
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8673,
+      "depth": 0.3222
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8673,
+      "depth": 0.3222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8661,
+      "depth": 0.3222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8566,
+      "depth": 0.3222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8566,
+      "depth": 0.3222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8564,
+      "depth": 0.3222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8563,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8562,
+      "depth": 0.3222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8562,
+      "depth": 0.3222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8562,
+      "depth": 0.3222
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7319,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8661,
+      "depth": 0.3111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8661,
+      "depth": 0.3111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8658,
+      "depth": 0.3111
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8561,
+      "depth": 0.3111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8561,
+      "depth": 0.3111
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7339,
+      "depth": 0.3778
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7338,
+      "depth": 0.3778
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7338,
+      "depth": 0.3778
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7323,
+      "depth": 0.3778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7323,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7323,
+      "depth": 0.3778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7323,
+      "depth": 0.3778
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8563,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7322,
+      "depth": 0.3667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8673,
+      "depth": 0.2889
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8673,
+      "depth": 0.2889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8563,
+      "depth": 0.2889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8563,
+      "depth": 0.2889
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7323,
+      "depth": 0.3556
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7338,
+      "depth": 0.3444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8678,
+      "depth": 0.2667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8673,
+      "depth": 0.2667
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8673,
+      "depth": 0.2667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8568,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8564,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8563,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8563,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8676,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8676,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8676,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8676,
+      "depth": 0.2556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8673,
+      "depth": 0.2556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8673,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8662,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8661,
+      "depth": 0.2556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8659,
+      "depth": 0.2556
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8569,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8563,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "type of organization (Q17197366)",
+      "coverage": 0.8563,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "rank (Q4120621)",
+      "coverage": 0.8561,
+      "depth": 0.2556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7339,
+      "depth": 0.3222
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7339,
+      "depth": 0.3222
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7339,
+      "depth": 0.3222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7324,
+      "depth": 0.3222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7323,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7323,
+      "depth": 0.3222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7323,
+      "depth": 0.3222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7339,
+      "depth": 0.3111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7339,
+      "depth": 0.3111
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "type of educational institution (Q112872396)",
+      "coverage": 0.7329,
+      "depth": 0.3111
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8673,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8565,
+      "depth": 0.2333
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8678,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group of structures or buildings (Q18247357)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8551,
+      "depth": 0.2222
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8551,
+      "depth": 0.2222
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7339,
+      "depth": 0.2889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8679,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8678,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8675,
+      "depth": 0.2
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8569,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8563,
+      "depth": 0.2
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.869,
+      "depth": 0.1889
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8563,
+      "depth": 0.1889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7339,
+      "depth": 0.2556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7339,
+      "depth": 0.2556
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.7329,
+      "depth": 0.2556
+    },
+    {
+      "domain": "group of structures or buildings (Q18247357)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8678,
+      "depth": 0.1667
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8678,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8808,
+      "depth": 0.1556
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8801,
+      "depth": 0.1556
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8801,
+      "depth": 0.1556
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8697,
+      "depth": 0.1556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8691,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.869,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.869,
+      "depth": 0.1556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.868,
+      "depth": 0.1556
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8673,
+      "depth": 0.1556
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8673,
+      "depth": 0.1556
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8569,
+      "depth": 0.1556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8564,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8563,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8563,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8563,
+      "depth": 0.1556
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.869,
+      "depth": 0.1333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8801,
+      "depth": 0.1222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8692,
+      "depth": 0.1222
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8673,
+      "depth": 0.1222
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8673,
+      "depth": 0.1222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8565,
+      "depth": 0.1222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8811,
+      "depth": 0.1
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8801,
+      "depth": 0.1
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8801,
+      "depth": 0.1
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8699,
+      "depth": 0.1
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8691,
+      "depth": 0.1
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.869,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.869,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.869,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.881,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8808,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8803,
+      "depth": 0.0889
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8696,
+      "depth": 0.0889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.869,
+      "depth": 0.0889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8681,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.868,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8675,
+      "depth": 0.0889
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8569,
+      "depth": 0.0889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8563,
+      "depth": 0.0889
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8801,
+      "depth": 0.0667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8801,
+      "depth": 0.0667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8692,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8681,
+      "depth": 0.0556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8812,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8811,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8803,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8696,
+      "depth": 0.0333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.869,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8812,
+      "depth": 0.0
+    }
+  ]
+}

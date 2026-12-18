@@ -1,0 +1,39 @@
+{
+  "pid": "P13518",
+  "property_label": "likes of fictional character",
+  "tau": 0.5,
+  "n_candidates": 24,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "fictional person (Q97498056)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5692,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "fictional person (Q97498056)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5692,
+      "depth": 0.25
+    },
+    {
+      "domain": "fictional mammal (Q27277631)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6385,
+      "depth": 0.2
+    },
+    {
+      "domain": "fictional mammal (Q27277631)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5231,
+      "depth": 0.2455
+    },
+    {
+      "domain": "animated character (Q15711870)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5385,
+      "depth": 0.2
+    }
+  ]
+}

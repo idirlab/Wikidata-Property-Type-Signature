@@ -1,0 +1,27 @@
+{
+  "pid": "P812",
+  "property_label": "academic major",
+  "tau": 0.5,
+  "n_candidates": 594,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "field of study (Q1047113)",
+    "coverage": 0.8565,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8565,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.7825,
+      "depth": 0.3667
+    }
+  ]
+}

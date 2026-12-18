@@ -1,0 +1,27 @@
+{
+  "pid": "P9897",
+  "property_label": "App Store age rating",
+  "tau": 0.5,
+  "n_candidates": 399,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "video game (Q7889)",
+    "range": "Apple App Store rating category (Q110910264)",
+    "coverage": 0.5307,
+    "depth": 0.6389
+  },
+  "skyline": [
+    {
+      "domain": "video game (Q7889)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.5307,
+      "depth": 0.6389
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.5068,
+      "depth": 0.4722
+    }
+  ]
+}

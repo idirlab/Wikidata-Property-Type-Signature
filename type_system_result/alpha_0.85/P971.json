@@ -1,0 +1,39 @@
+{
+  "pid": "P971",
+  "property_label": "category combines topics",
+  "tau": 0.5,
+  "n_candidates": 366,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "Wikimedia category (Q4167836)",
+    "range": "entity (Q35120)",
+    "coverage": 0.8446,
+    "depth": 0.1
+  },
+  "skyline": [
+    {
+      "domain": "Wikimedia category (Q4167836)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8446,
+      "depth": 0.1
+    },
+    {
+      "domain": "Wikimedia category (Q4167836)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5826,
+      "depth": 0.2
+    },
+    {
+      "domain": "Wikimedia category (Q4167836)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7161,
+      "depth": 0.1333
+    },
+    {
+      "domain": "Wikimedia category (Q4167836)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5524,
+      "depth": 0.1333
+    }
+  ]
+}

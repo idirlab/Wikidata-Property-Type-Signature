@@ -1,0 +1,405 @@
+{
+  "pid": "P3150",
+  "property_label": "birthday",
+  "tau": 0.5,
+  "n_candidates": 825,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "point in time (Q186408)",
+    "coverage": 0.9954,
+    "depth": 0.375
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.9954,
+      "depth": 0.375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7454,
+      "depth": 0.575
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7537,
+      "depth": 0.5417
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7534,
+      "depth": 0.5417
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7532,
+      "depth": 0.5417
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7456,
+      "depth": 0.5417
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7561,
+      "depth": 0.5083
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7556,
+      "depth": 0.5083
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9992,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9992,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7581,
+      "depth": 0.475
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7573,
+      "depth": 0.475
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.9923,
+      "depth": 0.25
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7582,
+      "depth": 0.4417
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7481,
+      "depth": 0.45
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "set (Q36161)",
+      "coverage": 0.7481,
+      "depth": 0.45
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7428,
+      "depth": 0.45
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7564,
+      "depth": 0.4167
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "set (Q36161)",
+      "coverage": 0.7564,
+      "depth": 0.4167
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7561,
+      "depth": 0.4167
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "set (Q36161)",
+      "coverage": 0.7561,
+      "depth": 0.4167
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.756,
+      "depth": 0.4167
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "set (Q36161)",
+      "coverage": 0.756,
+      "depth": 0.4167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7637,
+      "depth": 0.4083
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9989,
+      "depth": 0.1875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7512,
+      "depth": 0.4167
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7508,
+      "depth": 0.4167
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7507,
+      "depth": 0.4167
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.7593,
+      "depth": 0.4083
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7483,
+      "depth": 0.4167
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "set (Q36161)",
+      "coverage": 0.7483,
+      "depth": 0.4167
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.743,
+      "depth": 0.4167
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7589,
+      "depth": 0.3833
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "set (Q36161)",
+      "coverage": 0.7589,
+      "depth": 0.3833
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7584,
+      "depth": 0.3833
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "set (Q36161)",
+      "coverage": 0.7584,
+      "depth": 0.3833
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7534,
+      "depth": 0.3833
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7531,
+      "depth": 0.3833
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.748,
+      "depth": 0.3875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7608,
+      "depth": 0.35
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "set (Q36161)",
+      "coverage": 0.7608,
+      "depth": 0.35
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7563,
+      "depth": 0.3542
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.756,
+      "depth": 0.3542
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7558,
+      "depth": 0.3542
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.76,
+      "depth": 0.35
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "set (Q36161)",
+      "coverage": 0.76,
+      "depth": 0.35
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7553,
+      "depth": 0.35
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7545,
+      "depth": 0.35
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7481,
+      "depth": 0.3542
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7587,
+      "depth": 0.3208
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7582,
+      "depth": 0.3208
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7609,
+      "depth": 0.3167
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "set (Q36161)",
+      "coverage": 0.7609,
+      "depth": 0.3167
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7555,
+      "depth": 0.3167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7664,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.7664,
+      "depth": 0.2833
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7606,
+      "depth": 0.2875
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7598,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.7621,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.7621,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7609,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7566,
+      "depth": 0.2833
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7608,
+      "depth": 0.2542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7662,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7619,
+      "depth": 0.2208
+    }
+  ]
+}

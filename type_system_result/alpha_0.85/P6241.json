@@ -1,0 +1,51 @@
+{
+  "pid": "P6241",
+  "property_label": "collection creator",
+  "tau": 0.5,
+  "n_candidates": 208,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "collection (Q2668072)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.984,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "collection (Q2668072)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.984,
+      "depth": 0.3
+    },
+    {
+      "domain": "collection (Q2668072)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7823,
+      "depth": 0.3333
+    },
+    {
+      "domain": "fonds (Q3052382)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5664,
+      "depth": 0.3667
+    },
+    {
+      "domain": "collection (Q2668072)",
+      "range": "object (Q488383)",
+      "coverage": 0.9878,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collection (Q2668072)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5741,
+      "depth": 0.2333
+    },
+    {
+      "domain": "fonds (Q3052382)",
+      "range": "object (Q488383)",
+      "coverage": 0.648,
+      "depth": 0.2
+    }
+  ]
+}

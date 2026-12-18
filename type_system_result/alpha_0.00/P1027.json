@@ -1,0 +1,45 @@
+{
+  "pid": "P1027",
+  "property_label": "conferred by",
+  "tau": 0.5,
+  "n_candidates": 305,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.5082,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5082,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5075,
+      "depth": 0.3333
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5103,
+      "depth": 0.3
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7838,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5002,
+      "depth": 0.1333
+    }
+  ]
+}

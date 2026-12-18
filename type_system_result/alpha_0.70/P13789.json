@@ -1,0 +1,87 @@
+{
+  "pid": "P13789",
+  "property_label": "\\u200Ehas wireless capabilities",
+  "tau": 0.5,
+  "n_candidates": 1514,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "electronic device model (Q62008942)",
+    "range": "class (Q16889133)",
+    "coverage": 0.8179,
+    "depth": 0.5446
+  },
+  "skyline": [
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8179,
+      "depth": 0.5446
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "property (Q937228)",
+      "coverage": 0.8611,
+      "depth": 0.4821
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8549,
+      "depth": 0.4821
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "information (Q11028)",
+      "coverage": 0.8488,
+      "depth": 0.4821
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8519,
+      "depth": 0.4196
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "system (Q58778)",
+      "coverage": 0.75,
+      "depth": 0.4821
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "technical standard (Q317623)",
+      "coverage": 0.5648,
+      "depth": 0.6071
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "communication protocol (Q132364)",
+      "coverage": 0.5309,
+      "depth": 0.5268
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "communication protocol (Q132364)",
+      "coverage": 0.5062,
+      "depth": 0.5268
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "concept (Q151885)",
+      "coverage": 0.5432,
+      "depth": 0.4821
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "technical system (Q994895)",
+      "coverage": 0.5185,
+      "depth": 0.4732
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "communication protocol (Q132364)",
+      "coverage": 0.5185,
+      "depth": 0.3839
+    }
+  ]
+}

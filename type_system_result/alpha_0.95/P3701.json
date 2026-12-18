@@ -1,0 +1,69 @@
+{
+  "pid": "P3701",
+  "property_label": "incarnation of",
+  "tau": 0.5,
+  "n_candidates": 36,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "character (Q95074)",
+    "range": "character (Q95074)",
+    "coverage": 0.6509,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "character (Q95074)",
+      "range": "character (Q95074)",
+      "coverage": 0.6509,
+      "depth": 0.2
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7112,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "character (Q95074)",
+      "coverage": 0.7026,
+      "depth": 0.1333
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7802,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "character (Q95074)",
+      "coverage": 0.7543,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8103,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8966,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8621,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9698,
+      "depth": 0.0
+    }
+  ]
+}

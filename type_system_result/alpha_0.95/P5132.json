@@ -1,0 +1,69 @@
+{
+  "pid": "P5132",
+  "property_label": "suggests the existence of",
+  "tau": 0.5,
+  "n_candidates": 195,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "health problem (Q2057971)",
+    "range": "health problem (Q2057971)",
+    "coverage": 0.5084,
+    "depth": 0.5903
+  },
+  "skyline": [
+    {
+      "domain": "health problem (Q2057971)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5084,
+      "depth": 0.5903
+    },
+    {
+      "domain": "symptom or sign (Q112965645)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6823,
+      "depth": 0.4167
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.5084,
+      "depth": 0.5278
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5117,
+      "depth": 0.4653
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8462,
+      "depth": 0.2292
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5485,
+      "depth": 0.3958
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6154,
+      "depth": 0.3403
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.6054,
+      "depth": 0.3403
+    },
+    {
+      "domain": "symptom or sign (Q112965645)",
+      "range": "property (Q937228)",
+      "coverage": 0.5017,
+      "depth": 0.3611
+    }
+  ]
+}

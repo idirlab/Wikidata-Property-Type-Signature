@@ -1,0 +1,45 @@
+{
+  "pid": "P10607",
+  "property_label": "athletics program",
+  "tau": 0.5,
+  "n_candidates": 1518,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational institution (Q2385804)",
+    "range": "university and college sports club (Q2367225)",
+    "coverage": 0.982,
+    "depth": 0.6528
+  },
+  "skyline": [
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.982,
+      "depth": 0.6528
+    },
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.9059,
+      "depth": 0.7083
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.899,
+      "depth": 0.4306
+    },
+    {
+      "domain": "private not-for-profit educational institution (Q23002054)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.526,
+      "depth": 0.6528
+    },
+    {
+      "domain": "university (Q3918)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.6782,
+      "depth": 0.4861
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pid": "P5304",
+  "property_label": "type locality (biology)",
+  "tau": 0.5,
+  "n_candidates": 135,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "region (Q82794)",
+    "coverage": 0.8844,
+    "depth": 0.5079
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "region (Q82794)",
+      "coverage": 0.8844,
+      "depth": 0.5079
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9442,
+      "depth": 0.4524
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "object (Q488383)",
+      "coverage": 0.9757,
+      "depth": 0.3413
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.5034,
+      "depth": 0.5079
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6562,
+      "depth": 0.3968
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "system (Q58778)",
+      "coverage": 0.5542,
+      "depth": 0.3968
+    }
+  ]
+}

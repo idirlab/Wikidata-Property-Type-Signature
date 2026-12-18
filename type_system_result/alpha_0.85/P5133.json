@@ -1,0 +1,27 @@
+{
+  "pid": "P5133",
+  "property_label": "has evaluation",
+  "tau": 0.5,
+  "n_candidates": 80,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "medical attribute type (Q104018785)",
+    "range": "medical finding (Q639907)",
+    "coverage": 0.56,
+    "depth": 0.5893
+  },
+  "skyline": [
+    {
+      "domain": "medical attribute type (Q104018785)",
+      "range": "medical finding (Q639907)",
+      "coverage": 0.56,
+      "depth": 0.5893
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "medical finding (Q639907)",
+      "coverage": 0.68,
+      "depth": 0.2768
+    }
+  ]
+}

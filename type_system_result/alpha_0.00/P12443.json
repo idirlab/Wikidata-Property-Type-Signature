@@ -1,0 +1,51 @@
+{
+  "pid": "P12443",
+  "property_label": "has cabinet",
+  "tau": 0.5,
+  "n_candidates": 959,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "political territorial entity (Q1048835)",
+    "range": "governing body (Q895526)",
+    "coverage": 0.5,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.5,
+      "depth": 0.5625
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.5,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.5,
+      "depth": 0.375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.5,
+      "depth": 0.375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.5,
+      "depth": 0.375
+    },
+    {
+      "domain": "state (Q7275)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.375
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pid": "P4586",
+  "property_label": "type foundry",
+  "tau": 0.5,
+  "n_candidates": 528,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "business (Q4830453)",
+    "coverage": 0.9668,
+    "depth": 0.3208
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "business (Q4830453)",
+      "coverage": 0.9668,
+      "depth": 0.3208
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type foundry (Q377688)",
+      "coverage": 0.8808,
+      "depth": 0.3542
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "business (Q4830453)",
+      "coverage": 0.9653,
+      "depth": 0.1958
+    },
+    {
+      "domain": "typeface (Q17451)",
+      "range": "type foundry (Q377688)",
+      "coverage": 0.5189,
+      "depth": 0.4792
+    },
+    {
+      "domain": "typeface (Q17451)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5641,
+      "depth": 0.4458
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "type foundry (Q377688)",
+      "coverage": 0.8808,
+      "depth": 0.2292
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "business (Q4830453)",
+      "coverage": 0.6516,
+      "depth": 0.2583
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "type foundry (Q377688)",
+      "coverage": 0.5958,
+      "depth": 0.2917
+    }
+  ]
+}

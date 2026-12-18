@@ -1,0 +1,45 @@
+{
+  "pid": "P1596",
+  "property_label": "penalty",
+  "tau": 0.5,
+  "n_candidates": 38,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5908,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5908,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6838,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6951,
+      "depth": 0.0333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5043,
+      "depth": 0.1625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5073,
+      "depth": 0.0958
+    }
+  ]
+}

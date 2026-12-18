@@ -1,0 +1,27 @@
+{
+  "pid": "P4934",
+  "property_label": "calculated from",
+  "tau": 0.5,
+  "n_candidates": 1440,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "width to height aspect ratio (Q20970434)",
+    "range": "integer (Q12503)",
+    "coverage": 0.5513,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "width to height aspect ratio (Q20970434)",
+      "range": "integer (Q12503)",
+      "coverage": 0.5513,
+      "depth": 0.5625
+    },
+    {
+      "domain": "width to height aspect ratio (Q20970434)",
+      "range": "figurate number (Q1130510)",
+      "coverage": 0.5166,
+      "depth": 0.3958
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "pid": "P2976",
+  "property_label": "patronym or matronym for this name",
+  "tau": 0.5,
+  "n_candidates": 775,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "given name (Q202444)",
+    "range": "parentonymic (Q12717622)",
+    "coverage": 0.8348,
+    "depth": 0.7167
+  },
+  "skyline": [
+    {
+      "domain": "given name (Q202444)",
+      "range": "parentonymic (Q12717622)",
+      "coverage": 0.8348,
+      "depth": 0.7167
+    },
+    {
+      "domain": "male given name (Q12308941)",
+      "range": "surname (Q4116295)",
+      "coverage": 0.8348,
+      "depth": 0.7
+    },
+    {
+      "domain": "anthroponym (Q10856962)",
+      "range": "parentonymic (Q12717622)",
+      "coverage": 0.8361,
+      "depth": 0.6833
+    },
+    {
+      "domain": "given name (Q202444)",
+      "range": "surname (Q4116295)",
+      "coverage": 0.8528,
+      "depth": 0.6667
+    },
+    {
+      "domain": "anthroponym (Q10856962)",
+      "range": "surname (Q4116295)",
+      "coverage": 0.854,
+      "depth": 0.6333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "parentonymic (Q12717622)",
+      "coverage": 0.9667,
+      "depth": 0.4833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "surname (Q4116295)",
+      "coverage": 0.9872,
+      "depth": 0.4333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9962,
+      "depth": 0.3833
+    },
+    {
+      "domain": "male given name (Q12308941)",
+      "range": "patronymic (Q110874)",
+      "coverage": 0.8182,
+      "depth": 0.45
+    },
+    {
+      "domain": "given name (Q202444)",
+      "range": "patronymic (Q110874)",
+      "coverage": 0.8297,
+      "depth": 0.4167
+    },
+    {
+      "domain": "anthroponym (Q10856962)",
+      "range": "patronymic (Q110874)",
+      "coverage": 0.831,
+      "depth": 0.3833
+    },
+    {
+      "domain": "given name (Q202444)",
+      "range": "name particle (Q121493639)",
+      "coverage": 0.8348,
+      "depth": 0.3667
+    },
+    {
+      "domain": "anthroponym (Q10856962)",
+      "range": "name particle (Q121493639)",
+      "coverage": 0.8361,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "patronymic (Q110874)",
+      "coverage": 0.9616,
+      "depth": 0.1833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9987,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "unit (Q2198779)",
+      "coverage": 0.9987,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "name particle (Q121493639)",
+      "coverage": 0.9667,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.9987,
+      "depth": 0.0833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0333
+    }
+  ]
+}

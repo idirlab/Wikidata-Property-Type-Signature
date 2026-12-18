@@ -1,0 +1,27 @@
+{
+  "pid": "P114",
+  "property_label": "airline alliance",
+  "tau": 0.5,
+  "n_candidates": 800,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "airline (Q46970)",
+    "range": "airline alliance (Q465909)",
+    "coverage": 0.8974,
+    "depth": 0.6111
+  },
+  "skyline": [
+    {
+      "domain": "airline (Q46970)",
+      "range": "airline alliance (Q465909)",
+      "coverage": 0.8974,
+      "depth": 0.6111
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9679,
+      "depth": 0.5
+    }
+  ]
+}

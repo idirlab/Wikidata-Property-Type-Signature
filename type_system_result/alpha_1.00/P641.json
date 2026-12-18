@@ -1,0 +1,885 @@
+{
+  "pid": "P641",
+  "property_label": "sport",
+  "tau": 0.5,
+  "n_candidates": 252,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "mammal (Q7377)",
+    "range": "type of sport (Q31629)",
+    "coverage": 0.5121,
+    "depth": 0.4771
+  },
+  "skyline": [
+    {
+      "domain": "mammal (Q7377)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5121,
+      "depth": 0.4771
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.859,
+      "depth": 0.2583
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.8841,
+      "depth": 0.2271
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "class (Q16889133)",
+      "coverage": 0.513,
+      "depth": 0.4437
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "hobby (Q47728)",
+      "coverage": 0.5978,
+      "depth": 0.3917
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8603,
+      "depth": 0.225
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7317,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "hobby (Q47728)",
+      "coverage": 0.6171,
+      "depth": 0.3604
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.8843,
+      "depth": 0.1958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8855,
+      "depth": 0.1938
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "recreation (Q184872)",
+      "coverage": 0.5981,
+      "depth": 0.3583
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7551,
+      "depth": 0.2604
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.8882,
+      "depth": 0.1646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.8879,
+      "depth": 0.1646
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.7343,
+      "depth": 0.2583
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "hobby (Q47728)",
+      "coverage": 0.6171,
+      "depth": 0.3292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "recreation (Q184872)",
+      "coverage": 0.6173,
+      "depth": 0.3271
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8857,
+      "depth": 0.1625
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9444,
+      "depth": 0.125
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6005,
+      "depth": 0.325
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5143,
+      "depth": 0.3771
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5142,
+      "depth": 0.3771
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7553,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.7577,
+      "depth": 0.2271
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9727,
+      "depth": 0.0938
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.864,
+      "depth": 0.1583
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.862,
+      "depth": 0.1583
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5563,
+      "depth": 0.3438
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.8928,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "hobby (Q47728)",
+      "coverage": 0.6189,
+      "depth": 0.2979
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "hobby (Q47728)",
+      "coverage": 0.6187,
+      "depth": 0.2979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8897,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8893,
+      "depth": 0.1313
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "process (Q3249551)",
+      "coverage": 0.7343,
+      "depth": 0.225
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "recreation (Q184872)",
+      "coverage": 0.6174,
+      "depth": 0.2958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6198,
+      "depth": 0.2938
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8897,
+      "depth": 0.1271
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8877,
+      "depth": 0.1271
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7576,
+      "depth": 0.1979
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7574,
+      "depth": 0.1979
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.7579,
+      "depth": 0.1958
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9729,
+      "depth": 0.0625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "process (Q3249551)",
+      "coverage": 0.7577,
+      "depth": 0.1938
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5501,
+      "depth": 0.3208
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5563,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8943,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "hobby (Q47728)",
+      "coverage": 0.6215,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "recreation (Q184872)",
+      "coverage": 0.6192,
+      "depth": 0.2646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "recreation (Q184872)",
+      "coverage": 0.619,
+      "depth": 0.2646
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5765,
+      "depth": 0.2896
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6199,
+      "depth": 0.2625
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.7343,
+      "depth": 0.1917
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.89,
+      "depth": 0.0958
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8879,
+      "depth": 0.0958
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.512,
+      "depth": 0.3208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7609,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.7602,
+      "depth": 0.1646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.76,
+      "depth": 0.1646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9771,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9769,
+      "depth": 0.0312
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "process (Q3249551)",
+      "coverage": 0.7579,
+      "depth": 0.1625
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "class (Q16889133)",
+      "coverage": 0.551,
+      "depth": 0.2875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.7577,
+      "depth": 0.1604
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "recreation (Q184872)",
+      "coverage": 0.6218,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.894,
+      "depth": 0.0646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6217,
+      "depth": 0.2313
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8936,
+      "depth": 0.0646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6215,
+      "depth": 0.2313
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.892,
+      "depth": 0.0646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8915,
+      "depth": 0.0646
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5775,
+      "depth": 0.2562
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7348,
+      "depth": 0.1583
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "Olympic sport (Q212434)",
+      "coverage": 0.5141,
+      "depth": 0.2917
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5121,
+      "depth": 0.2896
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.512,
+      "depth": 0.2896
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.512,
+      "depth": 0.2896
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9822,
+      "depth": 0.0
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5129,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.7635,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "process (Q3249551)",
+      "coverage": 0.7602,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "process (Q3249551)",
+      "coverage": 0.76,
+      "depth": 0.1313
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.7579,
+      "depth": 0.1292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7582,
+      "depth": 0.1271
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "Olympic sport (Q212434)",
+      "coverage": 0.5322,
+      "depth": 0.2604
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8986,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8965,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6243,
+      "depth": 0.2
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5226,
+      "depth": 0.2583
+    },
+    {
+      "domain": "anatomical entity (Q27043950)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5122,
+      "depth": 0.2583
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5122,
+      "depth": 0.2583
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "class (Q16889133)",
+      "coverage": 0.513,
+      "depth": 0.2562
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5129,
+      "depth": 0.2562
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5129,
+      "depth": 0.2562
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "process (Q3249551)",
+      "coverage": 0.7635,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.7602,
+      "depth": 0.0979
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.76,
+      "depth": 0.0979
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7584,
+      "depth": 0.0958
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5525,
+      "depth": 0.2208
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5524,
+      "depth": 0.2208
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "Olympic sport (Q212434)",
+      "coverage": 0.5322,
+      "depth": 0.2292
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5971,
+      "depth": 0.1875
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5226,
+      "depth": 0.2271
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5235,
+      "depth": 0.225
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5809,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.579,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6279,
+      "depth": 0.1562
+    },
+    {
+      "domain": "anatomical entity (Q27043950)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5131,
+      "depth": 0.225
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5131,
+      "depth": 0.225
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5141,
+      "depth": 0.2208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5141,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.7635,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7608,
+      "depth": 0.0646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7605,
+      "depth": 0.0646
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5562,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "Olympic sport (Q212434)",
+      "coverage": 0.5334,
+      "depth": 0.1979
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "Olympic sport (Q212434)",
+      "coverage": 0.5332,
+      "depth": 0.1979
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "type of sport (Q31629)",
+      "coverage": 0.5226,
+      "depth": 0.1958
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5235,
+      "depth": 0.1938
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5143,
+      "depth": 0.1896
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5142,
+      "depth": 0.1896
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5142,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5142,
+      "depth": 0.1896
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5141,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5141,
+      "depth": 0.1896
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7641,
+      "depth": 0.0333
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5563,
+      "depth": 0.1562
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5562,
+      "depth": 0.1562
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5562,
+      "depth": 0.1562
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Olympic sport (Q212434)",
+      "coverage": 0.5348,
+      "depth": 0.1667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5235,
+      "depth": 0.1625
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5249,
+      "depth": 0.1583
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5249,
+      "depth": 0.1583
+    },
+    {
+      "domain": "anatomical entity (Q27043950)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5143,
+      "depth": 0.1583
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5143,
+      "depth": 0.1583
+    },
+    {
+      "domain": "anatomical entity (Q27043950)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5143,
+      "depth": 0.1583
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5143,
+      "depth": 0.1583
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5684,
+      "depth": 0.125
+    },
+    {
+      "domain": "anatomical entity (Q27043950)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5564,
+      "depth": 0.125
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5564,
+      "depth": 0.125
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5249,
+      "depth": 0.1271
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5248,
+      "depth": 0.1271
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5684,
+      "depth": 0.0938
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5249,
+      "depth": 0.0958
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5248,
+      "depth": 0.0958
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5684,
+      "depth": 0.0625
+    }
+  ]
+}

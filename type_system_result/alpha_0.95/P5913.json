@@ -1,0 +1,39 @@
+{
+  "pid": "P5913",
+  "property_label": "has paradigm class",
+  "tau": 0.5,
+  "n_candidates": 76,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "modern language (Q1288568)",
+    "range": "inflection class (Q56633378)",
+    "coverage": 0.8367,
+    "depth": 0.7738
+  },
+  "skyline": [
+    {
+      "domain": "modern language (Q1288568)",
+      "range": "inflection class (Q56633378)",
+      "coverage": 0.8367,
+      "depth": 0.7738
+    },
+    {
+      "domain": "modern language (Q1288568)",
+      "range": "paradigm (Q1428334)",
+      "coverage": 0.9116,
+      "depth": 0.7024
+    },
+    {
+      "domain": "human language (Q20162172)",
+      "range": "paradigm (Q1428334)",
+      "coverage": 1.0,
+      "depth": 0.619
+    },
+    {
+      "domain": "natural language (Q33742)",
+      "range": "paradigm (Q1428334)",
+      "coverage": 0.5578,
+      "depth": 0.7024
+    }
+  ]
+}

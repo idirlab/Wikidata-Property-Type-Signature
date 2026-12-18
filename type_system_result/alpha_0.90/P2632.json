@@ -1,0 +1,33 @@
+{
+  "pid": "P2632",
+  "property_label": "place of detention",
+  "tau": 0.5,
+  "n_candidates": 5016,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "concentration camp (Q152081)",
+    "coverage": 0.8903,
+    "depth": 0.55
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "concentration camp (Q152081)",
+      "coverage": 0.8903,
+      "depth": 0.55
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "ghetto (Q152018)",
+      "coverage": 0.7001,
+      "depth": 0.4
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "Wikimedia duplicated page (Q17362920)",
+      "coverage": 0.69,
+      "depth": 0.3
+    }
+  ]
+}

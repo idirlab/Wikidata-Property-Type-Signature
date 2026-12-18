@@ -1,0 +1,39 @@
+{
+  "pid": "P6855",
+  "property_label": "emergency services",
+  "tau": 0.5,
+  "n_candidates": 871,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "hospital (Q16917)",
+    "range": "accessibility (Q555097)",
+    "coverage": 0.611,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "hospital (Q16917)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.611,
+      "depth": 0.4444
+    },
+    {
+      "domain": "medical organization (Q4287745)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6854,
+      "depth": 0.3889
+    },
+    {
+      "domain": "hospital (Q16917)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7934,
+      "depth": 0.3111
+    },
+    {
+      "domain": "medical organization (Q4287745)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8699,
+      "depth": 0.2556
+    }
+  ]
+}

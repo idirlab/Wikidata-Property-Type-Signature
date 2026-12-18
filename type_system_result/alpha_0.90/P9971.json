@@ -1,0 +1,69 @@
+{
+  "pid": "P9971",
+  "property_label": "has semantic argument",
+  "tau": 0.5,
+  "n_candidates": 23,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "activity (Q1914636)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.25
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.1875
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.1875
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.1875
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6,
+      "depth": 0.125
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6,
+      "depth": 0.0625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6,
+      "depth": 0.0625
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.0625
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "pid": "P588",
+  "property_label": "coolant",
+  "tau": 0.5,
+  "n_candidates": 114,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "chemical substance (Q79529)",
+    "coverage": 0.5291,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "chemical substance (Q79529)",
+      "coverage": 0.5291,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "substance (Q10683158)",
+      "coverage": 0.5306,
+      "depth": 0.4545
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "chemical substance (Q79529)",
+      "coverage": 0.5183,
+      "depth": 0.4545
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "chemical substance (Q79529)",
+      "coverage": 0.5229,
+      "depth": 0.4091
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "substance (Q10683158)",
+      "coverage": 0.5199,
+      "depth": 0.4091
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "chemical substance (Q79529)",
+      "coverage": 0.5306,
+      "depth": 0.3636
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "substance (Q10683158)",
+      "coverage": 0.5245,
+      "depth": 0.3636
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9098,
+      "depth": 0.1364
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "substance (Q10683158)",
+      "coverage": 0.5321,
+      "depth": 0.3182
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8394,
+      "depth": 0.1364
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.896,
+      "depth": 0.0909
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6972,
+      "depth": 0.1818
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "fluid (Q102205)",
+      "coverage": 0.5092,
+      "depth": 0.2727
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9037,
+      "depth": 0.0455
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7064,
+      "depth": 0.1364
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7034,
+      "depth": 0.1364
+    },
+    {
+      "domain": "engine model (Q15057021)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6881,
+      "depth": 0.1364
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8517,
+      "depth": 0.0455
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "fluid (Q102205)",
+      "coverage": 0.5015,
+      "depth": 0.2273
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9128,
+      "depth": 0.0
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.708,
+      "depth": 0.0909
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7538,
+      "depth": 0.0455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "fluid (Q102205)",
+      "coverage": 0.5031,
+      "depth": 0.1818
+    }
+  ]
+}

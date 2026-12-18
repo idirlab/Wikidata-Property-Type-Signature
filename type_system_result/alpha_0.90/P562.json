@@ -1,0 +1,93 @@
+{
+  "pid": "P562",
+  "property_label": "central bank/issuer",
+  "tau": 0.5,
+  "n_candidates": 2145,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "money (Q1368)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.9864,
+    "depth": 0.4792
+  },
+  "skyline": [
+    {
+      "domain": "money (Q1368)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9864,
+      "depth": 0.4792
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8548,
+      "depth": 0.5125
+    },
+    {
+      "domain": "money (Q1368)",
+      "range": "object (Q488383)",
+      "coverage": 0.9867,
+      "depth": 0.3458
+    },
+    {
+      "domain": "medium of exchange (Q11105360)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8542,
+      "depth": 0.45
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9812,
+      "depth": 0.2917
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8814,
+      "depth": 0.3542
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.806,
+      "depth": 0.4167
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8501,
+      "depth": 0.325
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "human (Q5)",
+      "coverage": 0.671,
+      "depth": 0.45
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "human (Q5)",
+      "coverage": 0.7397,
+      "depth": 0.3875
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "object (Q488383)",
+      "coverage": 0.9814,
+      "depth": 0.1583
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "object (Q488383)",
+      "coverage": 0.8814,
+      "depth": 0.2208
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "object (Q488383)",
+      "coverage": 0.806,
+      "depth": 0.2833
+    }
+  ]
+}

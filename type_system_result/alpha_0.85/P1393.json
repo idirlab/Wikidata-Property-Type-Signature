@@ -1,0 +1,63 @@
+{
+  "pid": "P1393",
+  "property_label": "proxy",
+  "tau": 0.5,
+  "n_candidates": 59,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.5424,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5424,
+      "depth": 0.3667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9661,
+      "depth": 0.1333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.661,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6441,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5424,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8983,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.6949,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5932,
+      "depth": 0.1
+    }
+  ]
+}

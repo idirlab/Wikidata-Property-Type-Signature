@@ -1,0 +1,33 @@
+{
+  "pid": "P8480",
+  "property_label": "Ofsted inspection rating",
+  "tau": 0.5,
+  "n_candidates": 752,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "school (Q3914)",
+    "range": "Ofsted inspection grade (Q56675522)",
+    "coverage": 1.0,
+    "depth": 0.6696
+  },
+  "skyline": [
+    {
+      "domain": "school (Q3914)",
+      "range": "Ofsted inspection grade (Q56675522)",
+      "coverage": 1.0,
+      "depth": 0.6696
+    },
+    {
+      "domain": "public school (Q1080794)",
+      "range": "Ofsted inspection grade (Q56675522)",
+      "coverage": 0.8462,
+      "depth": 0.6696
+    },
+    {
+      "domain": "primary school (Q9842)",
+      "range": "Ofsted inspection grade (Q56675522)",
+      "coverage": 0.5385,
+      "depth": 0.7321
+    }
+  ]
+}

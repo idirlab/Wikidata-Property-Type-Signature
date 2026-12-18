@@ -1,0 +1,27 @@
+{
+  "pid": "P1321",
+  "property_label": "municipal affiliation of a Swiss national",
+  "tau": 0.5,
+  "n_candidates": 2244,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "Municipality of Switzerland (Q70208)",
+    "coverage": 0.9358,
+    "depth": 0.6375
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "Municipality of Switzerland (Q70208)",
+      "coverage": 0.9358,
+      "depth": 0.6375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "city (Q515)",
+      "coverage": 0.5334,
+      "depth": 0.5125
+    }
+  ]
+}

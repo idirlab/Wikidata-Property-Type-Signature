@@ -1,0 +1,33 @@
+{
+  "pid": "P4614",
+  "property_label": "drainage basin",
+  "tau": 0.5,
+  "n_candidates": 963,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "watercourse (Q355304)",
+    "range": "drainage basin (Q166620)",
+    "coverage": 0.6308,
+    "depth": 0.5125
+  },
+  "skyline": [
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.6308,
+      "depth": 0.5125
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.576,
+      "depth": 0.5125
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "region (Q82794)",
+      "coverage": 0.5107,
+      "depth": 0.5
+    }
+  ]
+}

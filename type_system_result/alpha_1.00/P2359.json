@@ -1,0 +1,63 @@
+{
+  "pid": "P2359",
+  "property_label": "nomen gentilicium",
+  "tau": 0.5,
+  "n_candidates": 759,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "nomen (Q3760158)",
+    "coverage": 0.9749,
+    "depth": 0.6444
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "nomen (Q3760158)",
+      "coverage": 0.9749,
+      "depth": 0.6444
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "nomen (Q3760158)",
+      "coverage": 0.9907,
+      "depth": 0.6111
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9755,
+      "depth": 0.5889
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9913,
+      "depth": 0.5556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "nomen (Q3760158)",
+      "coverage": 0.9908,
+      "depth": 0.4778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "nomen (Q3760158)",
+      "coverage": 0.9994,
+      "depth": 0.4444
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9914,
+      "depth": 0.4222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 1.0,
+      "depth": 0.3889
+    }
+  ]
+}

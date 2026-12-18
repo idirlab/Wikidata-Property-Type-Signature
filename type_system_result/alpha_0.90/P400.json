@@ -1,0 +1,39 @@
+{
+  "pid": "P400",
+  "property_label": "platform",
+  "tau": 0.5,
+  "n_candidates": 1456,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "video game (Q7889)",
+    "range": "work (Q386724)",
+    "coverage": 0.8497,
+    "depth": 0.2333
+  },
+  "skyline": [
+    {
+      "domain": "video game (Q7889)",
+      "range": "work (Q386724)",
+      "coverage": 0.8497,
+      "depth": 0.2333
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "goods (Q28877)",
+      "coverage": 0.7811,
+      "depth": 0.2333
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8429,
+      "depth": 0.1667
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "proprietary operating system (Q137396449)",
+      "coverage": 0.57,
+      "depth": 0.3
+    }
+  ]
+}

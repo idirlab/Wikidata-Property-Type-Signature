@@ -1,0 +1,33 @@
+{
+  "pid": "P833",
+  "property_label": "interchange station",
+  "tau": 0.5,
+  "n_candidates": 2104,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "rail transport station (Q124673697)",
+    "range": "railway station (Q55488)",
+    "coverage": 0.6218,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.6218,
+      "depth": 0.5556
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "rail transport station (Q124673697)",
+      "coverage": 0.6214,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "operation point (Q124817561)",
+      "coverage": 0.5004,
+      "depth": 0.5556
+    }
+  ]
+}

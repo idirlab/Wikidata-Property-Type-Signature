@@ -1,0 +1,63 @@
+{
+  "pid": "P1343",
+  "property_label": "described by source",
+  "tau": 0.5,
+  "n_candidates": 287,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal person (Q3778211)",
+    "range": "work (Q386724)",
+    "coverage": 0.5211,
+    "depth": 0.2875
+  },
+  "skyline": [
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "work (Q386724)",
+      "coverage": 0.5211,
+      "depth": 0.2875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "document (Q49848)",
+      "coverage": 0.5009,
+      "depth": 0.2896
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "publication (Q732577)",
+      "coverage": 0.5673,
+      "depth": 0.2271
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5013,
+      "depth": 0.2229
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5386,
+      "depth": 0.1979
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5026,
+      "depth": 0.1938
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.534,
+      "depth": 0.1646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5032,
+      "depth": 0.1646
+    }
+  ]
+}

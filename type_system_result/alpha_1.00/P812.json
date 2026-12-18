@@ -1,0 +1,897 @@
+{
+  "pid": "P812",
+  "property_label": "academic major",
+  "tau": 0.5,
+  "n_candidates": 594,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal person (Q3778211)",
+    "range": "type (Q21146257)",
+    "coverage": 0.8776,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8776,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8741,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8597,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8565,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8949,
+      "depth": 0.3
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8913,
+      "depth": 0.3
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8834,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.7855,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.7825,
+      "depth": 0.3667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8742,
+      "depth": 0.3
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8653,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8628,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8605,
+      "depth": 0.3
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8594,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9071,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8573,
+      "depth": 0.3
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8566,
+      "depth": 0.3
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9036,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.901,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8914,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.7905,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9326,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "system (Q58778)",
+      "coverage": 0.8827,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9289,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.7827,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "system (Q58778)",
+      "coverage": 0.8792,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8791,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8778,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8756,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8744,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "information (Q11028)",
+      "coverage": 0.8688,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8683,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8668,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "information (Q11028)",
+      "coverage": 0.8654,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8653,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9138,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9132,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8619,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.91,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "object (Q488383)",
+      "coverage": 0.9097,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8595,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "object (Q488383)",
+      "coverage": 0.9062,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8574,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9037,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9033,
+      "depth": 0.2333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type (Q21146257)",
+      "coverage": 0.895,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9421,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9399,
+      "depth": 0.2
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9382,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "system (Q58778)",
+      "coverage": 0.8885,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8851,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8847,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8834,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.929,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "system (Q58778)",
+      "coverage": 0.8794,
+      "depth": 0.2333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.877,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8758,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "information (Q11028)",
+      "coverage": 0.8751,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.8745,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.921,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9206,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8716,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.916,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "information (Q11028)",
+      "coverage": 0.8655,
+      "depth": 0.2333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9122,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8621,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9101,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "object (Q488383)",
+      "coverage": 0.9064,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.8081,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9512,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.8011,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9384,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8879,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8862,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9331,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8801,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8778,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9244,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9602,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.9082,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "concept (Q151885)",
+      "coverage": 0.9047,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9038,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9037,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.903,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9501,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "system (Q58778)",
+      "coverage": 0.8999,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "concept (Q151885)",
+      "coverage": 0.8963,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.895,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "information (Q11028)",
+      "coverage": 0.8946,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9407,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8911,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9358,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "information (Q11028)",
+      "coverage": 0.8861,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8853,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8851,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9332,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8826,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9312,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.927,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9715,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9217,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9215,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9596,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.8087,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.8085,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9057,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8885,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8883,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "object (Q488383)",
+      "coverage": 0.936,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "field of study (Q1047113)",
+      "coverage": 0.8871,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8868,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8867,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9339,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9336,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9235,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9716,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9609,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9606,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9087,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.9086,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "academic discipline (Q11862829)",
+      "coverage": 0.8105,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "concept (Q151885)",
+      "coverage": 0.9052,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "concept (Q151885)",
+      "coverage": 0.9051,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9036,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9034,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "information (Q11028)",
+      "coverage": 0.8952,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "information (Q11028)",
+      "coverage": 0.895,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9414,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9412,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8917,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8915,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "knowledge system (Q105948247)",
+      "coverage": 0.8903,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topic (Q26256810)",
+      "coverage": 0.8886,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9367,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9364,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9357,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9723,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.972,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9627,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9106,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "concept (Q151885)",
+      "coverage": 0.9071,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9054,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "information (Q11028)",
+      "coverage": 0.897,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9433,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "content (Q12488383)",
+      "coverage": 0.8935,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9385,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9741,
+      "depth": 0.0
+    }
+  ]
+}

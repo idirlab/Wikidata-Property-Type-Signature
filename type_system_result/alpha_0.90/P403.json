@@ -1,0 +1,33 @@
+{
+  "pid": "P403",
+  "property_label": "mouth of the watercourse",
+  "tau": 0.5,
+  "n_candidates": 1521,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "watercourse (Q355304)",
+    "range": "watercourse (Q355304)",
+    "coverage": 0.8423,
+    "depth": 0.3889
+  },
+  "skyline": [
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.8423,
+      "depth": 0.3889
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "river (Q4022)",
+      "coverage": 0.7199,
+      "depth": 0.4444
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "river (Q4022)",
+      "coverage": 0.5674,
+      "depth": 0.4861
+    }
+  ]
+}

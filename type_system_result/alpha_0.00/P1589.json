@@ -1,0 +1,75 @@
+{
+  "pid": "P1589",
+  "property_label": "lowest point",
+  "tau": 0.5,
+  "n_candidates": 1434,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "region (Q82794)",
+    "coverage": 0.5616,
+    "depth": 0.6875
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "region (Q82794)",
+      "coverage": 0.5616,
+      "depth": 0.6875
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "body of water (Q15324)",
+      "coverage": 0.6125,
+      "depth": 0.625
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "physico-geographical object (Q20719696)",
+      "coverage": 0.5057,
+      "depth": 0.6875
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "system (Q58778)",
+      "coverage": 0.5402,
+      "depth": 0.5625
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5074,
+      "depth": 0.5
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "part (Q13196193)",
+      "coverage": 0.6273,
+      "depth": 0.375
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5205,
+      "depth": 0.375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5172,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5123,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5025,
+      "depth": 0.25
+    }
+  ]
+}

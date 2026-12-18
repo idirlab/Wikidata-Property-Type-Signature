@@ -1,0 +1,753 @@
+{
+  "pid": "P2992",
+  "property_label": "software quality assurance",
+  "tau": 0.5,
+  "n_candidates": 969,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "common practice (Q138632685)",
+    "coverage": 0.9653,
+    "depth": 0.7778
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.9653,
+      "depth": 0.7778
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.961,
+      "depth": 0.7222
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9848,
+      "depth": 0.6667
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.9653,
+      "depth": 0.6667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9805,
+      "depth": 0.6111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.9696,
+      "depth": 0.6111
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.9588,
+      "depth": 0.6111
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9848,
+      "depth": 0.5556
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9675,
+      "depth": 0.5556
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.9631,
+      "depth": 0.5556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9892,
+      "depth": 0.5
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9783,
+      "depth": 0.5
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "process (Q3249551)",
+      "coverage": 0.9696,
+      "depth": 0.5
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.9696,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9631,
+      "depth": 0.5
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.6681,
+      "depth": 0.7222
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "property (Q937228)",
+      "coverage": 0.987,
+      "depth": 0.4444
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9826,
+      "depth": 0.4444
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9675,
+      "depth": 0.4444
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "process (Q3249551)",
+      "coverage": 0.9653,
+      "depth": 0.4444
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9935,
+      "depth": 0.3889
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5618,
+      "depth": 0.7222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9892,
+      "depth": 0.3889
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.987,
+      "depth": 0.3889
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9848,
+      "depth": 0.3889
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "property (Q937228)",
+      "coverage": 0.9826,
+      "depth": 0.3889
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9718,
+      "depth": 0.3889
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "process (Q3249551)",
+      "coverage": 0.9696,
+      "depth": 0.3889
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.538,
+      "depth": 0.7222
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "means (Q12774177)",
+      "coverage": 0.679,
+      "depth": 0.6111
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.961,
+      "depth": 0.3889
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9892,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "property (Q937228)",
+      "coverage": 0.987,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.9826,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9805,
+      "depth": 0.3333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5488,
+      "depth": 0.6667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "process (Q3249551)",
+      "coverage": 0.974,
+      "depth": 0.3333
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.6876,
+      "depth": 0.5556
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5423,
+      "depth": 0.6667
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5401,
+      "depth": 0.6667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9653,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "process (Q3249551)",
+      "coverage": 0.9631,
+      "depth": 0.3333
+    },
+    {
+      "domain": "content (Q12488383)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.6725,
+      "depth": 0.5556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5813,
+      "depth": 0.6111
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5727,
+      "depth": 0.6111
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5705,
+      "depth": 0.6111
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9935,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.9913,
+      "depth": 0.2778
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.987,
+      "depth": 0.2778
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9848,
+      "depth": 0.2778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "property (Q937228)",
+      "coverage": 0.9805,
+      "depth": 0.2778
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5445,
+      "depth": 0.6111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9718,
+      "depth": 0.2778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "process (Q3249551)",
+      "coverage": 0.9675,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.6616,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9978,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.9913,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.987,
+      "depth": 0.2222
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "property (Q937228)",
+      "coverage": 0.9848,
+      "depth": 0.2222
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "means (Q12774177)",
+      "coverage": 0.6985,
+      "depth": 0.4444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5553,
+      "depth": 0.5556
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5531,
+      "depth": 0.5556
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.9805,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9783,
+      "depth": 0.2222
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5488,
+      "depth": 0.5556
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5466,
+      "depth": 0.5556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "process (Q3249551)",
+      "coverage": 0.974,
+      "depth": 0.2222
+    },
+    {
+      "domain": "content (Q12488383)",
+      "range": "means (Q12774177)",
+      "coverage": 0.6833,
+      "depth": 0.4444
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5879,
+      "depth": 0.5
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5792,
+      "depth": 0.5
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9913,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.9913,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.9848,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9826,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "means (Q12774177)",
+      "coverage": 0.6703,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "common practice (Q138632685)",
+      "coverage": 0.5011,
+      "depth": 0.5
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9978,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.9913,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9892,
+      "depth": 0.1111
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5597,
+      "depth": 0.4444
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6811,
+      "depth": 0.3333
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6811,
+      "depth": 0.3333
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6768,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5033,
+      "depth": 0.3889
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5727,
+      "depth": 0.3333
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5727,
+      "depth": 0.3333
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5705,
+      "depth": 0.3333
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5488,
+      "depth": 0.3333
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5466,
+      "depth": 0.3333
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5423,
+      "depth": 0.3333
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7028,
+      "depth": 0.1667
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5597,
+      "depth": 0.2778
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.7007,
+      "depth": 0.1667
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5575,
+      "depth": 0.2778
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6963,
+      "depth": 0.1667
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5531,
+      "depth": 0.2778
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5531,
+      "depth": 0.2778
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.551,
+      "depth": 0.2778
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.551,
+      "depth": 0.2778
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5488,
+      "depth": 0.2778
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5466,
+      "depth": 0.2778
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5445,
+      "depth": 0.2778
+    },
+    {
+      "domain": "content (Q12488383)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6855,
+      "depth": 0.1667
+    },
+    {
+      "domain": "content (Q12488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6855,
+      "depth": 0.1667
+    },
+    {
+      "domain": "content (Q12488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6811,
+      "depth": 0.1667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5944,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.59,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5857,
+      "depth": 0.2222
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5857,
+      "depth": 0.2222
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5813,
+      "depth": 0.2222
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.577,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.5033,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6768,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6725,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6681,
+      "depth": 0.1111
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.564,
+      "depth": 0.1667
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5618,
+      "depth": 0.1667
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5575,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.5054,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5119,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5054,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5054,
+      "depth": 0.1111
+    }
+  ]
+}

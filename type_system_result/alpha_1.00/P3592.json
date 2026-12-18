@@ -1,0 +1,27 @@
+{
+  "pid": "P3592",
+  "property_label": "saros cycle of eclipse",
+  "tau": 0.5,
+  "n_candidates": 364,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "solar eclipse (Q3887)",
+    "range": "saros series (Q220397)",
+    "coverage": 0.9781,
+    "depth": 0.8333
+  },
+  "skyline": [
+    {
+      "domain": "solar eclipse (Q3887)",
+      "range": "saros series (Q220397)",
+      "coverage": 0.9781,
+      "depth": 0.8333
+    },
+    {
+      "domain": "eclipse (Q141022)",
+      "range": "saros series (Q220397)",
+      "coverage": 1.0,
+      "depth": 0.75
+    }
+  ]
+}

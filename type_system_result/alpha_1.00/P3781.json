@@ -1,0 +1,693 @@
+{
+  "pid": "P3781",
+  "property_label": "has active ingredient",
+  "tau": 0.5,
+  "n_candidates": 196,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of object (Q96251598)",
+    "range": "class (Q16889133)",
+    "coverage": 0.839,
+    "depth": 0.2923
+  },
+  "skyline": [
+    {
+      "domain": "type of object (Q96251598)",
+      "range": "class (Q16889133)",
+      "coverage": 0.839,
+      "depth": 0.2923
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7551,
+      "depth": 0.3205
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7506,
+      "depth": 0.3205
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7496,
+      "depth": 0.3205
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7705,
+      "depth": 0.2872
+    },
+    {
+      "domain": "product category (Q63981612)",
+      "range": "type (Q21146257)",
+      "coverage": 0.765,
+      "depth": 0.2872
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7646,
+      "depth": 0.2872
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7636,
+      "depth": 0.2872
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8445,
+      "depth": 0.2538
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7646,
+      "depth": 0.2821
+    },
+    {
+      "domain": "product category (Q63981612)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8383,
+      "depth": 0.2538
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "class (Q16889133)",
+      "coverage": 0.838,
+      "depth": 0.2538
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8366,
+      "depth": 0.2538
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7568,
+      "depth": 0.2821
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7554,
+      "depth": 0.2821
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7527,
+      "depth": 0.2821
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7513,
+      "depth": 0.2821
+    },
+    {
+      "domain": "type of object (Q96251598)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8482,
+      "depth": 0.2256
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7787,
+      "depth": 0.2487
+    },
+    {
+      "domain": "type of object (Q96251598)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9325,
+      "depth": 0.1923
+    },
+    {
+      "domain": "type of object (Q96251598)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8393,
+      "depth": 0.2256
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7712,
+      "depth": 0.2487
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7712,
+      "depth": 0.2487
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "type (Q21146257)",
+      "coverage": 0.767,
+      "depth": 0.2487
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7653,
+      "depth": 0.2487
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8541,
+      "depth": 0.2154
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7698,
+      "depth": 0.2436
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8455,
+      "depth": 0.2154
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8448,
+      "depth": 0.2154
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7633,
+      "depth": 0.2436
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8404,
+      "depth": 0.2154
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "class (Q16889133)",
+      "coverage": 0.839,
+      "depth": 0.2154
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7547,
+      "depth": 0.2436
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7537,
+      "depth": 0.2436
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8541,
+      "depth": 0.1872
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9394,
+      "depth": 0.1538
+    },
+    {
+      "domain": "product category (Q63981612)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8476,
+      "depth": 0.1872
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7842,
+      "depth": 0.2103
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8472,
+      "depth": 0.1872
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8458,
+      "depth": 0.1872
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8452,
+      "depth": 0.1872
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "type (Q21146257)",
+      "coverage": 0.778,
+      "depth": 0.2103
+    },
+    {
+      "domain": "product category (Q63981612)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9318,
+      "depth": 0.1538
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8544,
+      "depth": 0.1821
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9315,
+      "depth": 0.1538
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9301,
+      "depth": 0.1538
+    },
+    {
+      "domain": "product category (Q63981612)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8386,
+      "depth": 0.1872
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8383,
+      "depth": 0.1872
+    },
+    {
+      "domain": "pharmaceutical product (Q28885102)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8369,
+      "depth": 0.1872
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8616,
+      "depth": 0.1769
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7688,
+      "depth": 0.2103
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7677,
+      "depth": 0.2103
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7787,
+      "depth": 0.2051
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8534,
+      "depth": 0.1769
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8428,
+      "depth": 0.1769
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8421,
+      "depth": 0.1769
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7633,
+      "depth": 0.2051
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7575,
+      "depth": 0.2051
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8643,
+      "depth": 0.1487
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9503,
+      "depth": 0.1154
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7934,
+      "depth": 0.1718
+    },
+    {
+      "domain": "medicinal product (Q12034612)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8558,
+      "depth": 0.1487
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8551,
+      "depth": 0.1487
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8541,
+      "depth": 0.1487
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9407,
+      "depth": 0.1154
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8496,
+      "depth": 0.1487
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8489,
+      "depth": 0.1487
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8619,
+      "depth": 0.1436
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.939,
+      "depth": 0.1154
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8462,
+      "depth": 0.1487
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8455,
+      "depth": 0.1487
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8722,
+      "depth": 0.1385
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9346,
+      "depth": 0.1154
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9342,
+      "depth": 0.1154
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "type (Q21146257)",
+      "coverage": 0.779,
+      "depth": 0.1718
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.841,
+      "depth": 0.1487
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8393,
+      "depth": 0.1487
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7732,
+      "depth": 0.1718
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.7828,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8544,
+      "depth": 0.1385
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8486,
+      "depth": 0.1385
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8424,
+      "depth": 0.1385
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8726,
+      "depth": 0.1103
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9599,
+      "depth": 0.0769
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8633,
+      "depth": 0.1103
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8626,
+      "depth": 0.1103
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7989,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8726,
+      "depth": 0.1051
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9486,
+      "depth": 0.0769
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8541,
+      "depth": 0.1103
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.852,
+      "depth": 0.1103
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.852,
+      "depth": 0.1103
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8798,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9373,
+      "depth": 0.0769
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9366,
+      "depth": 0.0769
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8434,
+      "depth": 0.1103
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8424,
+      "depth": 0.1103
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8832,
+      "depth": 0.0718
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9712,
+      "depth": 0.0385
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8739,
+      "depth": 0.0718
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8801,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.865,
+      "depth": 0.0718
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.951,
+      "depth": 0.0385
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8582,
+      "depth": 0.0718
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8551,
+      "depth": 0.0718
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9442,
+      "depth": 0.0385
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8523,
+      "depth": 0.0718
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8493,
+      "depth": 0.0718
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9376,
+      "depth": 0.0385
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8428,
+      "depth": 0.0718
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8924,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9812,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8815,
+      "depth": 0.0333
+    }
+  ]
+}

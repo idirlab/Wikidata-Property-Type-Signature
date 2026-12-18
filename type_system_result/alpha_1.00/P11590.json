@@ -1,0 +1,27 @@
+{
+  "pid": "P11590",
+  "property_label": "stamp perforation",
+  "tau": 0.5,
+  "n_candidates": 1350,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "stamp edition (Q1926935)",
+    "range": "postage stamp separation (Q731790)",
+    "coverage": 0.9914,
+    "depth": 0.9167
+  },
+  "skyline": [
+    {
+      "domain": "stamp edition (Q1926935)",
+      "range": "postage stamp separation (Q731790)",
+      "coverage": 0.9914,
+      "depth": 0.9167
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "postage stamp separation (Q731790)",
+      "coverage": 1.0,
+      "depth": 0.8333
+    }
+  ]
+}

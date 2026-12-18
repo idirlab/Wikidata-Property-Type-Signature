@@ -1,0 +1,519 @@
+{
+  "pid": "P3033",
+  "property_label": "package management system",
+  "tau": 0.5,
+  "n_candidates": 728,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "system software (Q676202)",
+    "range": "means (Q12774177)",
+    "coverage": 0.9247,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "system software (Q676202)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9247,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8243,
+      "depth": 0.6111
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9833,
+      "depth": 0.5
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9247,
+      "depth": 0.5
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.8243,
+      "depth": 0.5556
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9833,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "means (Q12774177)",
+      "coverage": 0.6234,
+      "depth": 0.6667
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5858,
+      "depth": 0.6667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9874,
+      "depth": 0.3889
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.6234,
+      "depth": 0.6111
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5941,
+      "depth": 0.6111
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5858,
+      "depth": 0.6111
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "software (Q7397)",
+      "coverage": 0.9163,
+      "depth": 0.3889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9874,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "software (Q7397)",
+      "coverage": 0.8159,
+      "depth": 0.4444
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "software (Q7397)",
+      "coverage": 0.9749,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "information system (Q121182)",
+      "coverage": 0.887,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.7992,
+      "depth": 0.4444
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "information system (Q121182)",
+      "coverage": 0.7866,
+      "depth": 0.4444
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.6987,
+      "depth": 0.5
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "information system (Q121182)",
+      "coverage": 0.9456,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.8577,
+      "depth": 0.3889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8577,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9247,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5941,
+      "depth": 0.5556
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.59,
+      "depth": 0.5556
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "system (Q58778)",
+      "coverage": 0.9205,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8243,
+      "depth": 0.3889
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "work (Q386724)",
+      "coverage": 0.9874,
+      "depth": 0.2778
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "system (Q58778)",
+      "coverage": 0.8201,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9833,
+      "depth": 0.2778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "system (Q58778)",
+      "coverage": 0.9791,
+      "depth": 0.2778
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.5565,
+      "depth": 0.5556
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "software (Q7397)",
+      "coverage": 0.6192,
+      "depth": 0.5
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "information system (Q121182)",
+      "coverage": 0.6109,
+      "depth": 0.5
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "means (Q12774177)",
+      "coverage": 0.6109,
+      "depth": 0.5
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.8577,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9247,
+      "depth": 0.2778
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "software (Q7397)",
+      "coverage": 0.5816,
+      "depth": 0.5
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "work (Q386724)",
+      "coverage": 0.9916,
+      "depth": 0.2222
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "information system (Q121182)",
+      "coverage": 0.5774,
+      "depth": 0.5
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8243,
+      "depth": 0.3333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9874,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9833,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "software (Q7397)",
+      "coverage": 0.9791,
+      "depth": 0.2222
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.5649,
+      "depth": 0.5
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6234,
+      "depth": 0.4444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "information system (Q121182)",
+      "coverage": 0.9498,
+      "depth": 0.2222
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "system (Q58778)",
+      "coverage": 0.6192,
+      "depth": 0.4444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.8619,
+      "depth": 0.2778
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.6109,
+      "depth": 0.4444
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "software (Q7397)",
+      "coverage": 0.59,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5858,
+      "depth": 0.4444
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "information system (Q121182)",
+      "coverage": 0.5858,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "system (Q58778)",
+      "coverage": 0.5816,
+      "depth": 0.4444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9916,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9833,
+      "depth": 0.1667
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "information (Q11028)",
+      "coverage": 0.6485,
+      "depth": 0.3889
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6234,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "open-source software (Q1130645)",
+      "coverage": 0.5356,
+      "depth": 0.4444
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "information (Q11028)",
+      "coverage": 0.6987,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "software (Q7397)",
+      "coverage": 0.8494,
+      "depth": 0.2222
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5941,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "system (Q58778)",
+      "coverage": 0.59,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5063,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5858,
+      "depth": 0.3889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "information system (Q121182)",
+      "coverage": 0.8326,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.749,
+      "depth": 0.2778
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.5816,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "information (Q11028)",
+      "coverage": 0.7448,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9874,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8577,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "software (Q7397)",
+      "coverage": 0.6067,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.8536,
+      "depth": 0.1667
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "system software (Q676202)",
+      "coverage": 0.523,
+      "depth": 0.3889
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "information system (Q121182)",
+      "coverage": 0.6025,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating system distribution (Q4162386)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5941,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6109,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8577,
+      "depth": 0.1111
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "system (Q58778)",
+      "coverage": 0.6067,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "information (Q11028)",
+      "coverage": 0.749,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6109,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5272,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "information (Q11028)",
+      "coverage": 0.6569,
+      "depth": 0.1667
+    }
+  ]
+}

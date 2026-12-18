@@ -1,0 +1,117 @@
+{
+  "pid": "P1876",
+  "property_label": "vessel",
+  "tau": 0.5,
+  "n_candidates": 173,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "occurrence (Q1190554)",
+    "range": "work (Q386724)",
+    "coverage": 0.8805,
+    "depth": 0.2364
+  },
+  "skyline": [
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "work (Q386724)",
+      "coverage": 0.8805,
+      "depth": 0.2364
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "work (Q386724)",
+      "coverage": 0.8352,
+      "depth": 0.2364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5902,
+      "depth": 0.303
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5621,
+      "depth": 0.303
+    },
+    {
+      "domain": "risk (Q104493)",
+      "range": "work (Q386724)",
+      "coverage": 0.5029,
+      "depth": 0.303
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5017,
+      "depth": 0.303
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6187,
+      "depth": 0.2364
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5843,
+      "depth": 0.2364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5159,
+      "depth": 0.2576
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5797,
+      "depth": 0.2364
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5457,
+      "depth": 0.2364
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "work (Q386724)",
+      "coverage": 0.5201,
+      "depth": 0.2364
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5365,
+      "depth": 0.1909
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5013,
+      "depth": 0.1455
+    },
+    {
+      "domain": "incident (Q12890393)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5055,
+      "depth": 0.1333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5017,
+      "depth": 0.1121
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "entity (Q35120)",
+      "coverage": 0.513,
+      "depth": 0.1
+    }
+  ]
+}

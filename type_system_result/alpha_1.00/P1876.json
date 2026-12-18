@@ -1,0 +1,795 @@
+{
+  "pid": "P1876",
+  "property_label": "vessel",
+  "tau": 0.5,
+  "n_candidates": 173,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "situation (Q2141565)",
+    "range": "work (Q386724)",
+    "coverage": 0.768,
+    "depth": 0.303
+  },
+  "skyline": [
+    {
+      "domain": "situation (Q2141565)",
+      "range": "work (Q386724)",
+      "coverage": 0.768,
+      "depth": 0.303
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "work (Q386724)",
+      "coverage": 0.7785,
+      "depth": 0.2697
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "work (Q386724)",
+      "coverage": 0.8805,
+      "depth": 0.2364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7685,
+      "depth": 0.2576
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "work (Q386724)",
+      "coverage": 0.8352,
+      "depth": 0.2364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5902,
+      "depth": 0.303
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "work (Q386724)",
+      "coverage": 0.7898,
+      "depth": 0.2364
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "work (Q386724)",
+      "coverage": 0.8863,
+      "depth": 0.203
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5621,
+      "depth": 0.303
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "work (Q386724)",
+      "coverage": 0.87,
+      "depth": 0.203
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "work (Q386724)",
+      "coverage": 0.867,
+      "depth": 0.203
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "work (Q386724)",
+      "coverage": 0.5394,
+      "depth": 0.303
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7789,
+      "depth": 0.2242
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8809,
+      "depth": 0.1909
+    },
+    {
+      "domain": "risk (Q104493)",
+      "range": "work (Q386724)",
+      "coverage": 0.5029,
+      "depth": 0.303
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5017,
+      "depth": 0.303
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "class (Q16889133)",
+      "coverage": 0.599,
+      "depth": 0.2697
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "work (Q386724)",
+      "coverage": 0.9161,
+      "depth": 0.1697
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "object (Q488383)",
+      "coverage": 0.7764,
+      "depth": 0.2121
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8356,
+      "depth": 0.1909
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5688,
+      "depth": 0.2697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.8708,
+      "depth": 0.1697
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7903,
+      "depth": 0.1909
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8867,
+      "depth": 0.1576
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6187,
+      "depth": 0.2364
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8704,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8674,
+      "depth": 0.1576
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5398,
+      "depth": 0.2576
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6036,
+      "depth": 0.2364
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "object (Q488383)",
+      "coverage": 0.7878,
+      "depth": 0.1788
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.8897,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9169,
+      "depth": 0.1364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8104,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5843,
+      "depth": 0.2364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5159,
+      "depth": 0.2576
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5797,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "group (Q16887380)",
+      "coverage": 0.573,
+      "depth": 0.2364
+    },
+    {
+      "domain": "risk (Q104493)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5034,
+      "depth": 0.2576
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6481,
+      "depth": 0.2121
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9178,
+      "depth": 0.1242
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "object (Q488383)",
+      "coverage": 0.8444,
+      "depth": 0.1455
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5457,
+      "depth": 0.2364
+    },
+    {
+      "domain": "situation (Q2141565)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5986,
+      "depth": 0.2121
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "work (Q386724)",
+      "coverage": 0.5201,
+      "depth": 0.2364
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6204,
+      "depth": 0.203
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8716,
+      "depth": 0.1242
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6154,
+      "depth": 0.203
+    },
+    {
+      "domain": "quality (Q1207505)",
+      "range": "work (Q386724)",
+      "coverage": 0.5084,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "object (Q488383)",
+      "coverage": 0.7991,
+      "depth": 0.1455
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6141,
+      "depth": 0.203
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "object (Q488383)",
+      "coverage": 0.8956,
+      "depth": 0.1121
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "entity (Q35120)",
+      "coverage": 0.823,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9295,
+      "depth": 0.1
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5218,
+      "depth": 0.2242
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.8792,
+      "depth": 0.1121
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.8767,
+      "depth": 0.1121
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5801,
+      "depth": 0.203
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6573,
+      "depth": 0.1788
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "object (Q488383)",
+      "coverage": 0.5487,
+      "depth": 0.2121
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5772,
+      "depth": 0.203
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5772,
+      "depth": 0.203
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9186,
+      "depth": 0.0909
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8817,
+      "depth": 0.1
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5143,
+      "depth": 0.2121
+    },
+    {
+      "domain": "risk (Q104493)",
+      "range": "object (Q488383)",
+      "coverage": 0.5113,
+      "depth": 0.2121
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5084,
+      "depth": 0.2121
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "work (Q386724)",
+      "coverage": 0.531,
+      "depth": 0.203
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6074,
+      "depth": 0.1788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9274,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6338,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6149,
+      "depth": 0.1697
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8347,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9358,
+      "depth": 0.0667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5365,
+      "depth": 0.1909
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6804,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5264,
+      "depth": 0.1909
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5919,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.8813,
+      "depth": 0.0788
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5206,
+      "depth": 0.1909
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9178,
+      "depth": 0.0667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9157,
+      "depth": 0.0667
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6619,
+      "depth": 0.1455
+    },
+    {
+      "domain": "quality (Q1207505)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5088,
+      "depth": 0.1909
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5763,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6414,
+      "depth": 0.1455
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.63,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.612,
+      "depth": 0.1455
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "work (Q386724)",
+      "coverage": 0.5331,
+      "depth": 0.1697
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9681,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9283,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6346,
+      "depth": 0.1364
+    },
+    {
+      "domain": "risk (Q104493)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5373,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5944,
+      "depth": 0.1455
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5369,
+      "depth": 0.1576
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.682,
+      "depth": 0.1121
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5331,
+      "depth": 0.1576
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5319,
+      "depth": 0.1576
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5315,
+      "depth": 0.1576
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6758,
+      "depth": 0.1121
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6737,
+      "depth": 0.1121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9216,
+      "depth": 0.0333
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "object (Q488383)",
+      "coverage": 0.5285,
+      "depth": 0.1455
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6317,
+      "depth": 0.1121
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6258,
+      "depth": 0.1121
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6242,
+      "depth": 0.1121
+    },
+    {
+      "domain": "quality (Q1207505)",
+      "range": "object (Q488383)",
+      "coverage": 0.5168,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9702,
+      "depth": 0.0
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5013,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6988,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5491,
+      "depth": 0.1242
+    },
+    {
+      "domain": "incident (Q12890393)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5055,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5344,
+      "depth": 0.1242
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5336,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6753,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6464,
+      "depth": 0.0788
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "object (Q488383)",
+      "coverage": 0.5394,
+      "depth": 0.1121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6263,
+      "depth": 0.0788
+    },
+    {
+      "domain": "hazard (Q1132455)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5533,
+      "depth": 0.1
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5063,
+      "depth": 0.1121
+    },
+    {
+      "domain": "quality (Q1207505)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5432,
+      "depth": 0.1
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5017,
+      "depth": 0.1121
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6997,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5495,
+      "depth": 0.0909
+    },
+    {
+      "domain": "calamity (Q1689296)",
+      "range": "entity (Q35120)",
+      "coverage": 0.513,
+      "depth": 0.1
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "object (Q488383)",
+      "coverage": 0.5424,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6485,
+      "depth": 0.0455
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5659,
+      "depth": 0.0667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5092,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5042,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5692,
+      "depth": 0.0333
+    }
+  ]
+}

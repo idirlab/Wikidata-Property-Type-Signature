@@ -1,0 +1,45 @@
+{
+  "pid": "P1877",
+  "property_label": "after a work by",
+  "tau": 0.5,
+  "n_candidates": 2343,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "visual artwork (Q4502142)",
+    "range": "human (Q5)",
+    "coverage": 0.8766,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "human (Q5)",
+      "coverage": 0.8766,
+      "depth": 0.3333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "human (Q5)",
+      "coverage": 0.6742,
+      "depth": 0.4
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.6668,
+      "depth": 0.3
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "human (Q5)",
+      "coverage": 0.5497,
+      "depth": 0.3667
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "human (Q5)",
+      "coverage": 0.543,
+      "depth": 0.3667
+    }
+  ]
+}

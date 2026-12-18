@@ -1,0 +1,69 @@
+{
+  "pid": "P6153",
+  "property_label": "research site",
+  "tau": 0.5,
+  "n_candidates": 2279,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "clinical trial (Q30612)",
+    "range": "organization (Q43229)",
+    "coverage": 0.9692,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9692,
+      "depth": 0.3
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "institution (Q178706)",
+      "coverage": 0.8123,
+      "depth": 0.3333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.9148,
+      "depth": 0.2667
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "geolocatable entity (Q123349660)",
+      "coverage": 0.9033,
+      "depth": 0.2333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.537,
+      "depth": 0.3333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5025,
+      "depth": 0.3333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5407,
+      "depth": 0.3
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.5351,
+      "depth": 0.3
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6423,
+      "depth": 0.2333
+    }
+  ]
+}

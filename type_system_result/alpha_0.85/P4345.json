@@ -1,0 +1,39 @@
+{
+  "pid": "P4345",
+  "property_label": "director of archaeological fieldwork",
+  "tau": 0.5,
+  "n_candidates": 1452,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographic location (Q2221906)",
+    "range": "human (Q5)",
+    "coverage": 0.9665,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "human (Q5)",
+      "coverage": 0.9665,
+      "depth": 0.3
+    },
+    {
+      "domain": "archaeological site (Q839954)",
+      "range": "human (Q5)",
+      "coverage": 0.7665,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "human (Q5)",
+      "coverage": 0.6637,
+      "depth": 0.3
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "human (Q5)",
+      "coverage": 0.5464,
+      "depth": 0.3333
+    }
+  ]
+}

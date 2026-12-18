@@ -1,0 +1,45 @@
+{
+  "pid": "P7643",
+  "property_label": "covered period",
+  "tau": 0.5,
+  "n_candidates": 583,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "time interval (Q186081)",
+    "coverage": 0.8814,
+    "depth": 0.3542
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.8814,
+      "depth": 0.3542
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.6271,
+      "depth": 0.4653
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5593,
+      "depth": 0.4097
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.5763,
+      "depth": 0.2917
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6102,
+      "depth": 0.2292
+    }
+  ]
+}

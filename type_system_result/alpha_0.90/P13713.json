@@ -1,0 +1,27 @@
+{
+  "pid": "P13713",
+  "property_label": "awarded for type of work",
+  "tau": 0.5,
+  "n_candidates": 70,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "award (Q618779)",
+    "range": "class (Q16889133)",
+    "coverage": 0.61,
+    "depth": 0.2875
+  },
+  "skyline": [
+    {
+      "domain": "award (Q618779)",
+      "range": "class (Q16889133)",
+      "coverage": 0.61,
+      "depth": 0.2875
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.685,
+      "depth": 0.1625
+    }
+  ]
+}

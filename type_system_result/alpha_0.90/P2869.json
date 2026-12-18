@@ -1,0 +1,75 @@
+{
+  "pid": "P2869",
+  "property_label": "record or record progression",
+  "tau": 0.5,
+  "n_candidates": 507,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of sport (Q31629)",
+    "range": "property (Q937228)",
+    "coverage": 0.599,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "type of sport (Q31629)",
+      "range": "property (Q937228)",
+      "coverage": 0.599,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports discipline (Q2312410)",
+      "range": "property (Q937228)",
+      "coverage": 0.533,
+      "depth": 0.2333
+    },
+    {
+      "domain": "type of sport (Q31629)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5178,
+      "depth": 0.2333
+    },
+    {
+      "domain": "type of sport (Q31629)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6091,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports discipline (Q2312410)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5431,
+      "depth": 0.2
+    },
+    {
+      "domain": "type of sport (Q31629)",
+      "range": "part (Q13196193)",
+      "coverage": 0.599,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports discipline (Q2312410)",
+      "range": "part (Q13196193)",
+      "coverage": 0.533,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5127,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5076,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.5127,
+      "depth": 0.0667
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P12516",
+  "property_label": "rug style",
+  "tau": 0.5,
+  "n_candidates": 150,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "rug (Q104602244)",
+    "range": "rug style (Q56147411)",
+    "coverage": 0.9922,
+    "depth": 0.6071
+  },
+  "skyline": [
+    {
+      "domain": "rug (Q104602244)",
+      "range": "rug style (Q56147411)",
+      "coverage": 0.9922,
+      "depth": 0.6071
+    },
+    {
+      "domain": "carpet (Q163446)",
+      "range": "rug style (Q56147411)",
+      "coverage": 0.8672,
+      "depth": 0.6905
+    },
+    {
+      "domain": "rug (Q104602244)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.25
+    }
+  ]
+}

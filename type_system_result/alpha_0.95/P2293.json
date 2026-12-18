@@ -1,0 +1,57 @@
+{
+  "pid": "P2293",
+  "property_label": "genetic association",
+  "tau": 0.5,
+  "n_candidates": 163,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class of disease (Q112193867)",
+    "range": "gene (Q7187)",
+    "coverage": 0.5108,
+    "depth": 0.3846
+  },
+  "skyline": [
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "gene (Q7187)",
+      "coverage": 0.5108,
+      "depth": 0.3846
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "gene (Q7187)",
+      "coverage": 0.5527,
+      "depth": 0.3077
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9871,
+      "depth": 0.0769
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8239,
+      "depth": 0.0769
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8191,
+      "depth": 0.0769
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.582,
+      "depth": 0.1154
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6557,
+      "depth": 0.0769
+    }
+  ]
+}

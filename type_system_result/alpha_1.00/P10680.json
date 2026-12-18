@@ -1,0 +1,645 @@
+{
+  "pid": "P10680",
+  "property_label": "franchisor",
+  "tau": 0.5,
+  "n_candidates": 3300,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.625,
+    "depth": 0.7639
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.625,
+      "depth": 0.7639
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5972,
+      "depth": 0.7014
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "business (Q4830453)",
+      "coverage": 0.6111,
+      "depth": 0.6389
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5278,
+      "depth": 0.7014
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6806,
+      "depth": 0.5417
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6111,
+      "depth": 0.5972
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6667,
+      "depth": 0.5417
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "organization (Q43229)",
+      "coverage": 0.625,
+      "depth": 0.5764
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5833,
+      "depth": 0.5972
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "brand (Q431289)",
+      "coverage": 0.8056,
+      "depth": 0.4097
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "brand (Q431289)",
+      "coverage": 0.8472,
+      "depth": 0.3542
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6806,
+      "depth": 0.4861
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9861,
+      "depth": 0.2292
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5972,
+      "depth": 0.5417
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5972,
+      "depth": 0.5417
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5278,
+      "depth": 0.5903
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5833,
+      "depth": 0.5347
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "object (Q488383)",
+      "coverage": 0.875,
+      "depth": 0.2847
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.6389,
+      "depth": 0.4792
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8611,
+      "depth": 0.2917
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5694,
+      "depth": 0.5347
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5,
+      "depth": 0.5903
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.625,
+      "depth": 0.4792
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6111,
+      "depth": 0.4861
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6111,
+      "depth": 0.4861
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.9028,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8194,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "business (Q4830453)",
+      "coverage": 0.6667,
+      "depth": 0.4167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.8889,
+      "depth": 0.2292
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5972,
+      "depth": 0.4722
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5139,
+      "depth": 0.5347
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5139,
+      "depth": 0.5347
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "business (Q4830453)",
+      "coverage": 0.6528,
+      "depth": 0.4167
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.6389,
+      "depth": 0.4236
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "brand (Q431289)",
+      "coverage": 0.8472,
+      "depth": 0.2431
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "brand (Q431289)",
+      "coverage": 0.8472,
+      "depth": 0.2431
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5556,
+      "depth": 0.4792
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9861,
+      "depth": 0.1181
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9861,
+      "depth": 0.1181
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9167,
+      "depth": 0.1736
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6944,
+      "depth": 0.3542
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5417,
+      "depth": 0.4792
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "object (Q488383)",
+      "coverage": 0.9028,
+      "depth": 0.1736
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5417,
+      "depth": 0.4722
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6806,
+      "depth": 0.3542
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6111,
+      "depth": 0.4097
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "brand (Q431289)",
+      "coverage": 0.6111,
+      "depth": 0.4097
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "business (Q4830453)",
+      "coverage": 0.6667,
+      "depth": 0.3611
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6667,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5833,
+      "depth": 0.4236
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5833,
+      "depth": 0.4236
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5833,
+      "depth": 0.4167
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5833,
+      "depth": 0.4167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8611,
+      "depth": 0.1806
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8611,
+      "depth": 0.1806
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5833,
+      "depth": 0.4097
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5556,
+      "depth": 0.4236
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "brand (Q431289)",
+      "coverage": 0.6944,
+      "depth": 0.2986
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9028,
+      "depth": 0.1181
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6806,
+      "depth": 0.2986
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8194,
+      "depth": 0.1806
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6111,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5972,
+      "depth": 0.3611
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5972,
+      "depth": 0.3611
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.8194,
+      "depth": 0.1736
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "object (Q488383)",
+      "coverage": 0.6806,
+      "depth": 0.2847
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5972,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5972,
+      "depth": 0.3542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5694,
+      "depth": 0.3542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.5694,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6944,
+      "depth": 0.2431
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6944,
+      "depth": 0.2431
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.625,
+      "depth": 0.2986
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6944,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6111,
+      "depth": 0.2986
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6111,
+      "depth": 0.2986
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5278,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.5278,
+      "depth": 0.3542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.5694,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.5694,
+      "depth": 0.2917
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.5556,
+      "depth": 0.2917
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6111,
+      "depth": 0.2431
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6111,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "property (Q937228)",
+      "coverage": 0.5278,
+      "depth": 0.2917
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5694,
+      "depth": 0.2431
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.5694,
+      "depth": 0.2431
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5694,
+      "depth": 0.2431
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.5694,
+      "depth": 0.2431
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.5694,
+      "depth": 0.2361
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5694,
+      "depth": 0.2292
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6944,
+      "depth": 0.1181
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6944,
+      "depth": 0.1181
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.625,
+      "depth": 0.1736
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5278,
+      "depth": 0.2431
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.5278,
+      "depth": 0.2431
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.5278,
+      "depth": 0.2361
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.5278,
+      "depth": 0.2361
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5278,
+      "depth": 0.2292
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.5694,
+      "depth": 0.1806
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.5694,
+      "depth": 0.1806
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6111,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "property (Q937228)",
+      "coverage": 0.5278,
+      "depth": 0.1806
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5694,
+      "depth": 0.1181
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5694,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5278,
+      "depth": 0.1181
+    }
+  ]
+}

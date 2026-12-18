@@ -1,0 +1,69 @@
+{
+  "pid": "P13612",
+  "property_label": "\\u200Ebreed belongs to taxon",
+  "tau": 0.5,
+  "n_candidates": 30,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "group or class of living things (Q21871294)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.7403,
+    "depth": 0.3364
+  },
+  "skyline": [
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7403,
+      "depth": 0.3364
+    },
+    {
+      "domain": "breed (Q38829)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6298,
+      "depth": 0.3818
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7459,
+      "depth": 0.2864
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.779,
+      "depth": 0.2455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7845,
+      "depth": 0.1955
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8232,
+      "depth": 0.1364
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7901,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8619,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8674,
+      "depth": 0.0
+    }
+  ]
+}

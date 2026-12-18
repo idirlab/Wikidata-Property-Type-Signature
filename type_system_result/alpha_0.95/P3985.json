@@ -1,0 +1,273 @@
+{
+  "pid": "P3985",
+  "property_label": "supports programming language",
+  "tau": 0.5,
+  "n_candidates": 669,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "software (Q7397)",
+    "range": "programming language (Q9143)",
+    "coverage": 0.7359,
+    "depth": 0.4333
+  },
+  "skyline": [
+    {
+      "domain": "software (Q7397)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.7359,
+      "depth": 0.4333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.7795,
+      "depth": 0.4
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.8051,
+      "depth": 0.3778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.8487,
+      "depth": 0.3444
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.8897,
+      "depth": 0.3222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.8,
+      "depth": 0.3667
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.5205,
+      "depth": 0.5
+    },
+    {
+      "domain": "programming tool (Q1077784)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.5051,
+      "depth": 0.4778
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.5077,
+      "depth": 0.4667
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.5487,
+      "depth": 0.4444
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.5692,
+      "depth": 0.4333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.559,
+      "depth": 0.4333
+    },
+    {
+      "domain": "programming tool (Q1077784)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.559,
+      "depth": 0.4222
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.5667,
+      "depth": 0.4111
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.6026,
+      "depth": 0.3889
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.6487,
+      "depth": 0.3556
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.6051,
+      "depth": 0.3778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "programming language (Q9143)",
+      "coverage": 0.6231,
+      "depth": 0.3667
+    },
+    {
+      "domain": "editor (Q985394)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.559,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "system (Q58778)",
+      "coverage": 0.8821,
+      "depth": 0.2111
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.6615,
+      "depth": 0.3222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.641,
+      "depth": 0.3222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "computer language (Q629206)",
+      "coverage": 0.6564,
+      "depth": 0.3111
+    },
+    {
+      "domain": "text editor (Q131212)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5077,
+      "depth": 0.3889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.7282,
+      "depth": 0.2556
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8923,
+      "depth": 0.1556
+    },
+    {
+      "domain": "programming tool (Q1077784)",
+      "range": "system (Q58778)",
+      "coverage": 0.5513,
+      "depth": 0.3111
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "system (Q58778)",
+      "coverage": 0.5974,
+      "depth": 0.2778
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "system (Q58778)",
+      "coverage": 0.6385,
+      "depth": 0.2444
+    },
+    {
+      "domain": "editor (Q985394)",
+      "range": "system (Q58778)",
+      "coverage": 0.5513,
+      "depth": 0.2778
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "system (Q58778)",
+      "coverage": 0.6538,
+      "depth": 0.2111
+    },
+    {
+      "domain": "programming tool (Q1077784)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.559,
+      "depth": 0.2556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "system (Q58778)",
+      "coverage": 0.6359,
+      "depth": 0.2111
+    },
+    {
+      "domain": "editor (Q985394)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.5077,
+      "depth": 0.2778
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6051,
+      "depth": 0.2222
+    },
+    {
+      "domain": "text editor (Q131212)",
+      "range": "system (Q58778)",
+      "coverage": 0.5,
+      "depth": 0.2778
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6487,
+      "depth": 0.1889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.7154,
+      "depth": 0.1444
+    },
+    {
+      "domain": "editor (Q985394)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.559,
+      "depth": 0.2222
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6641,
+      "depth": 0.1556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6436,
+      "depth": 0.1556
+    },
+    {
+      "domain": "text editor (Q131212)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5077,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7308,
+      "depth": 0.0889
+    }
+  ]
+}

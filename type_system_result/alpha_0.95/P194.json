@@ -1,0 +1,141 @@
+{
+  "pid": "P194",
+  "property_label": "legislative body",
+  "tau": 0.5,
+  "n_candidates": 1055,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "political territorial entity (Q1048835)",
+    "range": "governing body (Q895526)",
+    "coverage": 0.6985,
+    "depth": 0.3889
+  },
+  "skyline": [
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.6985,
+      "depth": 0.3889
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.7375,
+      "depth": 0.3556
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.6174,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8631,
+      "depth": 0.2667
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.6079,
+      "depth": 0.3889
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8433,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8408,
+      "depth": 0.2667
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.6446,
+      "depth": 0.3556
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "governing body (Q895526)",
+      "coverage": 0.5759,
+      "depth": 0.3889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9308,
+      "depth": 0.2
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "assembly (Q1752346)",
+      "coverage": 0.5314,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7285,
+      "depth": 0.1556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6639,
+      "depth": 0.1556
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5158,
+      "depth": 0.2222
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5805,
+      "depth": 0.1889
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6389,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6362,
+      "depth": 0.1556
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5497,
+      "depth": 0.1889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7328,
+      "depth": 0.0889
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5825,
+      "depth": 0.1556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.641,
+      "depth": 0.0889
+    }
+  ]
+}

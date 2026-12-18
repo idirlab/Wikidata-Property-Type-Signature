@@ -1,0 +1,99 @@
+{
+  "pid": "P9652",
+  "property_label": "personality trait of fictional character",
+  "tau": 0.5,
+  "n_candidates": 86,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "fictional humanoid (Q28020127)",
+    "range": "personality trait (Q2393196)",
+    "coverage": 0.6404,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "fictional humanoid (Q28020127)",
+      "range": "personality trait (Q2393196)",
+      "coverage": 0.6404,
+      "depth": 0.3
+    },
+    {
+      "domain": "fictional person (Q97498056)",
+      "range": "personality trait (Q2393196)",
+      "coverage": 0.612,
+      "depth": 0.3
+    },
+    {
+      "domain": "fictional creature (Q2593744)",
+      "range": "personality trait (Q2393196)",
+      "coverage": 0.706,
+      "depth": 0.2667
+    },
+    {
+      "domain": "fictional humanoid (Q28020127)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7027,
+      "depth": 0.2667
+    },
+    {
+      "domain": "fictional organism (Q30017383)",
+      "range": "personality trait (Q2393196)",
+      "coverage": 0.6907,
+      "depth": 0.2667
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "personality trait (Q2393196)",
+      "coverage": 0.7814,
+      "depth": 0.2333
+    },
+    {
+      "domain": "fictional person (Q97498056)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.6765,
+      "depth": 0.2667
+    },
+    {
+      "domain": "fictional creature (Q2593744)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7738,
+      "depth": 0.2333
+    },
+    {
+      "domain": "fictional organism (Q30017383)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7563,
+      "depth": 0.2333
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.8579,
+      "depth": 0.2
+    },
+    {
+      "domain": "fictional human (Q15632617)",
+      "range": "personality trait (Q2393196)",
+      "coverage": 0.5683,
+      "depth": 0.2667
+    },
+    {
+      "domain": "fictional human (Q15632617)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.6295,
+      "depth": 0.2333
+    },
+    {
+      "domain": "literary character (Q3658341)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5005,
+      "depth": 0.2333
+    },
+    {
+      "domain": "animated character (Q15711870)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5115,
+      "depth": 0.1667
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P449",
+  "property_label": "original broadcaster",
+  "tau": 0.5,
+  "n_candidates": 1840,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "television program (Q15416)",
+    "range": "broadcaster (Q15265344)",
+    "coverage": 0.7658,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "television program (Q15416)",
+      "range": "broadcaster (Q15265344)",
+      "coverage": 0.7658,
+      "depth": 0.3333
+    },
+    {
+      "domain": "television program (Q15416)",
+      "range": "television station (Q1616075)",
+      "coverage": 0.5351,
+      "depth": 0.3667
+    },
+    {
+      "domain": "television program (Q15416)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5643,
+      "depth": 0.2667
+    }
+  ]
+}

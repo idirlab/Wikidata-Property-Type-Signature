@@ -1,0 +1,141 @@
+{
+  "pid": "P7767",
+  "property_label": "serving temperature",
+  "tau": 0.5,
+  "n_candidates": 810,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "food and beverage (Q118451828)",
+    "range": "thermoception (Q1940007)",
+    "coverage": 0.7041,
+    "depth": 0.8333
+  },
+  "skyline": [
+    {
+      "domain": "food and beverage (Q118451828)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.7041,
+      "depth": 0.8333
+    },
+    {
+      "domain": "food (Q2095)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.6982,
+      "depth": 0.7222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.8402,
+      "depth": 0.5
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.7278,
+      "depth": 0.6111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.7456,
+      "depth": 0.5556
+    },
+    {
+      "domain": "food and beverage (Q118451828)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.7041,
+      "depth": 0.5833
+    },
+    {
+      "domain": "dish (Q746549)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.6272,
+      "depth": 0.6667
+    },
+    {
+      "domain": "food and beverage (Q118451828)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7219,
+      "depth": 0.5208
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.6331,
+      "depth": 0.6111
+    },
+    {
+      "domain": "food (Q2095)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.6982,
+      "depth": 0.4722
+    },
+    {
+      "domain": "food (Q2095)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.716,
+      "depth": 0.4097
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.8402,
+      "depth": 0.25
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.7278,
+      "depth": 0.3611
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.8639,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.7456,
+      "depth": 0.3056
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7456,
+      "depth": 0.2986
+    },
+    {
+      "domain": "dish (Q746549)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.6272,
+      "depth": 0.4167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7633,
+      "depth": 0.2431
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.6331,
+      "depth": 0.3611
+    },
+    {
+      "domain": "dish (Q746549)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.6391,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.645,
+      "depth": 0.2986
+    }
+  ]
+}

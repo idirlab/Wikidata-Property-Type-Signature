@@ -1,0 +1,33 @@
+{
+  "pid": "P129",
+  "property_label": "physically interacts with",
+  "tau": 0.5,
+  "n_candidates": 101,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "entity (Q35120)",
+    "coverage": 0.9797,
+    "depth": 0.0
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9797,
+      "depth": 0.0
+    },
+    {
+      "domain": "protein (Q8054)",
+      "range": "entity (Q35120)",
+      "coverage": 0.511,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "protein (Q8054)",
+      "coverage": 0.5046,
+      "depth": 0.2
+    }
+  ]
+}

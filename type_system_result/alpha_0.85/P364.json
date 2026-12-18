@@ -1,0 +1,45 @@
+{
+  "pid": "P364",
+  "property_label": "original language of film or TV show",
+  "tau": 0.5,
+  "n_candidates": 503,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "audiovisual work (Q2431196)",
+    "range": "modern language (Q1288568)",
+    "coverage": 0.9555,
+    "depth": 0.3939
+  },
+  "skyline": [
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "modern language (Q1288568)",
+      "coverage": 0.9555,
+      "depth": 0.3939
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "modern language (Q1288568)",
+      "coverage": 0.9529,
+      "depth": 0.3939
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "natural language (Q33742)",
+      "coverage": 0.8535,
+      "depth": 0.3939
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "natural language (Q33742)",
+      "coverage": 0.8512,
+      "depth": 0.3939
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "modern language (Q1288568)",
+      "coverage": 0.564,
+      "depth": 0.3939
+    }
+  ]
+}

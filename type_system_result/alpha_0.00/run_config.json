@@ -1,0 +1,13 @@
+{
+  "run": "alpha_0.00",
+  "alpha": 0.0,
+  "skyline": true,
+  "tau": "from each pairs file (default 0.5)",
+  "score": "0.5 * jcov/max_jcov + 0.5 * depth_norm/max_depth_norm",
+  "n_properties": 1666,
+  "n_ok": 1512,
+  "n_errors": 0,
+  "script": "select_canonical.py",
+  "script_sha256_12": "c41a8cbd3d28",
+  "generated_at": "2026-12-13T16:22:02+00:00"
+}

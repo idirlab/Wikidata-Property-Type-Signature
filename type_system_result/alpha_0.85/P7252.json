@@ -1,0 +1,39 @@
+{
+  "pid": "P7252",
+  "property_label": "degree of difficulty",
+  "tau": 0.5,
+  "n_candidates": 3588,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "itinerary (Q1322323)",
+    "range": "degree of difficulty (Q11659512)",
+    "coverage": 0.6487,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "itinerary (Q1322323)",
+      "range": "degree of difficulty (Q11659512)",
+      "coverage": 0.6487,
+      "depth": 0.75
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "degree of difficulty (Q11659512)",
+      "coverage": 0.777,
+      "depth": 0.625
+    },
+    {
+      "domain": "trail (Q628179)",
+      "range": "degree of difficulty (Q11659512)",
+      "coverage": 0.619,
+      "depth": 0.6875
+    },
+    {
+      "domain": "hiking trail (Q2143825)",
+      "range": "degree of difficulty (Q11659512)",
+      "coverage": 0.5074,
+      "depth": 0.5625
+    }
+  ]
+}

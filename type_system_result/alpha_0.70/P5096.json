@@ -1,0 +1,33 @@
+{
+  "pid": "P5096",
+  "property_label": "member of the crew of",
+  "tau": 0.5,
+  "n_candidates": 1221,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "entity (Q136433660)",
+    "coverage": 0.8494,
+    "depth": 0.2333
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8494,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "problem (Q621184)",
+      "coverage": 0.5,
+      "depth": 0.4
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "spaceflight (Q5916)",
+      "coverage": 0.5023,
+      "depth": 0.3667
+    }
+  ]
+}

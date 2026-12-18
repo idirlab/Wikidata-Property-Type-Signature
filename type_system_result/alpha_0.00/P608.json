@@ -1,0 +1,33 @@
+{
+  "pid": "P608",
+  "property_label": "exhibition history",
+  "tau": 0.5,
+  "n_candidates": 524,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "two-dimensional visual artwork (Q110304307)",
+    "range": "art exhibition (Q667276)",
+    "coverage": 0.5456,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "two-dimensional visual artwork (Q110304307)",
+      "range": "art exhibition (Q667276)",
+      "coverage": 0.5456,
+      "depth": 0.2667
+    },
+    {
+      "domain": "painting (Q3305213)",
+      "range": "exhibition (Q464980)",
+      "coverage": 0.5365,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "temporary exhibition (Q29023906)",
+      "coverage": 0.5236,
+      "depth": 0.2
+    }
+  ]
+}

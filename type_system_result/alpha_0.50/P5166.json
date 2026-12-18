@@ -1,0 +1,27 @@
+{
+  "pid": "P5166",
+  "property_label": "established from medical condition",
+  "tau": 0.5,
+  "n_candidates": 162,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cell line (Q21014462)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.7623,
+    "depth": 0.5844
+  },
+  "skyline": [
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7623,
+      "depth": 0.5844
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5338,
+      "depth": 0.6299
+    }
+  ]
+}

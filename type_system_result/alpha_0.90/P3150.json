@@ -1,0 +1,27 @@
+{
+  "pid": "P3150",
+  "property_label": "birthday",
+  "tau": 0.5,
+  "n_candidates": 825,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "point in time with respect to recurrent timeframe (Q14795564)",
+    "coverage": 0.9923,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.9923,
+      "depth": 0.25
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.7428,
+      "depth": 0.45
+    }
+  ]
+}

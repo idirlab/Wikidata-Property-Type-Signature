@@ -1,0 +1,57 @@
+{
+  "pid": "P658",
+  "property_label": "tracklist",
+  "tau": 0.5,
+  "n_candidates": 661,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "release group (Q108346082)",
+    "range": "musical work (Q2188189)",
+    "coverage": 0.8825,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "release group (Q108346082)",
+      "range": "musical work (Q2188189)",
+      "coverage": 0.8825,
+      "depth": 0.2667
+    },
+    {
+      "domain": "album (Q482994)",
+      "range": "musical work (Q2188189)",
+      "coverage": 0.745,
+      "depth": 0.3
+    },
+    {
+      "domain": "release group (Q108346082)",
+      "range": "audio track (Q7302866)",
+      "coverage": 0.7208,
+      "depth": 0.3
+    },
+    {
+      "domain": "album (Q482994)",
+      "range": "audio track (Q7302866)",
+      "coverage": 0.5942,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "music track with vocals (Q55850593)",
+      "coverage": 0.6608,
+      "depth": 0.2667
+    },
+    {
+      "domain": "release group (Q108346082)",
+      "range": "music track with vocals (Q55850593)",
+      "coverage": 0.5588,
+      "depth": 0.3
+    },
+    {
+      "domain": "album (Q482994)",
+      "range": "group (Q16887380)",
+      "coverage": 0.565,
+      "depth": 0.2667
+    }
+  ]
+}

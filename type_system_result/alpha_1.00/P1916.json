@@ -1,0 +1,51 @@
+{
+  "pid": "P1916",
+  "property_label": "gene substitution association with",
+  "tau": 0.5,
+  "n_candidates": 300,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "gene (Q7187)",
+    "range": "class (Q16889133)",
+    "coverage": 0.9286,
+    "depth": 0.631
+  },
+  "skyline": [
+    {
+      "domain": "gene (Q7187)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9286,
+      "depth": 0.631
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.75,
+      "depth": 0.7738
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9643,
+      "depth": 0.4881
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5357,
+      "depth": 0.7738
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5714,
+      "depth": 0.7024
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "property (Q937228)",
+      "coverage": 0.6071,
+      "depth": 0.5595
+    }
+  ]
+}

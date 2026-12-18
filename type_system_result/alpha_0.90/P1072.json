@@ -1,0 +1,51 @@
+{
+  "pid": "P1072",
+  "property_label": "readable file format",
+  "tau": 0.5,
+  "n_candidates": 1422,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "software (Q7397)",
+    "range": "file format (Q235557)",
+    "coverage": 0.844,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "software (Q7397)",
+      "range": "file format (Q235557)",
+      "coverage": 0.844,
+      "depth": 0.4444
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "work (Q386724)",
+      "coverage": 0.9771,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9632,
+      "depth": 0.3333
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "file format (Q235557)",
+      "coverage": 0.5346,
+      "depth": 0.5
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "work (Q386724)",
+      "coverage": 0.6248,
+      "depth": 0.3889
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6196,
+      "depth": 0.3889
+    }
+  ]
+}

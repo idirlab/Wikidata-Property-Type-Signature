@@ -1,0 +1,51 @@
+{
+  "pid": "P4006",
+  "property_label": "overrules",
+  "tau": 0.5,
+  "n_candidates": 10201,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal case (Q2334719)",
+    "range": "legal case (Q2334719)",
+    "coverage": 1.0,
+    "depth": 0.5714
+  },
+  "skyline": [
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "legal case (Q2334719)",
+      "coverage": 1.0,
+      "depth": 0.5714
+    },
+    {
+      "domain": "decision of the Supreme Court of the United States (Q19692072)",
+      "range": "legal case (Q2334719)",
+      "coverage": 0.7059,
+      "depth": 0.6429
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "legal case (Q2334719)",
+      "coverage": 0.7647,
+      "depth": 0.5714
+    },
+    {
+      "domain": "decision of the Supreme Court of the United States (Q19692072)",
+      "range": "decision of the Supreme Court of the United States (Q19692072)",
+      "coverage": 0.5294,
+      "depth": 0.7143
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "court decision (Q327000)",
+      "coverage": 0.5882,
+      "depth": 0.5714
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "court decision (Q327000)",
+      "coverage": 0.5882,
+      "depth": 0.5714
+    }
+  ]
+}

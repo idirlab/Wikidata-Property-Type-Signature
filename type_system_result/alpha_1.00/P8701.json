@@ -1,0 +1,123 @@
+{
+  "pid": "P8701",
+  "property_label": "has census",
+  "tau": 0.5,
+  "n_candidates": 2850,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "demographics of country or region (Q23983664)",
+    "range": "census (Q39825)",
+    "coverage": 0.9967,
+    "depth": 0.5952
+  },
+  "skyline": [
+    {
+      "domain": "demographics of country or region (Q23983664)",
+      "range": "census (Q39825)",
+      "coverage": 0.9967,
+      "depth": 0.5952
+    },
+    {
+      "domain": "demographics of country or region (Q23983664)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9983,
+      "depth": 0.4286
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9983,
+      "depth": 0.3095
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9983,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9983,
+      "depth": 0.254
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "property (Q937228)",
+      "coverage": 0.9983,
+      "depth": 0.254
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9983,
+      "depth": 0.254
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "property (Q937228)",
+      "coverage": 0.9983,
+      "depth": 0.254
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9983,
+      "depth": 0.2381
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9983,
+      "depth": 0.2381
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9983,
+      "depth": 0.1825
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.9983,
+      "depth": 0.1825
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9983,
+      "depth": 0.1825
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.9983,
+      "depth": 0.1825
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.1429
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.1429
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0714
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0714
+    }
+  ]
+}

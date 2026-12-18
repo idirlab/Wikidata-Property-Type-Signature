@@ -1,0 +1,45 @@
+{
+  "pid": "P1557",
+  "property_label": "manifestation of",
+  "tau": 0.5,
+  "n_candidates": 8,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5226,
+    "depth": 0.1
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5226,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5656,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7212,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5337,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.5058,
+      "depth": 0.0333
+    }
+  ]
+}

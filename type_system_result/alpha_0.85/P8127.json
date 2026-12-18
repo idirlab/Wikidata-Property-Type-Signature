@@ -1,0 +1,33 @@
+{
+  "pid": "P8127",
+  "property_label": "tournament format",
+  "tau": 0.5,
+  "n_candidates": 729,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports competition (Q13406554)",
+    "range": "tournament system (Q61685689)",
+    "coverage": 0.9858,
+    "depth": 0.3208
+  },
+  "skyline": [
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "tournament system (Q61685689)",
+      "coverage": 0.9858,
+      "depth": 0.3208
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "tournament system (Q61685689)",
+      "coverage": 0.6229,
+      "depth": 0.3542
+    },
+    {
+      "domain": "recurring sporting event edition (Q114609228)",
+      "range": "tournament system (Q61685689)",
+      "coverage": 0.5288,
+      "depth": 0.3542
+    }
+  ]
+}

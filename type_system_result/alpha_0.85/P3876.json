@@ -1,0 +1,33 @@
+{
+  "pid": "P3876",
+  "property_label": "category for alumni of educational institution",
+  "tau": 0.5,
+  "n_candidates": 2318,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational institution (Q2385804)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9876,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9876,
+      "depth": 0.2667
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5643,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6213,
+      "depth": 0.1333
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P531",
+  "property_label": "diplomatic mission sent",
+  "tau": 0.5,
+  "n_candidates": 924,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "diplomatic mission (Q213283)",
+    "coverage": 0.9776,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "diplomatic mission (Q213283)",
+      "coverage": 0.9776,
+      "depth": 0.4
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "embassy (Q3917681)",
+      "coverage": 0.6898,
+      "depth": 0.4333
+    }
+  ]
+}

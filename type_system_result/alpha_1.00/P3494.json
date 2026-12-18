@@ -1,0 +1,345 @@
+{
+  "pid": "P3494",
+  "property_label": "points classification",
+  "tau": 0.5,
+  "n_candidates": 2046,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sporting event (Q16510064)",
+    "range": "human (Q5)",
+    "coverage": 0.986,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "human (Q5)",
+      "coverage": 0.986,
+      "depth": 0.45
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9861,
+      "depth": 0.4167
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "human (Q5)",
+      "coverage": 0.9918,
+      "depth": 0.4
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9919,
+      "depth": 0.3667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9861,
+      "depth": 0.35
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "human (Q5)",
+      "coverage": 0.9919,
+      "depth": 0.3
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9919,
+      "depth": 0.3
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "object (Q488383)",
+      "coverage": 0.9861,
+      "depth": 0.2833
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.992,
+      "depth": 0.2667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "human (Q5)",
+      "coverage": 0.9919,
+      "depth": 0.25
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9862,
+      "depth": 0.25
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9919,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.992,
+      "depth": 0.2167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human (Q5)",
+      "coverage": 0.9998,
+      "depth": 0.2
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.992,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.992,
+      "depth": 0.2
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "human (Q5)",
+      "coverage": 0.7282,
+      "depth": 0.4
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9999,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.992,
+      "depth": 0.15
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7283,
+      "depth": 0.3667
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "object (Q488383)",
+      "coverage": 0.992,
+      "depth": 0.1333
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "human (Q5)",
+      "coverage": 0.7187,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9999,
+      "depth": 0.1
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9921,
+      "depth": 0.1
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7188,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.992,
+      "depth": 0.0833
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7283,
+      "depth": 0.3
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "human (Q5)",
+      "coverage": 0.7227,
+      "depth": 0.3
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9921,
+      "depth": 0.05
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9999,
+      "depth": 0.0333
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7228,
+      "depth": 0.2667
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7188,
+      "depth": 0.25
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "object (Q488383)",
+      "coverage": 0.7283,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7284,
+      "depth": 0.2
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7228,
+      "depth": 0.2
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "object (Q488383)",
+      "coverage": 0.7188,
+      "depth": 0.1833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.5107,
+      "depth": 0.35
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7189,
+      "depth": 0.15
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5107,
+      "depth": 0.3167
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "object (Q488383)",
+      "coverage": 0.7228,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "human (Q5)",
+      "coverage": 0.5027,
+      "depth": 0.3
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7229,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5028,
+      "depth": 0.2667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human (Q5)",
+      "coverage": 0.5108,
+      "depth": 0.25
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5107,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5109,
+      "depth": 0.2167
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5028,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.5107,
+      "depth": 0.1833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5109,
+      "depth": 0.15
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5108,
+      "depth": 0.15
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.5028,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5029,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.5109,
+      "depth": 0.0833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.511,
+      "depth": 0.05
+    }
+  ]
+}

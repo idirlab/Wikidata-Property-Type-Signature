@@ -1,0 +1,63 @@
+{
+  "pid": "P1029",
+  "property_label": "crew members",
+  "tau": 0.5,
+  "n_candidates": 1353,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q136433660)",
+    "range": "human (Q5)",
+    "coverage": 0.8165,
+    "depth": 0.2333
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human (Q5)",
+      "coverage": 0.8165,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human spaceflight (Q752783)",
+      "range": "human (Q5)",
+      "coverage": 0.5016,
+      "depth": 0.4
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9973,
+      "depth": 0.0
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.5638,
+      "depth": 0.3
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "human (Q5)",
+      "coverage": 0.5743,
+      "depth": 0.2667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "human (Q5)",
+      "coverage": 0.6116,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human (Q5)",
+      "coverage": 0.604,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7868,
+      "depth": 0.0333
+    }
+  ]
+}

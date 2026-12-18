@@ -1,0 +1,75 @@
+{
+  "pid": "P10680",
+  "property_label": "franchisor",
+  "tau": 0.5,
+  "n_candidates": 3300,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "brand (Q431289)",
+    "coverage": 0.8056,
+    "depth": 0.4097
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "brand (Q431289)",
+      "coverage": 0.8056,
+      "depth": 0.4097
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5278,
+      "depth": 0.5903
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5833,
+      "depth": 0.5347
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.5,
+      "depth": 0.5903
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5139,
+      "depth": 0.5347
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "retail chain (Q507619)",
+      "coverage": 0.5139,
+      "depth": 0.5347
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "brand (Q431289)",
+      "coverage": 0.6111,
+      "depth": 0.4097
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "brand (Q431289)",
+      "coverage": 0.6944,
+      "depth": 0.2986
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.8194,
+      "depth": 0.1736
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "object (Q488383)",
+      "coverage": 0.6806,
+      "depth": 0.2847
+    }
+  ]
+}

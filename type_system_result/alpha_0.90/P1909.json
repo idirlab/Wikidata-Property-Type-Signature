@@ -1,0 +1,63 @@
+{
+  "pid": "P1909",
+  "property_label": "side effect",
+  "tau": 0.5,
+  "n_candidates": 28,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "health problem (Q2057971)",
+    "coverage": 0.5143,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5143,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5048,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6095,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5714,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6762,
+      "depth": 0.15
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5048,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6667,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.781,
+      "depth": 0.05
+    }
+  ]
+}

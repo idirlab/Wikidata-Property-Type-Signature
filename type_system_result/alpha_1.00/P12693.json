@@ -1,0 +1,39 @@
+{
+  "pid": "P12693",
+  "property_label": "source of transfer",
+  "tau": 0.5,
+  "n_candidates": 4,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q136433660)",
+    "range": "abstract entity (Q7048977)",
+    "coverage": 0.5752,
+    "depth": 0.0889
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5752,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6283,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6195,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6726,
+      "depth": 0.0
+    }
+  ]
+}

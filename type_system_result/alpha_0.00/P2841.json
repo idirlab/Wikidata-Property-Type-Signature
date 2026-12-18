@@ -1,0 +1,27 @@
+{
+  "pid": "P2841",
+  "property_label": "age of onset",
+  "tau": 0.5,
+  "n_candidates": 345,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class of disease (Q112193867)",
+    "range": "age of a person (Q185836)",
+    "coverage": 0.6452,
+    "depth": 0.5982
+  },
+  "skyline": [
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "age of a person (Q185836)",
+      "coverage": 0.6452,
+      "depth": 0.5982
+    },
+    {
+      "domain": "health problem (Q2057971)",
+      "range": "age of a person (Q185836)",
+      "coverage": 0.6129,
+      "depth": 0.5982
+    }
+  ]
+}

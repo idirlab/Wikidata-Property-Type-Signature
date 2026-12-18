@@ -1,0 +1,27 @@
+{
+  "pid": "P12456",
+  "property_label": "phonographic copyright",
+  "tau": 0.5,
+  "n_candidates": 1251,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "audiobook edition (Q122731938)",
+    "range": "audiobook publisher (Q1644277)",
+    "coverage": 0.6571,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "audiobook edition (Q122731938)",
+      "range": "audiobook publisher (Q1644277)",
+      "coverage": 0.6571,
+      "depth": 0.75
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5048,
+      "depth": 0.25
+    }
+  ]
+}

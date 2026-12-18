@@ -1,0 +1,177 @@
+{
+  "pid": "P3085",
+  "property_label": "qualifies for event",
+  "tau": 0.5,
+  "n_candidates": 7241,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "competition (Q476300)",
+    "range": "competition (Q476300)",
+    "coverage": 0.9766,
+    "depth": 0.5278
+  },
+  "skyline": [
+    {
+      "domain": "competition (Q476300)",
+      "range": "competition (Q476300)",
+      "coverage": 0.9766,
+      "depth": 0.5278
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9767,
+      "depth": 0.4778
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "competition (Q476300)",
+      "coverage": 0.981,
+      "depth": 0.4722
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9812,
+      "depth": 0.4222
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "competition (Q476300)",
+      "coverage": 0.8142,
+      "depth": 0.4722
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.7055,
+      "depth": 0.5278
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.8371,
+      "depth": 0.4222
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "event (Q1656682)",
+      "coverage": 0.8144,
+      "depth": 0.4222
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.7321,
+      "depth": 0.4778
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.7329,
+      "depth": 0.4222
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "competition (Q476300)",
+      "coverage": 0.6583,
+      "depth": 0.4722
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "competition (Q476300)",
+      "coverage": 0.8082,
+      "depth": 0.3611
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.6339,
+      "depth": 0.4722
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "recurring sporting event edition (Q114609228)",
+      "coverage": 0.552,
+      "depth": 0.5278
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.6914,
+      "depth": 0.4222
+    },
+    {
+      "domain": "recurring event edition (Q27968055)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.5321,
+      "depth": 0.5278
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "event (Q1656682)",
+      "coverage": 0.8083,
+      "depth": 0.3111
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "recurring sporting event edition (Q114609228)",
+      "coverage": 0.546,
+      "depth": 0.4722
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.6172,
+      "depth": 0.4222
+    },
+    {
+      "domain": "recurring event edition (Q27968055)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.5302,
+      "depth": 0.4778
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.5322,
+      "depth": 0.4722
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports season (Q27020041)",
+      "coverage": 0.5158,
+      "depth": 0.4722
+    },
+    {
+      "domain": "recurring sporting event edition (Q114609228)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.5047,
+      "depth": 0.4778
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.6339,
+      "depth": 0.3611
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.5379,
+      "depth": 0.4167
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.6901,
+      "depth": 0.3111
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "recurring sporting event edition (Q114609228)",
+      "coverage": 0.546,
+      "depth": 0.3611
+    }
+  ]
+}

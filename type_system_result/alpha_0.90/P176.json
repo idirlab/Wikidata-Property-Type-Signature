@@ -1,0 +1,69 @@
+{
+  "pid": "P176",
+  "property_label": "manufacturer",
+  "tau": 0.5,
+  "n_candidates": 446,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "organization (Q43229)",
+    "coverage": 0.9041,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9041,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7335,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8928,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7516,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7234,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5014,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5878,
+      "depth": 0.2333
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5335,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5024,
+      "depth": 0.1333
+    }
+  ]
+}

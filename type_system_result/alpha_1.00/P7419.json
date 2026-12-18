@@ -1,0 +1,135 @@
+{
+  "pid": "P7419",
+  "property_label": "gender educated",
+  "tau": 0.5,
+  "n_candidates": 74,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational institution (Q2385804)",
+    "range": "entity (Q136433660)",
+    "coverage": 0.6305,
+    "depth": 0.3214
+  },
+  "skyline": [
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6305,
+      "depth": 0.3214
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6256,
+      "depth": 0.3214
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6305,
+      "depth": 0.25
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6256,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6306,
+      "depth": 0.2214
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6305,
+      "depth": 0.2214
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6306,
+      "depth": 0.1714
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6305,
+      "depth": 0.1714
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6307,
+      "depth": 0.15
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6306,
+      "depth": 0.15
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6307,
+      "depth": 0.1214
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6307,
+      "depth": 0.1214
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6307,
+      "depth": 0.1214
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6306,
+      "depth": 0.1
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6306,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6307,
+      "depth": 0.0714
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6307,
+      "depth": 0.05
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6307,
+      "depth": 0.05
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6307,
+      "depth": 0.05
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6307,
+      "depth": 0.0
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "pid": "P1891",
+  "property_label": "signatory",
+  "tau": 0.5,
+  "n_candidates": 1590,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "document (Q49848)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9174,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "document (Q49848)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9174,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7782,
+      "depth": 0.4
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.892,
+      "depth": 0.3
+    },
+    {
+      "domain": "animal behavior (Q2990593)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7568,
+      "depth": 0.3667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8381,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8347,
+      "depth": 0.3
+    },
+    {
+      "domain": "message (Q628523)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8698,
+      "depth": 0.2667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7651,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.698,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7362,
+      "depth": 0.3333
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "object (Q488383)",
+      "coverage": 0.9643,
+      "depth": 0.1667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "object (Q488383)",
+      "coverage": 0.8226,
+      "depth": 0.2333
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "human (Q5)",
+      "coverage": 0.673,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9341,
+      "depth": 0.1333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "human (Q5)",
+      "coverage": 0.5342,
+      "depth": 0.4
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5678,
+      "depth": 0.3667
+    },
+    {
+      "domain": "animal behavior (Q2990593)",
+      "range": "object (Q488383)",
+      "coverage": 0.7967,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "human (Q5)",
+      "coverage": 0.6536,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.8787,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.8751,
+      "depth": 0.1333
+    },
+    {
+      "domain": "legal transaction (Q327197)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5385,
+      "depth": 0.3667
+    },
+    {
+      "domain": "message (Q628523)",
+      "range": "object (Q488383)",
+      "coverage": 0.912,
+      "depth": 0.1
+    },
+    {
+      "domain": "animal behavior (Q2990593)",
+      "range": "human (Q5)",
+      "coverage": 0.5206,
+      "depth": 0.3667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "object (Q488383)",
+      "coverage": 0.8054,
+      "depth": 0.1667
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5645,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6022,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "human (Q5)",
+      "coverage": 0.5998,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "human (Q5)",
+      "coverage": 0.5964,
+      "depth": 0.3
+    },
+    {
+      "domain": "message (Q628523)",
+      "range": "human (Q5)",
+      "coverage": 0.6263,
+      "depth": 0.2667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "human (Q5)",
+      "coverage": 0.5268,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "object (Q488383)",
+      "coverage": 0.7164,
+      "depth": 0.2
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "object (Q488383)",
+      "coverage": 0.762,
+      "depth": 0.1667
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "human (Q5)",
+      "coverage": 0.5166,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5184,
+      "depth": 0.3
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5386,
+      "depth": 0.2667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5046,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "object (Q488383)",
+      "coverage": 0.5919,
+      "depth": 0.2
+    },
+    {
+      "domain": "legal transaction (Q327197)",
+      "range": "object (Q488383)",
+      "coverage": 0.5568,
+      "depth": 0.2
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "object (Q488383)",
+      "coverage": 0.5811,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rule (Q1151067)",
+      "range": "object (Q488383)",
+      "coverage": 0.6283,
+      "depth": 0.1333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "object (Q488383)",
+      "coverage": 0.5272,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "object (Q488383)",
+      "coverage": 0.5552,
+      "depth": 0.1
+    }
+  ]
+}

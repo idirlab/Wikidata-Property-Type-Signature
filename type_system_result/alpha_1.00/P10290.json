@@ -1,0 +1,2055 @@
+{
+  "pid": "P10290",
+  "property_label": "hotel rating",
+  "tau": 0.5,
+  "n_candidates": 3190,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "lodging (Q5056668)",
+    "range": "technique (Q2695280)",
+    "coverage": 0.9971,
+    "depth": 0.6458
+  },
+  "skyline": [
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9971,
+      "depth": 0.6458
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9971,
+      "depth": 0.6458
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9976,
+      "depth": 0.5903
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9976,
+      "depth": 0.5903
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9974,
+      "depth": 0.5903
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9974,
+      "depth": 0.5903
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9972,
+      "depth": 0.5903
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9972,
+      "depth": 0.5903
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9958,
+      "depth": 0.5903
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9958,
+      "depth": 0.5903
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9958,
+      "depth": 0.5903
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9958,
+      "depth": 0.5903
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9971,
+      "depth": 0.5833
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9971,
+      "depth": 0.5833
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9977,
+      "depth": 0.5347
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9977,
+      "depth": 0.5347
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9977,
+      "depth": 0.5347
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9976,
+      "depth": 0.5347
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9976,
+      "depth": 0.5347
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9976,
+      "depth": 0.5347
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9958,
+      "depth": 0.5347
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9958,
+      "depth": 0.5347
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9976,
+      "depth": 0.5278
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9976,
+      "depth": 0.5278
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9975,
+      "depth": 0.5278
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9974,
+      "depth": 0.5278
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9972,
+      "depth": 0.5278
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9972,
+      "depth": 0.5278
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9958,
+      "depth": 0.5278
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9958,
+      "depth": 0.5278
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9958,
+      "depth": 0.5278
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9958,
+      "depth": 0.5278
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "work (Q386724)",
+      "coverage": 0.9971,
+      "depth": 0.5208
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9971,
+      "depth": 0.5208
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9971,
+      "depth": 0.5208
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9978,
+      "depth": 0.4792
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9978,
+      "depth": 0.4792
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9978,
+      "depth": 0.4792
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9978,
+      "depth": 0.4792
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9978,
+      "depth": 0.4792
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9978,
+      "depth": 0.4792
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9976,
+      "depth": 0.4792
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9976,
+      "depth": 0.4792
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9961,
+      "depth": 0.4792
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9961,
+      "depth": 0.4792
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9977,
+      "depth": 0.4722
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9977,
+      "depth": 0.4722
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9977,
+      "depth": 0.4722
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9977,
+      "depth": 0.4722
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9976,
+      "depth": 0.4722
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9976,
+      "depth": 0.4722
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9958,
+      "depth": 0.4722
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9958,
+      "depth": 0.4722
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "work (Q386724)",
+      "coverage": 0.9976,
+      "depth": 0.4653
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9976,
+      "depth": 0.4653
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9976,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "work (Q386724)",
+      "coverage": 0.9975,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9975,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9974,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "work (Q386724)",
+      "coverage": 0.9972,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9972,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9972,
+      "depth": 0.4653
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "work (Q386724)",
+      "coverage": 0.9958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "work (Q386724)",
+      "coverage": 0.9958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "property (Q937228)",
+      "coverage": 0.9986,
+      "depth": 0.4583
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9971,
+      "depth": 0.4583
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "system (Q58778)",
+      "coverage": 0.9971,
+      "depth": 0.4583
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "information (Q11028)",
+      "coverage": 0.9971,
+      "depth": 0.4583
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9971,
+      "depth": 0.4583
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9978,
+      "depth": 0.4236
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9978,
+      "depth": 0.4236
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9977,
+      "depth": 0.4236
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9977,
+      "depth": 0.4236
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9962,
+      "depth": 0.4236
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9961,
+      "depth": 0.4236
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9978,
+      "depth": 0.4167
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9978,
+      "depth": 0.4167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9978,
+      "depth": 0.4167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9978,
+      "depth": 0.4167
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9978,
+      "depth": 0.4167
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9978,
+      "depth": 0.4167
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9977,
+      "depth": 0.4167
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9976,
+      "depth": 0.4167
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9961,
+      "depth": 0.4167
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9961,
+      "depth": 0.4167
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "work (Q386724)",
+      "coverage": 0.9977,
+      "depth": 0.4097
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.4097
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9977,
+      "depth": 0.4097
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "work (Q386724)",
+      "coverage": 0.9977,
+      "depth": 0.4097
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.4097
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9977,
+      "depth": 0.4097
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "work (Q386724)",
+      "coverage": 0.9976,
+      "depth": 0.4097
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9976,
+      "depth": 0.4097
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9976,
+      "depth": 0.4097
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "work (Q386724)",
+      "coverage": 0.9958,
+      "depth": 0.4097
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9958,
+      "depth": 0.4097
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9958,
+      "depth": 0.4097
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "property (Q937228)",
+      "coverage": 0.9992,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "property (Q937228)",
+      "coverage": 0.999,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "property (Q937228)",
+      "coverage": 0.9988,
+      "depth": 0.4028
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9977,
+      "depth": 0.4028
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "system (Q58778)",
+      "coverage": 0.9977,
+      "depth": 0.4028
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "information (Q11028)",
+      "coverage": 0.9977,
+      "depth": 0.4028
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9977,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9975,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "system (Q58778)",
+      "coverage": 0.9975,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "information (Q11028)",
+      "coverage": 0.9975,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9975,
+      "depth": 0.4028
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "property (Q937228)",
+      "coverage": 0.9973,
+      "depth": 0.4028
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "property (Q937228)",
+      "coverage": 0.9973,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9972,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "system (Q58778)",
+      "coverage": 0.9972,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "information (Q11028)",
+      "coverage": 0.9972,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9972,
+      "depth": 0.4028
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "system (Q58778)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "system (Q58778)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "information (Q11028)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "information (Q11028)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9958,
+      "depth": 0.4028
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9987,
+      "depth": 0.3958
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9987,
+      "depth": 0.3958
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "object (Q488383)",
+      "coverage": 0.9975,
+      "depth": 0.3958
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9971,
+      "depth": 0.3958
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9978,
+      "depth": 0.3681
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9978,
+      "depth": 0.3681
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9978,
+      "depth": 0.3611
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9978,
+      "depth": 0.3611
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9977,
+      "depth": 0.3611
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9977,
+      "depth": 0.3611
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9962,
+      "depth": 0.3611
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9962,
+      "depth": 0.3611
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "work (Q386724)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "work (Q386724)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "work (Q386724)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9978,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "work (Q386724)",
+      "coverage": 0.9977,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9976,
+      "depth": 0.3542
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "work (Q386724)",
+      "coverage": 0.9961,
+      "depth": 0.3542
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9961,
+      "depth": 0.3542
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9961,
+      "depth": 0.3542
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "property (Q937228)",
+      "coverage": 0.9993,
+      "depth": 0.3472
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "property (Q937228)",
+      "coverage": 0.9992,
+      "depth": 0.3472
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "property (Q937228)",
+      "coverage": 0.9992,
+      "depth": 0.3472
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9978,
+      "depth": 0.3472
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "system (Q58778)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "information (Q11028)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "system (Q58778)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "information (Q11028)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "information (Q11028)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9977,
+      "depth": 0.3472
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "property (Q937228)",
+      "coverage": 0.9974,
+      "depth": 0.3472
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9959,
+      "depth": 0.3472
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "system (Q58778)",
+      "coverage": 0.9959,
+      "depth": 0.3472
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "information (Q11028)",
+      "coverage": 0.9959,
+      "depth": 0.3472
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9959,
+      "depth": 0.3472
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9993,
+      "depth": 0.3403
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9992,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9991,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.999,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9988,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9988,
+      "depth": 0.3403
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "object (Q488383)",
+      "coverage": 0.9981,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "object (Q488383)",
+      "coverage": 0.9979,
+      "depth": 0.3403
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9977,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "object (Q488383)",
+      "coverage": 0.9976,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9975,
+      "depth": 0.3403
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9974,
+      "depth": 0.3403
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9974,
+      "depth": 0.3403
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9974,
+      "depth": 0.3403
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9974,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9972,
+      "depth": 0.3403
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "object (Q488383)",
+      "coverage": 0.9962,
+      "depth": 0.3403
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "object (Q488383)",
+      "coverage": 0.9962,
+      "depth": 0.3403
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9958,
+      "depth": 0.3403
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9958,
+      "depth": 0.3403
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9988,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "technique (Q2695280)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "hotel star rating (Q110772636)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9978,
+      "depth": 0.3056
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9978,
+      "depth": 0.3056
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "work (Q386724)",
+      "coverage": 0.9978,
+      "depth": 0.2986
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9978,
+      "depth": 0.2986
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9978,
+      "depth": 0.2986
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "work (Q386724)",
+      "coverage": 0.9977,
+      "depth": 0.2986
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.2986
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9977,
+      "depth": 0.2986
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "work (Q386724)",
+      "coverage": 0.9962,
+      "depth": 0.2986
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9962,
+      "depth": 0.2986
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9962,
+      "depth": 0.2986
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.9994,
+      "depth": 0.2917
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "property (Q937228)",
+      "coverage": 0.9994,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "property (Q937228)",
+      "coverage": 0.9993,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "property (Q937228)",
+      "coverage": 0.9992,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "information (Q11028)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "system (Q58778)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "information (Q11028)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "system (Q58778)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "information (Q11028)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "property (Q937228)",
+      "coverage": 0.9977,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9977,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "system (Q58778)",
+      "coverage": 0.9977,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "information (Q11028)",
+      "coverage": 0.9977,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9977,
+      "depth": 0.2917
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9962,
+      "depth": 0.2917
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "system (Q58778)",
+      "coverage": 0.9962,
+      "depth": 0.2917
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "information (Q11028)",
+      "coverage": 0.9962,
+      "depth": 0.2917
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9962,
+      "depth": 0.2917
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9993,
+      "depth": 0.2847
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9993,
+      "depth": 0.2847
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9993,
+      "depth": 0.2847
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9993,
+      "depth": 0.2847
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9993,
+      "depth": 0.2847
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9992,
+      "depth": 0.2847
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "object (Q488383)",
+      "coverage": 0.9981,
+      "depth": 0.2847
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "object (Q488383)",
+      "coverage": 0.9981,
+      "depth": 0.2847
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9981,
+      "depth": 0.2847
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9977,
+      "depth": 0.2847
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9977,
+      "depth": 0.2847
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9977,
+      "depth": 0.2847
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9975,
+      "depth": 0.2847
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9974,
+      "depth": 0.2847
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "object (Q488383)",
+      "coverage": 0.9962,
+      "depth": 0.2847
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9959,
+      "depth": 0.2847
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9993,
+      "depth": 0.2778
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9991,
+      "depth": 0.2778
+    },
+    {
+      "domain": "accommodation (Q64576680)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9989,
+      "depth": 0.2778
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9975,
+      "depth": 0.2778
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9975,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9979,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9979,
+      "depth": 0.25
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "work (Q386724)",
+      "coverage": 0.9978,
+      "depth": 0.2431
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9978,
+      "depth": 0.2431
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9978,
+      "depth": 0.2431
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "property (Q937228)",
+      "coverage": 0.9993,
+      "depth": 0.2361
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "property (Q937228)",
+      "coverage": 0.9992,
+      "depth": 0.2361
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9978,
+      "depth": 0.2361
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "system (Q58778)",
+      "coverage": 0.9978,
+      "depth": 0.2361
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "information (Q11028)",
+      "coverage": 0.9978,
+      "depth": 0.2361
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9978,
+      "depth": 0.2361
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "property (Q937228)",
+      "coverage": 0.9977,
+      "depth": 0.2361
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9977,
+      "depth": 0.2361
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "system (Q58778)",
+      "coverage": 0.9977,
+      "depth": 0.2361
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "information (Q11028)",
+      "coverage": 0.9977,
+      "depth": 0.2361
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9977,
+      "depth": 0.2361
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9962,
+      "depth": 0.2361
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "system (Q58778)",
+      "coverage": 0.9962,
+      "depth": 0.2361
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "information (Q11028)",
+      "coverage": 0.9962,
+      "depth": 0.2361
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9962,
+      "depth": 0.2361
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9994,
+      "depth": 0.2292
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9994,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9994,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9994,
+      "depth": 0.2292
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9994,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9994,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9993,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9992,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.2292
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "object (Q488383)",
+      "coverage": 0.9981,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9978,
+      "depth": 0.2292
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9978,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9978,
+      "depth": 0.2292
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9978,
+      "depth": 0.2292
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9977,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9977,
+      "depth": 0.2292
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.9965,
+      "depth": 0.2292
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9962,
+      "depth": 0.2292
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9994,
+      "depth": 0.2222
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9994,
+      "depth": 0.2222
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9993,
+      "depth": 0.2222
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9975,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9979,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9979,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9979,
+      "depth": 0.1875
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "property (Q937228)",
+      "coverage": 0.9994,
+      "depth": 0.1806
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9978,
+      "depth": 0.1806
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.9978,
+      "depth": 0.1806
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "information (Q11028)",
+      "coverage": 0.9978,
+      "depth": 0.1806
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9978,
+      "depth": 0.1806
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9994,
+      "depth": 0.1736
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9994,
+      "depth": 0.1736
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9993,
+      "depth": 0.1736
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9993,
+      "depth": 0.1736
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.1736
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.9981,
+      "depth": 0.1736
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9978,
+      "depth": 0.1736
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9978,
+      "depth": 0.1736
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9978,
+      "depth": 0.1736
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9977,
+      "depth": 0.1736
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "object (Q488383)",
+      "coverage": 0.9966,
+      "depth": 0.1736
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9962,
+      "depth": 0.1736
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.1667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9993,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9978,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.9995,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9979,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9979,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "information (Q11028)",
+      "coverage": 0.9979,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "conceptual system (Q3622126)",
+      "coverage": 0.9979,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9994,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9994,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9978,
+      "depth": 0.1181
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.1111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9994,
+      "depth": 0.1111
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9978,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9995,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9995,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9983,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9979,
+      "depth": 0.0625
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.0
+    }
+  ]
+}

@@ -1,0 +1,6471 @@
+{
+  "pid": "P1547",
+  "property_label": "depends on software",
+  "tau": 0.5,
+  "n_candidates": 3245,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "means (Q12774177)",
+    "coverage": 0.9906,
+    "depth": 0.4727
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9906,
+      "depth": 0.4727
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9911,
+      "depth": 0.4394
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9902,
+      "depth": 0.4394
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9887,
+      "depth": 0.4394
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.99,
+      "depth": 0.4273
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9889,
+      "depth": 0.4273
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9908,
+      "depth": 0.4061
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9905,
+      "depth": 0.3939
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9896,
+      "depth": 0.3939
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9895,
+      "depth": 0.3939
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9886,
+      "depth": 0.3939
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9881,
+      "depth": 0.3939
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9873,
+      "depth": 0.3939
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9932,
+      "depth": 0.3818
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9918,
+      "depth": 0.3727
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9913,
+      "depth": 0.3727
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9882,
+      "depth": 0.3727
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9902,
+      "depth": 0.3606
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9892,
+      "depth": 0.3606
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9938,
+      "depth": 0.3485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9929,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9914,
+      "depth": 0.3485
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "means (Q12774177)",
+      "coverage": 0.992,
+      "depth": 0.3394
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9918,
+      "depth": 0.3394
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "means (Q12774177)",
+      "coverage": 0.991,
+      "depth": 0.3394
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "work (Q386724)",
+      "coverage": 0.9936,
+      "depth": 0.3364
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "software (Q7397)",
+      "coverage": 0.9886,
+      "depth": 0.3364
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9912,
+      "depth": 0.3273
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9906,
+      "depth": 0.3273
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9902,
+      "depth": 0.3273
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9896,
+      "depth": 0.3273
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9877,
+      "depth": 0.3273
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9868,
+      "depth": 0.3273
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9935,
+      "depth": 0.3152
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9924,
+      "depth": 0.3061
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9922,
+      "depth": 0.3061
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "work (Q386724)",
+      "coverage": 0.9941,
+      "depth": 0.303
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "work (Q386724)",
+      "coverage": 0.9933,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "work (Q386724)",
+      "coverage": 0.9918,
+      "depth": 0.303
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "software (Q7397)",
+      "coverage": 0.9891,
+      "depth": 0.303
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "software (Q7397)",
+      "coverage": 0.9882,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "software (Q7397)",
+      "coverage": 0.9869,
+      "depth": 0.303
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9914,
+      "depth": 0.2939
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9912,
+      "depth": 0.2939
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9904,
+      "depth": 0.2939
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9903,
+      "depth": 0.2939
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9901,
+      "depth": 0.2939
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9894,
+      "depth": 0.2939
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9937,
+      "depth": 0.2909
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "property (Q937228)",
+      "coverage": 0.9906,
+      "depth": 0.2909
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9904,
+      "depth": 0.2909
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9945,
+      "depth": 0.2818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9939,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9909,
+      "depth": 0.2818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.586,
+      "depth": 0.4727
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9933,
+      "depth": 0.2727
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "work (Q386724)",
+      "coverage": 0.9939,
+      "depth": 0.2697
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "software (Q7397)",
+      "coverage": 0.9888,
+      "depth": 0.2697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9918,
+      "depth": 0.2606
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9916,
+      "depth": 0.2606
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9908,
+      "depth": 0.2606
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9906,
+      "depth": 0.2606
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9943,
+      "depth": 0.2576
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9934,
+      "depth": 0.2576
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9919,
+      "depth": 0.2576
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "property (Q937228)",
+      "coverage": 0.9911,
+      "depth": 0.2576
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9909,
+      "depth": 0.2576
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "property (Q937228)",
+      "coverage": 0.9902,
+      "depth": 0.2576
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "product (Q2424752)",
+      "coverage": 0.99,
+      "depth": 0.2576
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "property (Q937228)",
+      "coverage": 0.9887,
+      "depth": 0.2576
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9885,
+      "depth": 0.2576
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9947,
+      "depth": 0.2485
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9945,
+      "depth": 0.2485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9937,
+      "depth": 0.2485
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.586,
+      "depth": 0.4394
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5858,
+      "depth": 0.4394
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5858,
+      "depth": 0.4394
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "object (Q488383)",
+      "coverage": 0.9939,
+      "depth": 0.2455
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9934,
+      "depth": 0.2455
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6049,
+      "depth": 0.4273
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.9949,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "work (Q386724)",
+      "coverage": 0.9943,
+      "depth": 0.2364
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5896,
+      "depth": 0.4273
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "work (Q386724)",
+      "coverage": 0.9913,
+      "depth": 0.2364
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "software (Q7397)",
+      "coverage": 0.9898,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "software (Q7397)",
+      "coverage": 0.9892,
+      "depth": 0.2364
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "software (Q7397)",
+      "coverage": 0.9865,
+      "depth": 0.2364
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5479,
+      "depth": 0.4394
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.9927,
+      "depth": 0.2273
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.9917,
+      "depth": 0.2273
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.994,
+      "depth": 0.2242
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "property (Q937228)",
+      "coverage": 0.9909,
+      "depth": 0.2242
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9906,
+      "depth": 0.2242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9951,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9949,
+      "depth": 0.2152
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5189,
+      "depth": 0.4394
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.586,
+      "depth": 0.4061
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "object (Q488383)",
+      "coverage": 0.9944,
+      "depth": 0.2121
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9939,
+      "depth": 0.2121
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "object (Q488383)",
+      "coverage": 0.9935,
+      "depth": 0.2121
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9931,
+      "depth": 0.2121
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "object (Q488383)",
+      "coverage": 0.9921,
+      "depth": 0.2121
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9916,
+      "depth": 0.2121
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6051,
+      "depth": 0.3939
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6046,
+      "depth": 0.3939
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6046,
+      "depth": 0.3939
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "work (Q386724)",
+      "coverage": 0.9951,
+      "depth": 0.203
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "work (Q386724)",
+      "coverage": 0.9949,
+      "depth": 0.203
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "work (Q386724)",
+      "coverage": 0.9941,
+      "depth": 0.203
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5897,
+      "depth": 0.3939
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5894,
+      "depth": 0.3939
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5894,
+      "depth": 0.3939
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "software (Q7397)",
+      "coverage": 0.99,
+      "depth": 0.203
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "software (Q7397)",
+      "coverage": 0.9898,
+      "depth": 0.203
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "software (Q7397)",
+      "coverage": 0.989,
+      "depth": 0.203
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9941,
+      "depth": 0.2
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "set (Q36161)",
+      "coverage": 0.6085,
+      "depth": 0.3818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6063,
+      "depth": 0.3818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6051,
+      "depth": 0.3818
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5512,
+      "depth": 0.4061
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5487,
+      "depth": 0.4061
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5483,
+      "depth": 0.4061
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5411,
+      "depth": 0.4061
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.995,
+      "depth": 0.1909
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5916,
+      "depth": 0.3818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9944,
+      "depth": 0.1909
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5383,
+      "depth": 0.4061
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.9919,
+      "depth": 0.1909
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9916,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9914,
+      "depth": 0.1909
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "property (Q937228)",
+      "coverage": 0.9913,
+      "depth": 0.1909
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "product (Q2424752)",
+      "coverage": 0.991,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "property (Q937228)",
+      "coverage": 0.9882,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "product (Q2424752)",
+      "coverage": 0.988,
+      "depth": 0.1909
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.583,
+      "depth": 0.3818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5801,
+      "depth": 0.3818
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.996,
+      "depth": 0.1818
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.548,
+      "depth": 0.3939
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5478,
+      "depth": 0.3939
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5195,
+      "depth": 0.4061
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5191,
+      "depth": 0.4061
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5189,
+      "depth": 0.4061
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5677,
+      "depth": 0.3818
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5862,
+      "depth": 0.3727
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5856,
+      "depth": 0.3727
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "object (Q488383)",
+      "coverage": 0.9942,
+      "depth": 0.1788
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5141,
+      "depth": 0.4061
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9938,
+      "depth": 0.1788
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5127,
+      "depth": 0.4061
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6049,
+      "depth": 0.3606
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5301,
+      "depth": 0.3939
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.9956,
+      "depth": 0.1697
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "work (Q386724)",
+      "coverage": 0.9954,
+      "depth": 0.1697
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5204,
+      "depth": 0.3939
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5896,
+      "depth": 0.3606
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "software (Q7397)",
+      "coverage": 0.9904,
+      "depth": 0.1697
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "software (Q7397)",
+      "coverage": 0.9902,
+      "depth": 0.1697
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9946,
+      "depth": 0.1667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9937,
+      "depth": 0.1667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "means (Q12774177)",
+      "coverage": 0.558,
+      "depth": 0.3727
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "set (Q36161)",
+      "coverage": 0.6087,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "set (Q36161)",
+      "coverage": 0.6081,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "set (Q36161)",
+      "coverage": 0.608,
+      "depth": 0.3485
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6065,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "program (Q4303335)",
+      "coverage": 0.606,
+      "depth": 0.3485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "program (Q4303335)",
+      "coverage": 0.606,
+      "depth": 0.3485
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5542,
+      "depth": 0.3727
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6052,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6048,
+      "depth": 0.3485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6048,
+      "depth": 0.3485
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5501,
+      "depth": 0.3727
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5456,
+      "depth": 0.3727
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9954,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.995,
+      "depth": 0.1576
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5917,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5914,
+      "depth": 0.3485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5914,
+      "depth": 0.3485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9942,
+      "depth": 0.1576
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "property (Q937228)",
+      "coverage": 0.992,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "property (Q937228)",
+      "coverage": 0.9918,
+      "depth": 0.1576
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9918,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9916,
+      "depth": 0.1576
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "property (Q937228)",
+      "coverage": 0.991,
+      "depth": 0.1576
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9908,
+      "depth": 0.1576
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6117,
+      "depth": 0.3364
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5832,
+      "depth": 0.3485
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5317,
+      "depth": 0.3727
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5827,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5826,
+      "depth": 0.3485
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6073,
+      "depth": 0.3364
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5803,
+      "depth": 0.3485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.58,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5799,
+      "depth": 0.3485
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.551,
+      "depth": 0.3606
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.551,
+      "depth": 0.3606
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5488,
+      "depth": 0.3606
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5485,
+      "depth": 0.3606
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5484,
+      "depth": 0.3606
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5481,
+      "depth": 0.3606
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5219,
+      "depth": 0.3727
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5202,
+      "depth": 0.3727
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5168,
+      "depth": 0.3727
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5677,
+      "depth": 0.3485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5675,
+      "depth": 0.3485
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5675,
+      "depth": 0.3485
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5861,
+      "depth": 0.3394
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.586,
+      "depth": 0.3394
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9953,
+      "depth": 0.1455
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5155,
+      "depth": 0.3727
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.541,
+      "depth": 0.3606
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5409,
+      "depth": 0.3606
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9948,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "object (Q488383)",
+      "coverage": 0.9945,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9941,
+      "depth": 0.1455
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.59,
+      "depth": 0.3364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5381,
+      "depth": 0.3606
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.538,
+      "depth": 0.3606
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "object (Q488383)",
+      "coverage": 0.9915,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.991,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5104,
+      "depth": 0.3727
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6054,
+      "depth": 0.3273
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5861,
+      "depth": 0.3364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6051,
+      "depth": 0.3273
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6043,
+      "depth": 0.3273
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5311,
+      "depth": 0.3606
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5307,
+      "depth": 0.3606
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5302,
+      "depth": 0.3606
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5776,
+      "depth": 0.3364
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5501,
+      "depth": 0.3485
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5243,
+      "depth": 0.3606
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9965,
+      "depth": 0.1364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5223,
+      "depth": 0.3606
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5211,
+      "depth": 0.3606
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5207,
+      "depth": 0.3606
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5205,
+      "depth": 0.3606
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5898,
+      "depth": 0.3273
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5892,
+      "depth": 0.3273
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "software (Q7397)",
+      "coverage": 0.9913,
+      "depth": 0.1364
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9945,
+      "depth": 0.1333
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5145,
+      "depth": 0.3606
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5133,
+      "depth": 0.3606
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "set (Q36161)",
+      "coverage": 0.6085,
+      "depth": 0.3152
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6063,
+      "depth": 0.3152
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6051,
+      "depth": 0.3152
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5513,
+      "depth": 0.3394
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5503,
+      "depth": 0.3394
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "set (Q36161)",
+      "coverage": 0.5311,
+      "depth": 0.3485
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5306,
+      "depth": 0.3485
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5301,
+      "depth": 0.3485
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5457,
+      "depth": 0.3394
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.996,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9958,
+      "depth": 0.1242
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5917,
+      "depth": 0.3152
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5211,
+      "depth": 0.3485
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5192,
+      "depth": 0.3485
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.9925,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.9923,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9922,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "product (Q2424752)",
+      "coverage": 0.992,
+      "depth": 0.1242
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5173,
+      "depth": 0.3485
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "class (Q16889133)",
+      "coverage": 0.612,
+      "depth": 0.303
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6114,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6113,
+      "depth": 0.303
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5324,
+      "depth": 0.3394
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5579,
+      "depth": 0.3273
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5578,
+      "depth": 0.3273
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.583,
+      "depth": 0.3152
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6074,
+      "depth": 0.303
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "relation (Q930933)",
+      "coverage": 0.607,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "relation (Q930933)",
+      "coverage": 0.607,
+      "depth": 0.303
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5802,
+      "depth": 0.3152
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5542,
+      "depth": 0.3273
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.554,
+      "depth": 0.3273
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5081,
+      "depth": 0.3485
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5499,
+      "depth": 0.3273
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5496,
+      "depth": 0.3273
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5454,
+      "depth": 0.3273
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5452,
+      "depth": 0.3273
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5676,
+      "depth": 0.3152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5863,
+      "depth": 0.3061
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9957,
+      "depth": 0.1121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5862,
+      "depth": 0.3061
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9952,
+      "depth": 0.1121
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9952,
+      "depth": 0.1121
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9947,
+      "depth": 0.1121
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.9946,
+      "depth": 0.1121
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9943,
+      "depth": 0.1121
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9939,
+      "depth": 0.1121
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5902,
+      "depth": 0.303
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5897,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5895,
+      "depth": 0.303
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5105,
+      "depth": 0.3394
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5863,
+      "depth": 0.303
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6055,
+      "depth": 0.2939
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6054,
+      "depth": 0.2939
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6052,
+      "depth": 0.2939
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5858,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5856,
+      "depth": 0.303
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5341,
+      "depth": 0.3273
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5324,
+      "depth": 0.3273
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6086,
+      "depth": 0.2909
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5316,
+      "depth": 0.3273
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5316,
+      "depth": 0.3273
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5278,
+      "depth": 0.3273
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5534,
+      "depth": 0.3152
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5777,
+      "depth": 0.303
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5774,
+      "depth": 0.303
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5773,
+      "depth": 0.303
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.526,
+      "depth": 0.3273
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5509,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5505,
+      "depth": 0.3152
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5235,
+      "depth": 0.3273
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5676,
+      "depth": 0.3061
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5218,
+      "depth": 0.3273
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5899,
+      "depth": 0.2939
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5898,
+      "depth": 0.2939
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5193,
+      "depth": 0.3273
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5897,
+      "depth": 0.2939
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5175,
+      "depth": 0.3273
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5429,
+      "depth": 0.3152
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.516,
+      "depth": 0.3273
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9956,
+      "depth": 0.1
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9947,
+      "depth": 0.1
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5401,
+      "depth": 0.3152
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.59,
+      "depth": 0.2909
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "set (Q36161)",
+      "coverage": 0.6091,
+      "depth": 0.2818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "set (Q36161)",
+      "coverage": 0.6088,
+      "depth": 0.2818
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5571,
+      "depth": 0.3061
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9917,
+      "depth": 0.1
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "set (Q36161)",
+      "coverage": 0.6077,
+      "depth": 0.2818
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6068,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5108,
+      "depth": 0.3273
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6066,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6057,
+      "depth": 0.2818
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6056,
+      "depth": 0.2818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5862,
+      "depth": 0.2909
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6053,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6045,
+      "depth": 0.2818
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "set (Q36161)",
+      "coverage": 0.5323,
+      "depth": 0.3152
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "set (Q36161)",
+      "coverage": 0.5316,
+      "depth": 0.3152
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5316,
+      "depth": 0.3152
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5312,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "set (Q36161)",
+      "coverage": 0.5312,
+      "depth": 0.3152
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5311,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5307,
+      "depth": 0.3152
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5307,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5302,
+      "depth": 0.3152
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5463,
+      "depth": 0.3061
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5776,
+      "depth": 0.2909
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "set (Q36161)",
+      "coverage": 0.5253,
+      "depth": 0.3152
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5247,
+      "depth": 0.3152
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "work (Q386724)",
+      "coverage": 0.5502,
+      "depth": 0.303
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5244,
+      "depth": 0.3152
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9969,
+      "depth": 0.0909
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "set (Q36161)",
+      "coverage": 0.5233,
+      "depth": 0.3152
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5227,
+      "depth": 0.3152
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "software (Q7397)",
+      "coverage": 0.5477,
+      "depth": 0.303
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5217,
+      "depth": 0.3152
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "system software (Q676202)",
+      "coverage": 0.592,
+      "depth": 0.2818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5918,
+      "depth": 0.2818
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5213,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5212,
+      "depth": 0.3152
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5912,
+      "depth": 0.2818
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.9934,
+      "depth": 0.0909
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.52,
+      "depth": 0.3152
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9931,
+      "depth": 0.0909
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5194,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5192,
+      "depth": 0.3152
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5181,
+      "depth": 0.3152
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5177,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5174,
+      "depth": 0.3152
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.516,
+      "depth": 0.3152
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6119,
+      "depth": 0.2697
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5149,
+      "depth": 0.3152
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5148,
+      "depth": 0.3152
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5144,
+      "depth": 0.3152
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5136,
+      "depth": 0.3152
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5324,
+      "depth": 0.3061
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5833,
+      "depth": 0.2818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5832,
+      "depth": 0.2818
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5125,
+      "depth": 0.3152
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5824,
+      "depth": 0.2818
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6073,
+      "depth": 0.2697
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5805,
+      "depth": 0.2818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5804,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5798,
+      "depth": 0.2818
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5087,
+      "depth": 0.3152
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5083,
+      "depth": 0.3152
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5082,
+      "depth": 0.3152
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5321,
+      "depth": 0.303
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5511,
+      "depth": 0.2939
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.551,
+      "depth": 0.2939
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5247,
+      "depth": 0.3061
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.55,
+      "depth": 0.2939
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5498,
+      "depth": 0.2939
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5305,
+      "depth": 0.303
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5041,
+      "depth": 0.3152
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5027,
+      "depth": 0.3152
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5455,
+      "depth": 0.2939
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5453,
+      "depth": 0.2939
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5183,
+      "depth": 0.3061
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9965,
+      "depth": 0.0788
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5679,
+      "depth": 0.2818
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9963,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5865,
+      "depth": 0.2727
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5673,
+      "depth": 0.2818
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9957,
+      "depth": 0.0788
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9957,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5155,
+      "depth": 0.3061
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5208,
+      "depth": 0.303
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5901,
+      "depth": 0.2697
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5188,
+      "depth": 0.303
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "programming tool (Q1077784)",
+      "coverage": 0.5105,
+      "depth": 0.3061
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5167,
+      "depth": 0.303
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6057,
+      "depth": 0.2606
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.6056,
+      "depth": 0.2606
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5861,
+      "depth": 0.2697
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5603,
+      "depth": 0.2818
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5323,
+      "depth": 0.2939
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5323,
+      "depth": 0.2939
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6089,
+      "depth": 0.2576
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6083,
+      "depth": 0.2576
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6081,
+      "depth": 0.2576
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5311,
+      "depth": 0.2939
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5564,
+      "depth": 0.2818
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5278,
+      "depth": 0.2939
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.552,
+      "depth": 0.2818
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5775,
+      "depth": 0.2697
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.526,
+      "depth": 0.2939
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5474,
+      "depth": 0.2818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6238,
+      "depth": 0.2455
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.59,
+      "depth": 0.2606
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.59,
+      "depth": 0.2606
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5196,
+      "depth": 0.2939
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5175,
+      "depth": 0.2939
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.996,
+      "depth": 0.0667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9954,
+      "depth": 0.0667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9948,
+      "depth": 0.0667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9945,
+      "depth": 0.0667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5903,
+      "depth": 0.2576
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "set (Q36161)",
+      "coverage": 0.6091,
+      "depth": 0.2485
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "set (Q36161)",
+      "coverage": 0.609,
+      "depth": 0.2485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5897,
+      "depth": 0.2576
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5895,
+      "depth": 0.2576
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "set (Q36161)",
+      "coverage": 0.6087,
+      "depth": 0.2485
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.511,
+      "depth": 0.2939
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6069,
+      "depth": 0.2485
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6068,
+      "depth": 0.2485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6065,
+      "depth": 0.2485
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "set (Q36161)",
+      "coverage": 0.5355,
+      "depth": 0.2818
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6057,
+      "depth": 0.2485
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5864,
+      "depth": 0.2576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6056,
+      "depth": 0.2485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6053,
+      "depth": 0.2485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.586,
+      "depth": 0.2576
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5347,
+      "depth": 0.2818
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5857,
+      "depth": 0.2576
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5341,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5334,
+      "depth": 0.2818
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "set (Q36161)",
+      "coverage": 0.5334,
+      "depth": 0.2818
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5329,
+      "depth": 0.2818
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5324,
+      "depth": 0.2818
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "set (Q36161)",
+      "coverage": 0.5291,
+      "depth": 0.2818
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5282,
+      "depth": 0.2818
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "work (Q386724)",
+      "coverage": 0.5535,
+      "depth": 0.2697
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5278,
+      "depth": 0.2818
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "set (Q36161)",
+      "coverage": 0.5272,
+      "depth": 0.2818
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5778,
+      "depth": 0.2576
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5264,
+      "depth": 0.2818
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5775,
+      "depth": 0.2576
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5774,
+      "depth": 0.2576
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.526,
+      "depth": 0.2818
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "work (Q386724)",
+      "coverage": 0.551,
+      "depth": 0.2697
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "software (Q7397)",
+      "coverage": 0.5507,
+      "depth": 0.2697
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "work (Q386724)",
+      "coverage": 0.5506,
+      "depth": 0.2697
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5243,
+      "depth": 0.2818
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5237,
+      "depth": 0.2818
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5234,
+      "depth": 0.2818
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "software (Q7397)",
+      "coverage": 0.5485,
+      "depth": 0.2697
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5673,
+      "depth": 0.2606
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "software (Q7397)",
+      "coverage": 0.5481,
+      "depth": 0.2697
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5673,
+      "depth": 0.2606
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5219,
+      "depth": 0.2818
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5921,
+      "depth": 0.2485
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "system software (Q676202)",
+      "coverage": 0.592,
+      "depth": 0.2485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5918,
+      "depth": 0.2485
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5213,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "set (Q36161)",
+      "coverage": 0.5201,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5197,
+      "depth": 0.2818
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5196,
+      "depth": 0.2818
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.519,
+      "depth": 0.2818
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5187,
+      "depth": 0.2818
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5177,
+      "depth": 0.2818
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5177,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "work (Q386724)",
+      "coverage": 0.5429,
+      "depth": 0.2697
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6128,
+      "depth": 0.2364
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5164,
+      "depth": 0.2818
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5162,
+      "depth": 0.2818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6121,
+      "depth": 0.2364
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5922,
+      "depth": 0.2455
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "software (Q7397)",
+      "coverage": 0.5409,
+      "depth": 0.2697
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6109,
+      "depth": 0.2364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "work (Q386724)",
+      "coverage": 0.5402,
+      "depth": 0.2697
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5834,
+      "depth": 0.2485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.583,
+      "depth": 0.2485
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "software (Q7397)",
+      "coverage": 0.5379,
+      "depth": 0.2697
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5568,
+      "depth": 0.2606
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6078,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6075,
+      "depth": 0.2364
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5111,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5109,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5108,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6067,
+      "depth": 0.2364
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5555,
+      "depth": 0.2606
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5805,
+      "depth": 0.2485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5803,
+      "depth": 0.2485
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5095,
+      "depth": 0.2818
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5862,
+      "depth": 0.2455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5092,
+      "depth": 0.2818
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5335,
+      "depth": 0.2697
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5327,
+      "depth": 0.2697
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5066,
+      "depth": 0.2818
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5322,
+      "depth": 0.2697
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5316,
+      "depth": 0.2697
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5055,
+      "depth": 0.2818
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5311,
+      "depth": 0.2697
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5306,
+      "depth": 0.2697
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "class (Q16889133)",
+      "coverage": 0.527,
+      "depth": 0.2697
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.546,
+      "depth": 0.2606
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5458,
+      "depth": 0.2606
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5777,
+      "depth": 0.2455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5006,
+      "depth": 0.2818
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5255,
+      "depth": 0.2697
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5253,
+      "depth": 0.2697
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5502,
+      "depth": 0.2576
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9976,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9968,
+      "depth": 0.0455
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5679,
+      "depth": 0.2485
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5231,
+      "depth": 0.2697
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5677,
+      "depth": 0.2485
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5479,
+      "depth": 0.2576
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.522,
+      "depth": 0.2697
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5212,
+      "depth": 0.2697
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5208,
+      "depth": 0.2697
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5909,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5903,
+      "depth": 0.2364
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.52,
+      "depth": 0.2697
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5192,
+      "depth": 0.2697
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5189,
+      "depth": 0.2697
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5892,
+      "depth": 0.2364
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5377,
+      "depth": 0.2606
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5179,
+      "depth": 0.2697
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5173,
+      "depth": 0.2697
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5169,
+      "depth": 0.2697
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5167,
+      "depth": 0.2697
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.606,
+      "depth": 0.2273
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5868,
+      "depth": 0.2364
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5864,
+      "depth": 0.2364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.516,
+      "depth": 0.2697
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5157,
+      "depth": 0.2697
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5854,
+      "depth": 0.2364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5137,
+      "depth": 0.2697
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5323,
+      "depth": 0.2606
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5323,
+      "depth": 0.2606
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5129,
+      "depth": 0.2697
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6087,
+      "depth": 0.2242
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.511,
+      "depth": 0.2697
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5297,
+      "depth": 0.2606
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5535,
+      "depth": 0.2485
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5266,
+      "depth": 0.2606
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5777,
+      "depth": 0.2364
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5521,
+      "depth": 0.2485
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5262,
+      "depth": 0.2606
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5772,
+      "depth": 0.2364
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5311,
+      "depth": 0.2576
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5476,
+      "depth": 0.2485
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6242,
+      "depth": 0.2121
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6235,
+      "depth": 0.2121
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6234,
+      "depth": 0.2121
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5903,
+      "depth": 0.2273
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "computer program (Q40056)",
+      "coverage": 0.5196,
+      "depth": 0.2606
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.519,
+      "depth": 0.2606
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9968,
+      "depth": 0.0333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9965,
+      "depth": 0.0333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.5161,
+      "depth": 0.2606
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5902,
+      "depth": 0.2242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "set (Q36161)",
+      "coverage": 0.6093,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.6092,
+      "depth": 0.2152
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6071,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "program (Q4303335)",
+      "coverage": 0.607,
+      "depth": 0.2152
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "utility software (Q312466)",
+      "coverage": 0.511,
+      "depth": 0.2606
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5167,
+      "depth": 0.2576
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6059,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6058,
+      "depth": 0.2152
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5863,
+      "depth": 0.2242
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.5604,
+      "depth": 0.2364
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5341,
+      "depth": 0.2485
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "set (Q36161)",
+      "coverage": 0.5324,
+      "depth": 0.2485
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "software (Q7397)",
+      "coverage": 0.5576,
+      "depth": 0.2364
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5316,
+      "depth": 0.2485
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5311,
+      "depth": 0.2485
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "work (Q386724)",
+      "coverage": 0.5565,
+      "depth": 0.2364
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "set (Q36161)",
+      "coverage": 0.5292,
+      "depth": 0.2485
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "software (Q7397)",
+      "coverage": 0.554,
+      "depth": 0.2364
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5283,
+      "depth": 0.2485
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5279,
+      "depth": 0.2485
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "set (Q36161)",
+      "coverage": 0.5272,
+      "depth": 0.2485
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "work (Q386724)",
+      "coverage": 0.5521,
+      "depth": 0.2364
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5264,
+      "depth": 0.2485
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5776,
+      "depth": 0.2242
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.526,
+      "depth": 0.2485
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "software (Q7397)",
+      "coverage": 0.5496,
+      "depth": 0.2364
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "work (Q386724)",
+      "coverage": 0.5475,
+      "depth": 0.2364
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5923,
+      "depth": 0.2152
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5922,
+      "depth": 0.2152
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "set (Q36161)",
+      "coverage": 0.5203,
+      "depth": 0.2485
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5201,
+      "depth": 0.2485
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5199,
+      "depth": 0.2485
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "software (Q7397)",
+      "coverage": 0.5451,
+      "depth": 0.2364
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5191,
+      "depth": 0.2485
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5188,
+      "depth": 0.2485
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5181,
+      "depth": 0.2485
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5177,
+      "depth": 0.2485
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6131,
+      "depth": 0.203
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6124,
+      "depth": 0.203
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "class (Q16889133)",
+      "coverage": 0.612,
+      "depth": 0.203
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5924,
+      "depth": 0.2121
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5919,
+      "depth": 0.2121
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5917,
+      "depth": 0.2121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5836,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5834,
+      "depth": 0.2152
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5382,
+      "depth": 0.2364
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "relation (Q930933)",
+      "coverage": 0.608,
+      "depth": 0.203
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6079,
+      "depth": 0.203
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6075,
+      "depth": 0.203
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5112,
+      "depth": 0.2485
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.511,
+      "depth": 0.2485
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5807,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5806,
+      "depth": 0.2152
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5864,
+      "depth": 0.2121
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5352,
+      "depth": 0.2364
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5351,
+      "depth": 0.2364
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5094,
+      "depth": 0.2485
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.586,
+      "depth": 0.2121
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5857,
+      "depth": 0.2121
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5338,
+      "depth": 0.2364
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "work (Q386724)",
+      "coverage": 0.5335,
+      "depth": 0.2364
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5319,
+      "depth": 0.2364
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "software (Q7397)",
+      "coverage": 0.5316,
+      "depth": 0.2364
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5299,
+      "depth": 0.2364
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5291,
+      "depth": 0.2364
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5535,
+      "depth": 0.2242
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5272,
+      "depth": 0.2364
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5269,
+      "depth": 0.2364
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5779,
+      "depth": 0.2121
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5775,
+      "depth": 0.2121
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5775,
+      "depth": 0.2121
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5007,
+      "depth": 0.2485
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5512,
+      "depth": 0.2242
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.551,
+      "depth": 0.2242
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5507,
+      "depth": 0.2242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5698,
+      "depth": 0.2152
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5243,
+      "depth": 0.2364
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5241,
+      "depth": 0.2364
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5234,
+      "depth": 0.2364
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "software library (Q188860)",
+      "coverage": 0.568,
+      "depth": 0.2152
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "software library (Q188860)",
+      "coverage": 0.568,
+      "depth": 0.2152
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5487,
+      "depth": 0.2242
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5483,
+      "depth": 0.2242
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5212,
+      "depth": 0.2364
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5912,
+      "depth": 0.203
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5207,
+      "depth": 0.2364
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5907,
+      "depth": 0.203
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5904,
+      "depth": 0.203
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.52,
+      "depth": 0.2364
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5199,
+      "depth": 0.2364
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5901,
+      "depth": 0.203
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5196,
+      "depth": 0.2364
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5193,
+      "depth": 0.2364
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5181,
+      "depth": 0.2364
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5176,
+      "depth": 0.2364
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.543,
+      "depth": 0.2242
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5865,
+      "depth": 0.203
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5862,
+      "depth": 0.203
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5411,
+      "depth": 0.2242
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5155,
+      "depth": 0.2364
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5403,
+      "depth": 0.2242
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5144,
+      "depth": 0.2364
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.559,
+      "depth": 0.2152
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6092,
+      "depth": 0.1909
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6089,
+      "depth": 0.1909
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "property (Q937228)",
+      "coverage": 0.5384,
+      "depth": 0.2242
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5383,
+      "depth": 0.2242
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6078,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5116,
+      "depth": 0.2364
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5098,
+      "depth": 0.2364
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5088,
+      "depth": 0.2364
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5779,
+      "depth": 0.203
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5776,
+      "depth": 0.203
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5324,
+      "depth": 0.2242
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5317,
+      "depth": 0.2242
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5312,
+      "depth": 0.2242
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5481,
+      "depth": 0.2152
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6241,
+      "depth": 0.1788
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5253,
+      "depth": 0.2242
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "object (Q488383)",
+      "coverage": 0.5503,
+      "depth": 0.2121
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9979,
+      "depth": 0.0
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.55,
+      "depth": 0.2121
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5233,
+      "depth": 0.2242
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5909,
+      "depth": 0.1909
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.6097,
+      "depth": 0.1818
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5904,
+      "depth": 0.1909
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.52,
+      "depth": 0.2242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "set (Q36161)",
+      "coverage": 0.5391,
+      "depth": 0.2152
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5383,
+      "depth": 0.2152
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5893,
+      "depth": 0.1909
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5378,
+      "depth": 0.2152
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5179,
+      "depth": 0.2242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "program (Q4303335)",
+      "coverage": 0.6074,
+      "depth": 0.1818
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5173,
+      "depth": 0.2242
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5169,
+      "depth": 0.2242
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5168,
+      "depth": 0.2242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.6062,
+      "depth": 0.1818
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5869,
+      "depth": 0.1909
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5865,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5157,
+      "depth": 0.2242
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5855,
+      "depth": 0.1909
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5341,
+      "depth": 0.2152
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5138,
+      "depth": 0.2242
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.5322,
+      "depth": 0.2152
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5371,
+      "depth": 0.2121
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5302,
+      "depth": 0.2152
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5297,
+      "depth": 0.2152
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5284,
+      "depth": 0.2152
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "work (Q386724)",
+      "coverage": 0.5536,
+      "depth": 0.203
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "set (Q36161)",
+      "coverage": 0.5275,
+      "depth": 0.2152
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "work (Q386724)",
+      "coverage": 0.5523,
+      "depth": 0.203
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "program (Q4303335)",
+      "coverage": 0.5267,
+      "depth": 0.2152
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5779,
+      "depth": 0.1909
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5266,
+      "depth": 0.2152
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.5263,
+      "depth": 0.2152
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5773,
+      "depth": 0.1909
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "software (Q7397)",
+      "coverage": 0.5508,
+      "depth": 0.203
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5248,
+      "depth": 0.2152
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "software (Q7397)",
+      "coverage": 0.5498,
+      "depth": 0.203
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5926,
+      "depth": 0.1818
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "work (Q386724)",
+      "coverage": 0.5476,
+      "depth": 0.203
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5207,
+      "depth": 0.2152
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5204,
+      "depth": 0.2152
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "set (Q36161)",
+      "coverage": 0.5204,
+      "depth": 0.2152
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "program (Q4303335)",
+      "coverage": 0.52,
+      "depth": 0.2152
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "software (Q7397)",
+      "coverage": 0.5452,
+      "depth": 0.203
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5194,
+      "depth": 0.2152
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5179,
+      "depth": 0.2152
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6135,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6133,
+      "depth": 0.1697
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5166,
+      "depth": 0.2152
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5164,
+      "depth": 0.2152
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5923,
+      "depth": 0.1788
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5216,
+      "depth": 0.2121
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5135,
+      "depth": 0.2152
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.5839,
+      "depth": 0.1818
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5189,
+      "depth": 0.2121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6082,
+      "depth": 0.1697
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6081,
+      "depth": 0.1697
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5113,
+      "depth": 0.2152
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "material entity (Q53617407)",
+      "coverage": 0.511,
+      "depth": 0.2152
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.581,
+      "depth": 0.1818
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5168,
+      "depth": 0.2121
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5607,
+      "depth": 0.1909
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5863,
+      "depth": 0.1788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "software resource (Q110832782)",
+      "coverage": 0.5094,
+      "depth": 0.2152
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "work (Q386724)",
+      "coverage": 0.5342,
+      "depth": 0.203
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5081,
+      "depth": 0.2152
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5335,
+      "depth": 0.203
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "property (Q937228)",
+      "coverage": 0.5581,
+      "depth": 0.1909
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "product (Q2424752)",
+      "coverage": 0.558,
+      "depth": 0.1909
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "software (Q7397)",
+      "coverage": 0.5323,
+      "depth": 0.203
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.532,
+      "depth": 0.203
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5316,
+      "depth": 0.203
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5056,
+      "depth": 0.2152
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5566,
+      "depth": 0.1909
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5299,
+      "depth": 0.203
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5291,
+      "depth": 0.203
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5541,
+      "depth": 0.1909
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5272,
+      "depth": 0.203
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5525,
+      "depth": 0.1909
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5777,
+      "depth": 0.1788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5007,
+      "depth": 0.2152
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.5502,
+      "depth": 0.1909
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5501,
+      "depth": 0.1909
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5235,
+      "depth": 0.203
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "software library (Q188860)",
+      "coverage": 0.5682,
+      "depth": 0.1818
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5221,
+      "depth": 0.203
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5476,
+      "depth": 0.1909
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5919,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5916,
+      "depth": 0.1697
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "class (Q16889133)",
+      "coverage": 0.521,
+      "depth": 0.203
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5456,
+      "depth": 0.1909
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.52,
+      "depth": 0.203
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5198,
+      "depth": 0.203
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5194,
+      "depth": 0.203
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5173,
+      "depth": 0.203
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5871,
+      "depth": 0.1697
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5869,
+      "depth": 0.1697
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5155,
+      "depth": 0.203
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6093,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6092,
+      "depth": 0.1576
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6089,
+      "depth": 0.1576
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5118,
+      "depth": 0.203
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.51,
+      "depth": 0.203
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5355,
+      "depth": 0.1909
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5089,
+      "depth": 0.203
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5335,
+      "depth": 0.1909
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5334,
+      "depth": 0.1909
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5779,
+      "depth": 0.1697
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5778,
+      "depth": 0.1697
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5317,
+      "depth": 0.1909
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5292,
+      "depth": 0.1909
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6251,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6243,
+      "depth": 0.1455
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "object (Q488383)",
+      "coverage": 0.5536,
+      "depth": 0.1788
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5533,
+      "depth": 0.1788
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5273,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6229,
+      "depth": 0.1455
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "object (Q488383)",
+      "coverage": 0.5511,
+      "depth": 0.1788
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work (Q386724)",
+      "coverage": 0.57,
+      "depth": 0.1697
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5508,
+      "depth": 0.1788
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "object (Q488383)",
+      "coverage": 0.5507,
+      "depth": 0.1788
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5504,
+      "depth": 0.1788
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5243,
+      "depth": 0.1909
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5235,
+      "depth": 0.1909
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "software (Q7397)",
+      "coverage": 0.5671,
+      "depth": 0.1697
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5913,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5908,
+      "depth": 0.1576
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5201,
+      "depth": 0.1909
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5904,
+      "depth": 0.1576
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5199,
+      "depth": 0.1909
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5901,
+      "depth": 0.1576
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5194,
+      "depth": 0.1909
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5182,
+      "depth": 0.1909
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5177,
+      "depth": 0.1909
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "object (Q488383)",
+      "coverage": 0.5431,
+      "depth": 0.1788
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.543,
+      "depth": 0.1788
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5867,
+      "depth": 0.1576
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5863,
+      "depth": 0.1576
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "object (Q488383)",
+      "coverage": 0.5405,
+      "depth": 0.1788
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5403,
+      "depth": 0.1788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "work (Q386724)",
+      "coverage": 0.5592,
+      "depth": 0.1697
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5387,
+      "depth": 0.1788
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5378,
+      "depth": 0.1788
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5373,
+      "depth": 0.1788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "software (Q7397)",
+      "coverage": 0.5554,
+      "depth": 0.1697
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5779,
+      "depth": 0.1576
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5777,
+      "depth": 0.1576
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5325,
+      "depth": 0.1788
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5299,
+      "depth": 0.1788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "work (Q386724)",
+      "coverage": 0.5482,
+      "depth": 0.1697
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "software (Q7397)",
+      "coverage": 0.5458,
+      "depth": 0.1697
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5504,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6142,
+      "depth": 0.1364
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5423,
+      "depth": 0.1697
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.523,
+      "depth": 0.1788
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5931,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5925,
+      "depth": 0.1455
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5221,
+      "depth": 0.1788
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5217,
+      "depth": 0.1788
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5914,
+      "depth": 0.1455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5398,
+      "depth": 0.1697
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.52,
+      "depth": 0.1788
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5193,
+      "depth": 0.1788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6085,
+      "depth": 0.1364
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.519,
+      "depth": 0.1788
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5186,
+      "depth": 0.1788
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5174,
+      "depth": 0.1788
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "part (Q13196193)",
+      "coverage": 0.517,
+      "depth": 0.1788
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5168,
+      "depth": 0.1788
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5166,
+      "depth": 0.1788
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5869,
+      "depth": 0.1455
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5865,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5353,
+      "depth": 0.1697
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5158,
+      "depth": 0.1788
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5855,
+      "depth": 0.1455
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "work (Q386724)",
+      "coverage": 0.5342,
+      "depth": 0.1697
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5138,
+      "depth": 0.1788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "software (Q7397)",
+      "coverage": 0.5323,
+      "depth": 0.1697
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "part (Q13196193)",
+      "coverage": 0.513,
+      "depth": 0.1788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5318,
+      "depth": 0.1697
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5317,
+      "depth": 0.1697
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5111,
+      "depth": 0.1788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5294,
+      "depth": 0.1697
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5536,
+      "depth": 0.1576
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5274,
+      "depth": 0.1697
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5273,
+      "depth": 0.1697
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5527,
+      "depth": 0.1576
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5779,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5266,
+      "depth": 0.1697
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5773,
+      "depth": 0.1455
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5513,
+      "depth": 0.1576
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "property (Q937228)",
+      "coverage": 0.5503,
+      "depth": 0.1576
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5503,
+      "depth": 0.1576
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5226,
+      "depth": 0.1697
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5224,
+      "depth": 0.1697
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5925,
+      "depth": 0.1364
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5477,
+      "depth": 0.1576
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "class (Q16889133)",
+      "coverage": 0.521,
+      "depth": 0.1697
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5457,
+      "depth": 0.1576
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5201,
+      "depth": 0.1697
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5198,
+      "depth": 0.1697
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5178,
+      "depth": 0.1697
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.5875,
+      "depth": 0.1364
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5171,
+      "depth": 0.1697
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5146,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6095,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6094,
+      "depth": 0.1242
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5119,
+      "depth": 0.1697
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "information resource (Q37866906)",
+      "coverage": 0.51,
+      "depth": 0.1697
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.5609,
+      "depth": 0.1455
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5605,
+      "depth": 0.1455
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5089,
+      "depth": 0.1697
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5342,
+      "depth": 0.1576
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "software component (Q17176533)",
+      "coverage": 0.5783,
+      "depth": 0.1364
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5324,
+      "depth": 0.1576
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5324,
+      "depth": 0.1576
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.5566,
+      "depth": 0.1455
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5563,
+      "depth": 0.1455
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6255,
+      "depth": 0.1121
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5293,
+      "depth": 0.1576
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6249,
+      "depth": 0.1121
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6243,
+      "depth": 0.1121
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6242,
+      "depth": 0.1121
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.5532,
+      "depth": 0.1455
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5273,
+      "depth": 0.1576
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5527,
+      "depth": 0.1455
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5236,
+      "depth": 0.1576
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "object (Q488383)",
+      "coverage": 0.5477,
+      "depth": 0.1455
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5476,
+      "depth": 0.1455
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.592,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5916,
+      "depth": 0.1242
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5201,
+      "depth": 0.1576
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5195,
+      "depth": 0.1576
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5445,
+      "depth": 0.1455
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5174,
+      "depth": 0.1576
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5872,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.587,
+      "depth": 0.1242
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5416,
+      "depth": 0.1455
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5392,
+      "depth": 0.1455
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5349,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "object (Q488383)",
+      "coverage": 0.5336,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5335,
+      "depth": 0.1455
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5781,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5779,
+      "depth": 0.1242
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5537,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5279,
+      "depth": 0.1455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5704,
+      "depth": 0.1242
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5512,
+      "depth": 0.1333
+    },
+    {
+      "domain": "program (Q4303335)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5508,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.525,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5245,
+      "depth": 0.1455
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5244,
+      "depth": 0.1455
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5243,
+      "depth": 0.1455
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5934,
+      "depth": 0.1121
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.5676,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5675,
+      "depth": 0.1242
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.593,
+      "depth": 0.1121
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5926,
+      "depth": 0.1121
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5923,
+      "depth": 0.1121
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5213,
+      "depth": 0.1455
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5207,
+      "depth": 0.1455
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5201,
+      "depth": 0.1455
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5195,
+      "depth": 0.1455
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5182,
+      "depth": 0.1455
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5177,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5431,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5867,
+      "depth": 0.1121
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5864,
+      "depth": 0.1121
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5156,
+      "depth": 0.1455
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5405,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5596,
+      "depth": 0.1242
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5144,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.5571,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "product (Q2424752)",
+      "coverage": 0.557,
+      "depth": 0.1242
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.512,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5098,
+      "depth": 0.1455
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5088,
+      "depth": 0.1455
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "part (Q13196193)",
+      "coverage": 0.578,
+      "depth": 0.1121
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5778,
+      "depth": 0.1121
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5483,
+      "depth": 0.1242
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5463,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6099,
+      "depth": 0.0909
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5392,
+      "depth": 0.1242
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5342,
+      "depth": 0.1242
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5324,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5323,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5318,
+      "depth": 0.1242
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6263,
+      "depth": 0.0788
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6259,
+      "depth": 0.0788
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "object (Q488383)",
+      "coverage": 0.5537,
+      "depth": 0.1121
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "object (Q488383)",
+      "coverage": 0.5534,
+      "depth": 0.1121
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5534,
+      "depth": 0.1121
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5275,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5274,
+      "depth": 0.1242
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5529,
+      "depth": 0.1121
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5266,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5227,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5225,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5926,
+      "depth": 0.0909
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "object (Q488383)",
+      "coverage": 0.5478,
+      "depth": 0.1121
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5477,
+      "depth": 0.1121
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5201,
+      "depth": 0.1242
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5179,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "resource (Q1554231)",
+      "coverage": 0.5876,
+      "depth": 0.0909
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5394,
+      "depth": 0.1121
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5388,
+      "depth": 0.1121
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.561,
+      "depth": 0.1
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.535,
+      "depth": 0.1121
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "object (Q488383)",
+      "coverage": 0.5343,
+      "depth": 0.1121
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5342,
+      "depth": 0.1121
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "component (Q1310239)",
+      "coverage": 0.5784,
+      "depth": 0.0909
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5567,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5533,
+      "depth": 0.1
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5247,
+      "depth": 0.1121
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5244,
+      "depth": 0.1121
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5941,
+      "depth": 0.0788
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5938,
+      "depth": 0.0788
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.523,
+      "depth": 0.1121
+    },
+    {
+      "domain": "information resource (Q37866906)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5477,
+      "depth": 0.1
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5201,
+      "depth": 0.1121
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5196,
+      "depth": 0.1121
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5175,
+      "depth": 0.1121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5872,
+      "depth": 0.0788
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5871,
+      "depth": 0.0788
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5156,
+      "depth": 0.1121
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5122,
+      "depth": 0.1121
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.51,
+      "depth": 0.1121
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5089,
+      "depth": 0.1121
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5336,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5781,
+      "depth": 0.0788
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "part (Q13196193)",
+      "coverage": 0.578,
+      "depth": 0.0788
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.5711,
+      "depth": 0.0788
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5703,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.5603,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5598,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.627,
+      "depth": 0.0455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5507,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "object (Q488383)",
+      "coverage": 0.5484,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5482,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5431,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5354,
+      "depth": 0.0788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "object (Q488383)",
+      "coverage": 0.5344,
+      "depth": 0.0788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5342,
+      "depth": 0.0788
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.533,
+      "depth": 0.0788
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5538,
+      "depth": 0.0667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5534,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5276,
+      "depth": 0.0788
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5274,
+      "depth": 0.0788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5249,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5948,
+      "depth": 0.0455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5227,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5226,
+      "depth": 0.0788
+    },
+    {
+      "domain": "resource (Q1554231)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5478,
+      "depth": 0.0667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.521,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5179,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.5876,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5172,
+      "depth": 0.0788
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5146,
+      "depth": 0.0788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5123,
+      "depth": 0.0788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "source entity (Q31464082)",
+      "coverage": 0.51,
+      "depth": 0.0788
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "part (Q13196193)",
+      "coverage": 0.509,
+      "depth": 0.0788
+    },
+    {
+      "domain": "component (Q1310239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5343,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5785,
+      "depth": 0.0455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5712,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5604,
+      "depth": 0.0333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5484,
+      "depth": 0.0333
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5344,
+      "depth": 0.0333
+    }
+  ]
+}

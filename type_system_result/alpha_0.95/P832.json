@@ -1,0 +1,57 @@
+{
+  "pid": "P832",
+  "property_label": "public holiday",
+  "tau": 0.5,
+  "n_candidates": 4228,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "holiday (Q1445650)",
+    "coverage": 0.8559,
+    "depth": 0.6042
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "holiday (Q1445650)",
+      "coverage": 0.8559,
+      "depth": 0.6042
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "public holiday (Q1197685)",
+      "coverage": 0.7727,
+      "depth": 0.6375
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "holiday (Q1445650)",
+      "coverage": 0.9124,
+      "depth": 0.4792
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "public holiday (Q1197685)",
+      "coverage": 0.8273,
+      "depth": 0.5125
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "public holiday (Q1197685)",
+      "coverage": 0.6006,
+      "depth": 0.5125
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "public holiday (Q1197685)",
+      "coverage": 0.577,
+      "depth": 0.5125
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.5,
+      "depth": 0.4458
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "pid": "P3179",
+  "property_label": "territory overlaps",
+  "tau": 0.5,
+  "n_candidates": 1130,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human-geographic territorial entity (Q15642541)",
+    "range": "region (Q82794)",
+    "coverage": 0.9657,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "region (Q82794)",
+      "coverage": 0.9657,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "region (Q82794)",
+      "coverage": 0.9762,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9609,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9525,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.8428,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9722,
+      "depth": 0.375
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9634,
+      "depth": 0.375
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.8533,
+      "depth": 0.4375
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "region (Q82794)",
+      "coverage": 0.5075,
+      "depth": 0.5625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5053,
+      "depth": 0.5
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "region (Q82794)",
+      "coverage": 0.643,
+      "depth": 0.375
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.5434,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6245,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.6391,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6353,
+      "depth": 0.3125
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5413,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.6305,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.5208,
+      "depth": 0.375
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "object (Q488383)",
+      "coverage": 0.5068,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6271,
+      "depth": 0.25
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.5009,
+      "depth": 0.3125
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5116,
+      "depth": 0.25
+    }
+  ]
+}

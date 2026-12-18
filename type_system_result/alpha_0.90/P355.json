@@ -1,0 +1,63 @@
+{
+  "pid": "P355",
+  "property_label": "child organization or unit",
+  "tau": 0.5,
+  "n_candidates": 646,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "organization (Q43229)",
+    "coverage": 0.9708,
+    "depth": 0.2364
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9708,
+      "depth": 0.2364
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5013,
+      "depth": 0.2818
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.5174,
+      "depth": 0.2697
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "institution (Q178706)",
+      "coverage": 0.5158,
+      "depth": 0.2697
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5471,
+      "depth": 0.2364
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "structure (Q6671777)",
+      "coverage": 0.5816,
+      "depth": 0.203
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "object (Q488383)",
+      "coverage": 0.5014,
+      "depth": 0.2152
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5014,
+      "depth": 0.2152
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "pid": "P282",
+  "property_label": "writing system",
+  "tau": 0.5,
+  "n_candidates": 360,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "anthroponym (Q10856962)",
+    "range": "writing system (Q8192)",
+    "coverage": 0.856,
+    "depth": 0.4333
+  },
+  "skyline": [
+    {
+      "domain": "anthroponym (Q10856962)",
+      "range": "writing system (Q8192)",
+      "coverage": 0.856,
+      "depth": 0.4333
+    },
+    {
+      "domain": "family name (Q101352)",
+      "range": "writing system (Q8192)",
+      "coverage": 0.7251,
+      "depth": 0.4667
+    },
+    {
+      "domain": "identifier (Q853614)",
+      "range": "writing system (Q8192)",
+      "coverage": 0.9811,
+      "depth": 0.3333
+    },
+    {
+      "domain": "linguistic unit (Q11953984)",
+      "range": "writing system (Q8192)",
+      "coverage": 0.9685,
+      "depth": 0.3
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "writing system (Q8192)",
+      "coverage": 0.9873,
+      "depth": 0.2333
+    }
+  ]
+}

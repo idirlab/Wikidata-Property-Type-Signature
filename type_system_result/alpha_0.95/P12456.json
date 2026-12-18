@@ -1,0 +1,81 @@
+{
+  "pid": "P12456",
+  "property_label": "phonographic copyright",
+  "tau": 0.5,
+  "n_candidates": 1251,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "publication (Q732577)",
+    "range": "enterprise (Q6881511)",
+    "coverage": 0.8952,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "publication (Q732577)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.8952,
+      "depth": 0.5625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.9429,
+      "depth": 0.5
+    },
+    {
+      "domain": "audiobook edition (Q122731938)",
+      "range": "audiobook publisher (Q1644277)",
+      "coverage": 0.6571,
+      "depth": 0.75
+    },
+    {
+      "domain": "audiobook edition (Q122731938)",
+      "range": "book publisher (Q1320047)",
+      "coverage": 0.7238,
+      "depth": 0.6875
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "company (Q783794)",
+      "coverage": 0.9238,
+      "depth": 0.5
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "publishing house (Q2085381)",
+      "coverage": 0.8286,
+      "depth": 0.5625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "publishing house (Q2085381)",
+      "coverage": 0.8762,
+      "depth": 0.5
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "publishing house (Q2085381)",
+      "coverage": 0.7714,
+      "depth": 0.5625
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "publishing house (Q2085381)",
+      "coverage": 0.8095,
+      "depth": 0.5
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "publishing house (Q2085381)",
+      "coverage": 0.819,
+      "depth": 0.375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5048,
+      "depth": 0.25
+    }
+  ]
+}

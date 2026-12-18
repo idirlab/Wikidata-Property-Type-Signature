@@ -1,0 +1,105 @@
+{
+  "pid": "P2098",
+  "property_label": "substitute/deputy/replacement of office/officeholder",
+  "tau": 0.5,
+  "n_candidates": 72,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "position (Q4164871)",
+    "range": "position (Q4164871)",
+    "coverage": 0.9638,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "position (Q4164871)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9638,
+      "depth": 0.4667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9693,
+      "depth": 0.3
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.967,
+      "depth": 0.3
+    },
+    {
+      "domain": "public office (Q294414)",
+      "range": "position (Q4164871)",
+      "coverage": 0.5138,
+      "depth": 0.5
+    },
+    {
+      "domain": "position (Q4164871)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9679,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9702,
+      "depth": 0.2333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9853,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9862,
+      "depth": 0.1
+    },
+    {
+      "domain": "public office (Q294414)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5151,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9885,
+      "depth": 0.0667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9872,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9867,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9899,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9894,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9908,
+      "depth": 0.0
+    }
+  ]
+}

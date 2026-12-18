@@ -1,0 +1,51 @@
+{
+  "pid": "P12830",
+  "property_label": "music mood",
+  "tau": 0.5,
+  "n_candidates": 1560,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "audio track (Q7302866)",
+    "range": "music mood (Q126179530)",
+    "coverage": 0.9608,
+    "depth": 0.8571
+  },
+  "skyline": [
+    {
+      "domain": "audio track (Q7302866)",
+      "range": "music mood (Q126179530)",
+      "coverage": 0.9608,
+      "depth": 0.8571
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "music mood (Q126179530)",
+      "coverage": 0.9804,
+      "depth": 0.7857
+    },
+    {
+      "domain": "recorded music (Q49017950)",
+      "range": "music mood (Q126179530)",
+      "coverage": 0.9608,
+      "depth": 0.7857
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "emotion (Q9415)",
+      "coverage": 0.9902,
+      "depth": 0.7024
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "emotion (Q9415)",
+      "coverage": 0.9706,
+      "depth": 0.631
+    },
+    {
+      "domain": "music track with vocals (Q55850593)",
+      "range": "music mood (Q126179530)",
+      "coverage": 0.6863,
+      "depth": 0.8571
+    }
+  ]
+}

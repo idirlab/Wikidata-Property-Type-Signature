@@ -1,0 +1,87 @@
+{
+  "pid": "P2848",
+  "property_label": "Wi-Fi access",
+  "tau": 0.5,
+  "n_candidates": 745,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "opinion adverb (Q55965136)",
+    "coverage": 0.669,
+    "depth": 0.6444
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "opinion adverb (Q55965136)",
+      "coverage": 0.669,
+      "depth": 0.6444
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "opinion adverb (Q55965136)",
+      "coverage": 0.6212,
+      "depth": 0.6444
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "grammatical particle (Q184943)",
+      "coverage": 0.669,
+      "depth": 0.5889
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "grammatical particle (Q184943)",
+      "coverage": 0.6212,
+      "depth": 0.5889
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "opinion adverb (Q55965136)",
+      "coverage": 0.6479,
+      "depth": 0.4944
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "grammatical particle (Q184943)",
+      "coverage": 0.6479,
+      "depth": 0.4389
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "message (Q628523)",
+      "coverage": 0.6821,
+      "depth": 0.3111
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5343,
+      "depth": 0.4056
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "message (Q628523)",
+      "coverage": 0.5904,
+      "depth": 0.3111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "message (Q628523)",
+      "coverage": 0.625,
+      "depth": 0.1611
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5644,
+      "depth": 0.2056
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5431,
+      "depth": 0.2056
+    }
+  ]
+}

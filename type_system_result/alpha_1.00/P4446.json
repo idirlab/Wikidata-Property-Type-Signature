@@ -1,0 +1,777 @@
+{
+  "pid": "P4446",
+  "property_label": "reward program",
+  "tau": 0.5,
+  "n_candidates": 2208,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "plan (Q1371819)",
+    "coverage": 0.703,
+    "depth": 0.5667
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.703,
+      "depth": 0.5667
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7121,
+      "depth": 0.5111
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.7848,
+      "depth": 0.4333
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.7061,
+      "depth": 0.4556
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.7818,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.8121,
+      "depth": 0.3778
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "frequent-flyer program (Q1062332)",
+      "coverage": 0.5758,
+      "depth": 0.5333
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.697,
+      "depth": 0.4444
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.7091,
+      "depth": 0.4333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.7879,
+      "depth": 0.3667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.7848,
+      "depth": 0.3667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.8091,
+      "depth": 0.3444
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.703,
+      "depth": 0.4111
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7121,
+      "depth": 0.4
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "system (Q58778)",
+      "coverage": 0.7909,
+      "depth": 0.3444
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "service (Q7406919)",
+      "coverage": 0.7091,
+      "depth": 0.4
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.7333,
+      "depth": 0.3778
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.5848,
+      "depth": 0.4778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "plan (Q1371819)",
+      "coverage": 0.7909,
+      "depth": 0.3333
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.5818,
+      "depth": 0.4778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.8152,
+      "depth": 0.3111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.8121,
+      "depth": 0.3111
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.7909,
+      "depth": 0.3222
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.6939,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7818,
+      "depth": 0.3222
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6,
+      "depth": 0.4444
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8121,
+      "depth": 0.2889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6818,
+      "depth": 0.3778
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "object (Q488383)",
+      "coverage": 0.8091,
+      "depth": 0.2889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.8182,
+      "depth": 0.2778
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7182,
+      "depth": 0.3444
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.797,
+      "depth": 0.2889
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7,
+      "depth": 0.3556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "frequent-flyer program (Q1062332)",
+      "coverage": 0.5848,
+      "depth": 0.4333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "frequent-flyer program (Q1062332)",
+      "coverage": 0.5818,
+      "depth": 0.4333
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.6121,
+      "depth": 0.4111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.7879,
+      "depth": 0.2889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8121,
+      "depth": 0.2667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7788,
+      "depth": 0.2889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "service (Q7406919)",
+      "coverage": 0.8091,
+      "depth": 0.2667
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6,
+      "depth": 0.4111
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.8818,
+      "depth": 0.2111
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8152,
+      "depth": 0.2556
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "system (Q58778)",
+      "coverage": 0.7818,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.5879,
+      "depth": 0.4111
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "object (Q488383)",
+      "coverage": 0.8121,
+      "depth": 0.2556
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.5848,
+      "depth": 0.4111
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8576,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8576,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.7121,
+      "depth": 0.3222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6788,
+      "depth": 0.3444
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.8545,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "object (Q488383)",
+      "coverage": 0.8545,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7061,
+      "depth": 0.3222
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7212,
+      "depth": 0.3111
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7636,
+      "depth": 0.2778
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7636,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9394,
+      "depth": 0.1556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.7939,
+      "depth": 0.2556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9364,
+      "depth": 0.1556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.7909,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7848,
+      "depth": 0.2556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6061,
+      "depth": 0.3778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7818,
+      "depth": 0.2556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8424,
+      "depth": 0.2111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8091,
+      "depth": 0.2333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "service (Q7406919)",
+      "coverage": 0.8061,
+      "depth": 0.2333
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "system (Q58778)",
+      "coverage": 0.7879,
+      "depth": 0.2444
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "system (Q58778)",
+      "coverage": 0.8788,
+      "depth": 0.1778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6848,
+      "depth": 0.3111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6818,
+      "depth": 0.3111
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.6091,
+      "depth": 0.3556
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "system (Q58778)",
+      "coverage": 0.6697,
+      "depth": 0.3111
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7333,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8939,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.797,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "frequent-flyer program (Q1062332)",
+      "coverage": 0.5879,
+      "depth": 0.3667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.8121,
+      "depth": 0.2111
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "service (Q7406919)",
+      "coverage": 0.7303,
+      "depth": 0.2667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "frequent-flyer program (Q1062332)",
+      "coverage": 0.5848,
+      "depth": 0.3667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9333,
+      "depth": 0.1222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "loyalty program (Q1426546)",
+      "coverage": 0.7879,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "system (Q58778)",
+      "coverage": 0.803,
+      "depth": 0.2111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.9303,
+      "depth": 0.1222
+    },
+    {
+      "domain": "enterprise (Q6881511)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7848,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8152,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "service (Q7406919)",
+      "coverage": 0.8121,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8121,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "service (Q7406919)",
+      "coverage": 0.8091,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.8848,
+      "depth": 0.1444
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8364,
+      "depth": 0.1778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.8818,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "reward program (Q892901)",
+      "coverage": 0.6879,
+      "depth": 0.2778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8545,
+      "depth": 0.1556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.8515,
+      "depth": 0.1556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9455,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9424,
+      "depth": 0.0889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9424,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9394,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9394,
+      "depth": 0.0889
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8909,
+      "depth": 0.1222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.8091,
+      "depth": 0.1778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7606,
+      "depth": 0.2111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9364,
+      "depth": 0.0889
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7909,
+      "depth": 0.1889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8182,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8485,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "service (Q7406919)",
+      "coverage": 0.8152,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8455,
+      "depth": 0.1444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8424,
+      "depth": 0.1444
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "system (Q58778)",
+      "coverage": 0.697,
+      "depth": 0.2444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.8879,
+      "depth": 0.1111
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6727,
+      "depth": 0.2556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.7333,
+      "depth": 0.2111
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8121,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9485,
+      "depth": 0.0556
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "system (Q58778)",
+      "coverage": 0.6727,
+      "depth": 0.2444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9455,
+      "depth": 0.0556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.897,
+      "depth": 0.0889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.8152,
+      "depth": 0.1444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8939,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.8121,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8515,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.8182,
+      "depth": 0.1111
+    },
+    {
+      "domain": "company (Q783794)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7,
+      "depth": 0.1889
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6758,
+      "depth": 0.1889
+    }
+  ]
+}

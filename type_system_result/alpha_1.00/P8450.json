@@ -1,0 +1,39 @@
+{
+  "pid": "P8450",
+  "property_label": "peak bagging classification",
+  "tau": 0.5,
+  "n_candidates": 168,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "landform (Q271669)",
+    "range": "peak bagging classification (Q97460675)",
+    "coverage": 1.0,
+    "depth": 0.7333
+  },
+  "skyline": [
+    {
+      "domain": "landform (Q271669)",
+      "range": "peak bagging classification (Q97460675)",
+      "coverage": 1.0,
+      "depth": 0.7333
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "peak bagging classification (Q97460675)",
+      "coverage": 0.9549,
+      "depth": 0.7333
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "peak bagging classification (Q97460675)",
+      "coverage": 0.941,
+      "depth": 0.7333
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "peak bagging classification (Q97460675)",
+      "coverage": 0.9559,
+      "depth": 0.65
+    }
+  ]
+}

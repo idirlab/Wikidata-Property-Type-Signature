@@ -1,0 +1,33 @@
+{
+  "pid": "P366",
+  "property_label": "has use",
+  "tau": 0.5,
+  "n_candidates": 3,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "abstract entity (Q7048977)",
+    "coverage": 0.5065,
+    "depth": 0.0312
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5065,
+      "depth": 0.0312
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.523,
+      "depth": 0.0278
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5672,
+      "depth": 0.0
+    }
+  ]
+}

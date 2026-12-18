@@ -1,0 +1,27 @@
+{
+  "pid": "P9161",
+  "property_label": "thesis committee member",
+  "tau": 0.5,
+  "n_candidates": 1386,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "thesis (Q1266946)",
+    "range": "human (Q5)",
+    "coverage": 0.9999,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "thesis (Q1266946)",
+      "range": "human (Q5)",
+      "coverage": 0.9999,
+      "depth": 0.2667
+    },
+    {
+      "domain": "doctoral thesis (Q187685)",
+      "range": "human (Q5)",
+      "coverage": 0.5421,
+      "depth": 0.3
+    }
+  ]
+}

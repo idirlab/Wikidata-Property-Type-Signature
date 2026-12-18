@@ -1,0 +1,45 @@
+{
+  "pid": "P5136",
+  "property_label": "less than",
+  "tau": 0.5,
+  "n_candidates": 441,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "graph property (Q722659)",
+    "range": "graph property (Q722659)",
+    "coverage": 0.5803,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "graph property (Q722659)",
+      "range": "graph property (Q722659)",
+      "coverage": 0.5803,
+      "depth": 0.5
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "set (Q36161)",
+      "coverage": 0.6338,
+      "depth": 0.4
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "property (Q937228)",
+      "coverage": 0.6423,
+      "depth": 0.3
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "property (Q937228)",
+      "coverage": 0.6845,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7521,
+      "depth": 0.1
+    }
+  ]
+}

@@ -1,0 +1,1683 @@
+{
+  "pid": "P176",
+  "property_label": "manufacturer",
+  "tau": 0.5,
+  "n_candidates": 446,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.739,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.739,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9253,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9042,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7766,
+      "depth": 0.3
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7454,
+      "depth": 0.3
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9323,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7286,
+      "depth": 0.3
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9128,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9112,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.8929,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5925,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7832,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.765,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7648,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9528,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7563,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7517,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9315,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9265,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9042,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9041,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9041,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.612,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8033,
+      "depth": 0.2333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6062,
+      "depth": 0.3
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.594,
+      "depth": 0.3
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.586,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7707,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9601,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7586,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7538,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9387,
+      "depth": 0.1667
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5506,
+      "depth": 0.3
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9335,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.6406,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7335,
+      "depth": 0.2333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9265,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8233,
+      "depth": 0.2
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5335,
+      "depth": 0.3
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.914,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9112,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9111,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9111,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8093,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9047,
+      "depth": 0.1667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "system (Q58778)",
+      "coverage": 0.9046,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6136,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6104,
+      "depth": 0.2667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.8032,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6057,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8928,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8928,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5902,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5859,
+      "depth": 0.2667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5856,
+      "depth": 0.2667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6766,
+      "depth": 0.2333
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5785,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9541,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5662,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7573,
+      "depth": 0.2
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5606,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7516,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7516,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5531,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9335,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7398,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9315,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.9315,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9314,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9314,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9285,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9266,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5359,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7234,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.914,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9117,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "system (Q58778)",
+      "coverage": 0.9115,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9062,
+      "depth": 0.1333
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6148,
+      "depth": 0.2333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6105,
+      "depth": 0.2333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6068,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8933,
+      "depth": 0.1333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "system (Q58778)",
+      "coverage": 0.8933,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5014,
+      "depth": 0.2667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5946,
+      "depth": 0.2333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5903,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5878,
+      "depth": 0.2333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5861,
+      "depth": 0.2333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.586,
+      "depth": 0.2333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "organization (Q43229)",
+      "coverage": 0.586,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9614,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.669,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9542,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7596,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7592,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7574,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7538,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7538,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7521,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "system (Q58778)",
+      "coverage": 0.7519,
+      "depth": 0.1667
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5535,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9387,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.9387,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9386,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9386,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.6486,
+      "depth": 0.2
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.551,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9356,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9336,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.932,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9319,
+      "depth": 0.1
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9294,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5368,
+      "depth": 0.2333
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5363,
+      "depth": 0.2333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8244,
+      "depth": 0.1333
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5335,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9161,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9141,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9132,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6112,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8032,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8032,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8031,
+      "depth": 0.1333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6069,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6064,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8948,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5903,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.5902,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5902,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5901,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5893,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5865,
+      "depth": 0.2
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5863,
+      "depth": 0.2
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "system (Q58778)",
+      "coverage": 0.5863,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5856,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5855,
+      "depth": 0.2
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5855,
+      "depth": 0.2
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.579,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9615,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "business (Q4830453)",
+      "coverage": 0.7646,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9564,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9543,
+      "depth": 0.0667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7596,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5662,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "object (Q488383)",
+      "coverage": 0.7593,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5661,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5661,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7574,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7542,
+      "depth": 0.1333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "system (Q58778)",
+      "coverage": 0.7541,
+      "depth": 0.1333
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5606,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7533,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5536,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9392,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9391,
+      "depth": 0.0667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9365,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9337,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "business (Q4830453)",
+      "coverage": 0.6357,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5359,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8244,
+      "depth": 0.1
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5337,
+      "depth": 0.2
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "system (Q58778)",
+      "coverage": 0.5337,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9169,
+      "depth": 0.0667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6155,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.518,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6112,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6112,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8037,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.8035,
+      "depth": 0.1
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "object (Q488383)",
+      "coverage": 0.6075,
+      "depth": 0.1667
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6069,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6064,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5025,
+      "depth": 0.2
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5946,
+      "depth": 0.1667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5946,
+      "depth": 0.1667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5945,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5905,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.5905,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5903,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.5903,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5902,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5902,
+      "depth": 0.1667
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5874,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5865,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5859,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "system (Q58778)",
+      "coverage": 0.5858,
+      "depth": 0.1667
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.579,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9637,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9616,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6698,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9574,
+      "depth": 0.0333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.7615,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7599,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7596,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5664,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "system (Q58778)",
+      "coverage": 0.5664,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7555,
+      "depth": 0.1
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5608,
+      "depth": 0.1667
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "system (Q58778)",
+      "coverage": 0.5608,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.941,
+      "depth": 0.0333
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.554,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.6486,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.6486,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.6485,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6485,
+      "depth": 0.1333
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "object (Q488383)",
+      "coverage": 0.5514,
+      "depth": 0.1667
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.551,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.8264,
+      "depth": 0.0667
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5363,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5362,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "system (Q58778)",
+      "coverage": 0.5361,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8245,
+      "depth": 0.0667
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5341,
+      "depth": 0.1667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6155,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.805,
+      "depth": 0.0667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.6119,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6113,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6113,
+      "depth": 0.1333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6082,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.607,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6065,
+      "depth": 0.1333
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "system (Q58778)",
+      "coverage": 0.5949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5917,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5906,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "system (Q58778)",
+      "coverage": 0.5905,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.5871,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5869,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5866,
+      "depth": 0.1333
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "object (Q488383)",
+      "coverage": 0.5795,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9654,
+      "depth": 0.0
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.579,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6699,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7621,
+      "depth": 0.0667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5674,
+      "depth": 0.1333
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5613,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "object (Q488383)",
+      "coverage": 0.5541,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5536,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6489,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.6488,
+      "depth": 0.1
+    },
+    {
+      "domain": "appliance (Q1183543)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5515,
+      "depth": 0.1333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8271,
+      "depth": 0.0333
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5366,
+      "depth": 0.1333
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5366,
+      "depth": 0.1333
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "system (Q58778)",
+      "coverage": 0.5365,
+      "depth": 0.1333
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "object (Q488383)",
+      "coverage": 0.6162,
+      "depth": 0.1
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6156,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5188,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6128,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "object (Q488383)",
+      "coverage": 0.6119,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6113,
+      "depth": 0.1
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6078,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5025,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.5025,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5024,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5024,
+      "depth": 0.1333
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.596,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5918,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5878,
+      "depth": 0.1
+    },
+    {
+      "domain": "equipment (Q10273457)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5796,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.6706,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.67,
+      "depth": 0.0667
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "object (Q488383)",
+      "coverage": 0.5545,
+      "depth": 0.1
+    },
+    {
+      "domain": "physical tool (Q39546)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5542,
+      "depth": 0.1
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.554,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6502,
+      "depth": 0.0667
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.537,
+      "depth": 0.1
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.617,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5188,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6128,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5028,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.5027,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6714,
+      "depth": 0.0333
+    },
+    {
+      "domain": "tool (Q123691918)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5546,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.5206,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5189,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5041,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5215,
+      "depth": 0.0333
+    }
+  ]
+}

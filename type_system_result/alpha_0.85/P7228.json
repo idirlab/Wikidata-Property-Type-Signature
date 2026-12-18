@@ -1,0 +1,27 @@
+{
+  "pid": "P7228",
+  "property_label": "access restriction status",
+  "tau": 0.5,
+  "n_candidates": 64,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "access restriction status (Q66739753)",
+    "coverage": 0.9274,
+    "depth": 0.3778
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "access restriction status (Q66739753)",
+      "coverage": 0.9274,
+      "depth": 0.3778
+    },
+    {
+      "domain": "collection (Q2668072)",
+      "range": "access restriction status (Q66739753)",
+      "coverage": 0.7443,
+      "depth": 0.4111
+    }
+  ]
+}

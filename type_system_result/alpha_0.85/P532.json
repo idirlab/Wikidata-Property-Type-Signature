@@ -1,0 +1,39 @@
+{
+  "pid": "P532",
+  "property_label": "port of registry",
+  "tau": 0.5,
+  "n_candidates": 2074,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "ship (Q11446)",
+    "range": "city (Q515)",
+    "coverage": 0.8566,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "ship (Q11446)",
+      "range": "city (Q515)",
+      "coverage": 0.8566,
+      "depth": 0.4444
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "big city (Q1549591)",
+      "coverage": 0.6073,
+      "depth": 0.5
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.6641,
+      "depth": 0.3889
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.5359,
+      "depth": 0.4444
+    }
+  ]
+}

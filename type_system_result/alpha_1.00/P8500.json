@@ -1,0 +1,45 @@
+{
+  "pid": "P8500",
+  "property_label": "Vietnamese middle name",
+  "tau": 0.5,
+  "n_candidates": 858,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "given name (Q202444)",
+    "coverage": 0.9988,
+    "depth": 0.6444
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "given name (Q202444)",
+      "coverage": 0.9988,
+      "depth": 0.6444
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 1.0,
+      "depth": 0.5889
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "Vietnamese middle name (Q108486313)",
+      "coverage": 0.719,
+      "depth": 0.5333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "middle name (Q245025)",
+      "coverage": 0.7202,
+      "depth": 0.4778
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "personal name (Q115642094)",
+      "coverage": 0.7455,
+      "depth": 0.4222
+    }
+  ]
+}

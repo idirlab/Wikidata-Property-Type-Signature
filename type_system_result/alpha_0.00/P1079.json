@@ -1,0 +1,33 @@
+{
+  "pid": "P1079",
+  "property_label": "launch contractor",
+  "tau": 0.5,
+  "n_candidates": 991,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "artificial satellite (Q26540)",
+    "range": "launch service provider (Q11753232)",
+    "coverage": 0.5361,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "artificial satellite (Q26540)",
+      "range": "launch service provider (Q11753232)",
+      "coverage": 0.5361,
+      "depth": 0.5556
+    },
+    {
+      "domain": "spacecraft (Q40218)",
+      "range": "enterprise (Q6881511)",
+      "coverage": 0.593,
+      "depth": 0.5
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "aerospace manufacturer (Q936518)",
+      "coverage": 0.5558,
+      "depth": 0.4444
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pid": "P183",
+  "property_label": "endemic to",
+  "tau": 0.5,
+  "n_candidates": 250,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "region (Q82794)",
+    "coverage": 0.9924,
+    "depth": 0.3833
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "region (Q82794)",
+      "coverage": 0.9924,
+      "depth": 0.3833
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9853,
+      "depth": 0.3208
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "state (Q7275)",
+      "coverage": 0.6005,
+      "depth": 0.5083
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.6664,
+      "depth": 0.4458
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.7554,
+      "depth": 0.3833
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "country (Q6256)",
+      "coverage": 0.5266,
+      "depth": 0.5083
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7029,
+      "depth": 0.3833
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "object (Q488383)",
+      "coverage": 0.9918,
+      "depth": 0.1958
+    }
+  ]
+}

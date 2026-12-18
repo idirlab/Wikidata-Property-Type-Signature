@@ -1,0 +1,75 @@
+{
+  "pid": "P452",
+  "property_label": "industry",
+  "tau": 0.5,
+  "n_candidates": 340,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "economic activity (Q8187769)",
+    "coverage": 0.7515,
+    "depth": 0.2562
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7515,
+      "depth": 0.2562
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7069,
+      "depth": 0.2562
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7492,
+      "depth": 0.2229
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7525,
+      "depth": 0.1896
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8784,
+      "depth": 0.1313
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9562,
+      "depth": 0.1
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8169,
+      "depth": 0.1313
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8939,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8807,
+      "depth": 0.0646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9587,
+      "depth": 0.0333
+    }
+  ]
+}

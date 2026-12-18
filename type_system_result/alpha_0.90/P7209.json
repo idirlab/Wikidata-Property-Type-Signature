@@ -1,0 +1,45 @@
+{
+  "pid": "P7209",
+  "property_label": "ordeal by",
+  "tau": 0.5,
+  "n_candidates": 6243,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "witch trial (Q19902850)",
+    "range": "object (Q488383)",
+    "coverage": 0.9565,
+    "depth": 0.2292
+  },
+  "skyline": [
+    {
+      "domain": "witch trial (Q19902850)",
+      "range": "object (Q488383)",
+      "coverage": 0.9565,
+      "depth": 0.2292
+    },
+    {
+      "domain": "witch trial (Q19902850)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9565,
+      "depth": 0.2292
+    },
+    {
+      "domain": "witch trial (Q19902850)",
+      "range": "torture (Q132781)",
+      "coverage": 0.7681,
+      "depth": 0.3542
+    },
+    {
+      "domain": "local trial (Q112765848)",
+      "range": "object (Q488383)",
+      "coverage": 0.587,
+      "depth": 0.2625
+    },
+    {
+      "domain": "local trial (Q112765848)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.587,
+      "depth": 0.2625
+    }
+  ]
+}

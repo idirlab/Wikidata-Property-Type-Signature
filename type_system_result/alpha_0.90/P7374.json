@@ -1,0 +1,27 @@
+{
+  "pid": "P7374",
+  "property_label": "educational stage",
+  "tau": 0.5,
+  "n_candidates": 546,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational facility (Q20860083)",
+    "range": "educational stage (Q18189)",
+    "coverage": 0.8549,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "educational stage (Q18189)",
+      "coverage": 0.8549,
+      "depth": 0.4444
+    },
+    {
+      "domain": "educational facility (Q20860083)",
+      "range": "type of educational institution in France (Q127806867)",
+      "coverage": 0.7317,
+      "depth": 0.5
+    }
+  ]
+}

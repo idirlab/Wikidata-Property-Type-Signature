@@ -1,0 +1,87 @@
+{
+  "pid": "P3501",
+  "property_label": "Christian liturgical rite",
+  "tau": 0.5,
+  "n_candidates": 3600,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographical feature (Q618123)",
+    "range": "rite (Q628455)",
+    "coverage": 0.9458,
+    "depth": 0.35
+  },
+  "skyline": [
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "rite (Q628455)",
+      "coverage": 0.9458,
+      "depth": 0.35
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "liturgy (Q172331)",
+      "coverage": 0.9443,
+      "depth": 0.35
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "rite (Q628455)",
+      "coverage": 0.9441,
+      "depth": 0.35
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "liturgy (Q172331)",
+      "coverage": 0.9426,
+      "depth": 0.35
+    },
+    {
+      "domain": "church building (Q16970)",
+      "range": "rite (Q628455)",
+      "coverage": 0.7898,
+      "depth": 0.4167
+    },
+    {
+      "domain": "church building (Q16970)",
+      "range": "liturgy (Q172331)",
+      "coverage": 0.7889,
+      "depth": 0.4167
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "rite (Q628455)",
+      "coverage": 0.9462,
+      "depth": 0.3167
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "liturgy (Q172331)",
+      "coverage": 0.9444,
+      "depth": 0.3167
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "rite (Q628455)",
+      "coverage": 0.9403,
+      "depth": 0.3167
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "liturgy (Q172331)",
+      "coverage": 0.9389,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "rite (Q628455)",
+      "coverage": 0.9437,
+      "depth": 0.2833
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "liturgy (Q172331)",
+      "coverage": 0.9424,
+      "depth": 0.2833
+    }
+  ]
+}

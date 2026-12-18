@@ -1,0 +1,27 @@
+{
+  "pid": "P241",
+  "property_label": "military branch",
+  "tau": 0.5,
+  "n_candidates": 1188,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "armed organization (Q17149090)",
+    "coverage": 0.8745,
+    "depth": 0.3208
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "armed organization (Q17149090)",
+      "coverage": 0.8745,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "military unit (Q176799)",
+      "coverage": 0.5166,
+      "depth": 0.3542
+    }
+  ]
+}

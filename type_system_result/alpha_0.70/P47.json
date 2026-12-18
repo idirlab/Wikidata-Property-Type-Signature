@@ -1,0 +1,75 @@
+{
+  "pid": "P47",
+  "property_label": "shares border with",
+  "tau": 0.5,
+  "n_candidates": 2692,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "artificial geographic entity (Q27096235)",
+    "range": "artificial geographic entity (Q27096235)",
+    "coverage": 0.9897,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9774,
+      "depth": 0.2
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.97,
+      "depth": 0.2
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.614,
+      "depth": 0.3333
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "administrative territorial entity of a specific level (Q1799794)",
+      "coverage": 0.5972,
+      "depth": 0.3333
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "administrative territorial entity of a specific level (Q1799794)",
+      "coverage": 0.5768,
+      "depth": 0.3333
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.5763,
+      "depth": 0.3333
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "municipality (Q15284)",
+      "coverage": 0.5095,
+      "depth": 0.3333
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "administrative territorial entity of a specific level (Q1799794)",
+      "coverage": 0.5028,
+      "depth": 0.3333
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "municipality (Q15284)",
+      "coverage": 0.5027,
+      "depth": 0.3333
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P10254",
+  "property_label": "associated cadastral district",
+  "tau": 0.5,
+  "n_candidates": 1824,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "cadastral area in the Czech Republic (Q20871353)",
+    "coverage": 0.5087,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "cadastral area in the Czech Republic (Q20871353)",
+      "coverage": 0.5087,
+      "depth": 0.625
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "cadastral area in the Czech Republic (Q20871353)",
+      "coverage": 0.5167,
+      "depth": 0.575
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "cadastral area in the Czech Republic (Q20871353)",
+      "coverage": 0.5437,
+      "depth": 0.525
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "cadastral area in the Czech Republic (Q20871353)",
+      "coverage": 0.6568,
+      "depth": 0.425
+    }
+  ]
+}

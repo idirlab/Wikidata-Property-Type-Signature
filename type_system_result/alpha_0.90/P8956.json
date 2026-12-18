@@ -1,0 +1,57 @@
+{
+  "pid": "P8956",
+  "property_label": "compatible with",
+  "tau": 0.5,
+  "n_candidates": 784,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "video game (Q7889)",
+    "range": "handheld gaming PC model series (Q136352807)",
+    "coverage": 0.5991,
+    "depth": 0.5333
+  },
+  "skyline": [
+    {
+      "domain": "video game (Q7889)",
+      "range": "handheld gaming PC model series (Q136352807)",
+      "coverage": 0.5991,
+      "depth": 0.5333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.8575,
+      "depth": 0.3167
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "work (Q386724)",
+      "coverage": 0.8462,
+      "depth": 0.2667
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "work (Q386724)",
+      "coverage": 0.7571,
+      "depth": 0.3167
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6717,
+      "depth": 0.3167
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8478,
+      "depth": 0.1556
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7589,
+      "depth": 0.2056
+    }
+  ]
+}

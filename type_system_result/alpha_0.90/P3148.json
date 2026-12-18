@@ -1,0 +1,81 @@
+{
+  "pid": "P3148",
+  "property_label": "repeals",
+  "tau": 0.5,
+  "n_candidates": 5796,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "statute (Q820655)",
+    "range": "statute (Q820655)",
+    "coverage": 0.9612,
+    "depth": 0.3833
+  },
+  "skyline": [
+    {
+      "domain": "statute (Q820655)",
+      "range": "statute (Q820655)",
+      "coverage": 0.9612,
+      "depth": 0.3833
+    },
+    {
+      "domain": "legislation (Q49371)",
+      "range": "legislation (Q49371)",
+      "coverage": 0.8391,
+      "depth": 0.3833
+    },
+    {
+      "domain": "instruction (Q12772763)",
+      "range": "statute (Q820655)",
+      "coverage": 0.8849,
+      "depth": 0.35
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.8877,
+      "depth": 0.3208
+    },
+    {
+      "domain": "instruction (Q12772763)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.893,
+      "depth": 0.2875
+    },
+    {
+      "domain": "instruction (Q12772763)",
+      "range": "legislation (Q49371)",
+      "coverage": 0.7911,
+      "depth": 0.35
+    },
+    {
+      "domain": "legal act (Q740464)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.8835,
+      "depth": 0.2875
+    },
+    {
+      "domain": "instruction (Q12772763)",
+      "range": "legal act (Q740464)",
+      "coverage": 0.8793,
+      "depth": 0.2875
+    },
+    {
+      "domain": "legislation (Q49371)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.7949,
+      "depth": 0.3208
+    },
+    {
+      "domain": "act of parliament (Q1076579)",
+      "range": "legislation (Q49371)",
+      "coverage": 0.5382,
+      "depth": 0.45
+    },
+    {
+      "domain": "act of parliament (Q1076579)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.5445,
+      "depth": 0.3875
+    }
+  ]
+}

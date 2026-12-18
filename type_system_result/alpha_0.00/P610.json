@@ -1,0 +1,63 @@
+{
+  "pid": "P610",
+  "property_label": "highest point",
+  "tau": 0.5,
+  "n_candidates": 852,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "region (Q82794)",
+    "range": "mountain (Q8502)",
+    "coverage": 0.7401,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "region (Q82794)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.7401,
+      "depth": 0.4
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.5938,
+      "depth": 0.4
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "mountain (Q8502)",
+      "coverage": 0.5582,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "landform (Q271669)",
+      "coverage": 0.5217,
+      "depth": 0.35
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.5074,
+      "depth": 0.3
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "elevation (Q106589819)",
+      "coverage": 0.5078,
+      "depth": 0.25
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.5005,
+      "depth": 0.25
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.5226,
+      "depth": 0.2
+    }
+  ]
+}

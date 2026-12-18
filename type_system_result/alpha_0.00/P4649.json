@@ -1,0 +1,33 @@
+{
+  "pid": "P4649",
+  "property_label": "identity of subject in context",
+  "tau": 0.5,
+  "n_candidates": 136,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "video game character (Q1569167)",
+    "range": "film character (Q15773347)",
+    "coverage": 1.0,
+    "depth": 1.0
+  },
+  "skyline": [
+    {
+      "domain": "video game character (Q1569167)",
+      "range": "film character (Q15773347)",
+      "coverage": 1.0,
+      "depth": 1.0
+    },
+    {
+      "domain": "video game character (Q1569167)",
+      "range": "fictional profession (Q17305127)",
+      "coverage": 1.0,
+      "depth": 1.0
+    },
+    {
+      "domain": "video game character (Q1569167)",
+      "range": "persona in a work of fiction (Q65048168)",
+      "coverage": 1.0,
+      "depth": 1.0
+    }
+  ]
+}

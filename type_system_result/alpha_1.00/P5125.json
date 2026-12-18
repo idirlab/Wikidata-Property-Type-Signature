@@ -1,0 +1,1131 @@
+{
+  "pid": "P5125",
+  "property_label": "Wikimedia outline",
+  "tau": 0.5,
+  "n_candidates": 3564,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "document (Q49848)",
+    "coverage": 0.8351,
+    "depth": 0.35
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "document (Q49848)",
+      "coverage": 0.8351,
+      "depth": 0.35
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.8321,
+      "depth": 0.35
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.8291,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "document (Q49848)",
+      "coverage": 0.9505,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "document (Q49848)",
+      "coverage": 0.9025,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.946,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.8981,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.943,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.8951,
+      "depth": 0.2833
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "document (Q49848)",
+      "coverage": 0.8366,
+      "depth": 0.3167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "document (Q49848)",
+      "coverage": 0.8801,
+      "depth": 0.2833
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.8336,
+      "depth": 0.3167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.8771,
+      "depth": 0.2833
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.8306,
+      "depth": 0.3167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.8741,
+      "depth": 0.2833
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "document (Q49848)",
+      "coverage": 0.7961,
+      "depth": 0.3167
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.8336,
+      "depth": 0.2875
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.7931,
+      "depth": 0.3167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "document (Q49848)",
+      "coverage": 0.8381,
+      "depth": 0.2833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.8321,
+      "depth": 0.2875
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.7901,
+      "depth": 0.3167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.8351,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.8321,
+      "depth": 0.2833
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "document (Q49848)",
+      "coverage": 0.7751,
+      "depth": 0.3167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.949,
+      "depth": 0.1875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.7721,
+      "depth": 0.3167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.9475,
+      "depth": 0.1875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.901,
+      "depth": 0.2208
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.8996,
+      "depth": 0.2208
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.7691,
+      "depth": 0.3167
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "work (Q386724)",
+      "coverage": 0.8351,
+      "depth": 0.2542
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.8336,
+      "depth": 0.2542
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work (Q386724)",
+      "coverage": 0.8786,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.8771,
+      "depth": 0.2208
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "document (Q49848)",
+      "coverage": 0.5547,
+      "depth": 0.45
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5532,
+      "depth": 0.45
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5502,
+      "depth": 0.45
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "document (Q49848)",
+      "coverage": 0.5907,
+      "depth": 0.4167
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5892,
+      "depth": 0.4167
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "document (Q49848)",
+      "coverage": 0.5892,
+      "depth": 0.4167
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5877,
+      "depth": 0.4167
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5862,
+      "depth": 0.4167
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5847,
+      "depth": 0.4167
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "work (Q386724)",
+      "coverage": 0.7946,
+      "depth": 0.2542
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.7931,
+      "depth": 0.2542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "work (Q386724)",
+      "coverage": 0.8366,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.8351,
+      "depth": 0.2208
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "work (Q386724)",
+      "coverage": 0.7736,
+      "depth": 0.2542
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.7721,
+      "depth": 0.2542
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "document (Q49848)",
+      "coverage": 0.6327,
+      "depth": 0.35
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.6312,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "document (Q49848)",
+      "coverage": 0.7196,
+      "depth": 0.2833
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.6282,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.7181,
+      "depth": 0.2833
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5367,
+      "depth": 0.4167
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.7151,
+      "depth": 0.2833
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5337,
+      "depth": 0.4167
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "document (Q49848)",
+      "coverage": 0.5667,
+      "depth": 0.3833
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5652,
+      "depth": 0.3833
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5622,
+      "depth": 0.3833
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "work (Q386724)",
+      "coverage": 0.5532,
+      "depth": 0.3875
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5517,
+      "depth": 0.3875
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "document (Q49848)",
+      "coverage": 0.5562,
+      "depth": 0.3833
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "document (Q49848)",
+      "coverage": 0.5547,
+      "depth": 0.3833
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5547,
+      "depth": 0.3833
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "document (Q49848)",
+      "coverage": 0.5997,
+      "depth": 0.35
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5532,
+      "depth": 0.3833
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "document (Q49848)",
+      "coverage": 0.5532,
+      "depth": 0.3833
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5982,
+      "depth": 0.35
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5517,
+      "depth": 0.3833
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5517,
+      "depth": 0.3833
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5502,
+      "depth": 0.3833
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5952,
+      "depth": 0.35
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "work (Q386724)",
+      "coverage": 0.5892,
+      "depth": 0.3542
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5487,
+      "depth": 0.3833
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5877,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "work (Q386724)",
+      "coverage": 0.5877,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5862,
+      "depth": 0.3542
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "document (Q49848)",
+      "coverage": 0.5907,
+      "depth": 0.35
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "document (Q49848)",
+      "coverage": 0.6357,
+      "depth": 0.3167
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5892,
+      "depth": 0.35
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.6342,
+      "depth": 0.3167
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5862,
+      "depth": 0.35
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.6312,
+      "depth": 0.3167
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "document (Q49848)",
+      "coverage": 0.5847,
+      "depth": 0.35
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5832,
+      "depth": 0.35
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5802,
+      "depth": 0.35
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8351,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9505,
+      "depth": 0.0625
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "document (Q49848)",
+      "coverage": 0.5592,
+      "depth": 0.35
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5577,
+      "depth": 0.35
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9025,
+      "depth": 0.0958
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "document (Q49848)",
+      "coverage": 0.5562,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "document (Q49848)",
+      "coverage": 0.6012,
+      "depth": 0.3167
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5547,
+      "depth": 0.35
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5547,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5997,
+      "depth": 0.3167
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5517,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5967,
+      "depth": 0.3167
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "work (Q386724)",
+      "coverage": 0.6312,
+      "depth": 0.2875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.6297,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "work (Q386724)",
+      "coverage": 0.7181,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.7166,
+      "depth": 0.2208
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "work (Q386724)",
+      "coverage": 0.5352,
+      "depth": 0.3542
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8366,
+      "depth": 0.1292
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8801,
+      "depth": 0.0958
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "work (Q386724)",
+      "coverage": 0.5652,
+      "depth": 0.3208
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5637,
+      "depth": 0.3208
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "work (Q386724)",
+      "coverage": 0.5547,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "work (Q386724)",
+      "coverage": 0.5532,
+      "depth": 0.3208
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5532,
+      "depth": 0.3208
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "work (Q386724)",
+      "coverage": 0.5982,
+      "depth": 0.2875
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5517,
+      "depth": 0.3208
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "work (Q386724)",
+      "coverage": 0.5517,
+      "depth": 0.3208
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5967,
+      "depth": 0.2875
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5502,
+      "depth": 0.3208
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "work (Q386724)",
+      "coverage": 0.5892,
+      "depth": 0.2875
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "work (Q386724)",
+      "coverage": 0.6342,
+      "depth": 0.2542
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5877,
+      "depth": 0.2875
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.6327,
+      "depth": 0.2542
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "work (Q386724)",
+      "coverage": 0.5832,
+      "depth": 0.2875
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "document (Q49848)",
+      "coverage": 0.5877,
+      "depth": 0.2833
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5817,
+      "depth": 0.2875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8366,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7961,
+      "depth": 0.1292
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5862,
+      "depth": 0.2833
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5832,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8381,
+      "depth": 0.0958
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "document (Q49848)",
+      "coverage": 0.5697,
+      "depth": 0.2833
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "outline (Q1531349)",
+      "coverage": 0.5682,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.952,
+      "depth": 0.0
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7751,
+      "depth": 0.1292
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "Wikimedia outline article (Q26884324)",
+      "coverage": 0.5652,
+      "depth": 0.2833
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.904,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "work (Q386724)",
+      "coverage": 0.5577,
+      "depth": 0.2875
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5562,
+      "depth": 0.2875
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "work (Q386724)",
+      "coverage": 0.5547,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "work (Q386724)",
+      "coverage": 0.5997,
+      "depth": 0.2542
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5532,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5982,
+      "depth": 0.2542
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8381,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8816,
+      "depth": 0.0333
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5547,
+      "depth": 0.2625
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5907,
+      "depth": 0.2292
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5892,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7976,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "work (Q386724)",
+      "coverage": 0.5862,
+      "depth": 0.2208
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5847,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8396,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "work (Q386724)",
+      "coverage": 0.5682,
+      "depth": 0.2208
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7766,
+      "depth": 0.0667
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "Wikimedia list article (Q13406463)",
+      "coverage": 0.5667,
+      "depth": 0.2208
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6327,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7196,
+      "depth": 0.0958
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5667,
+      "depth": 0.1958
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5562,
+      "depth": 0.2
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5562,
+      "depth": 0.1958
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5547,
+      "depth": 0.1958
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5997,
+      "depth": 0.1625
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5532,
+      "depth": 0.1958
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5922,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5907,
+      "depth": 0.1625
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6357,
+      "depth": 0.1292
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5847,
+      "depth": 0.1625
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5592,
+      "depth": 0.1625
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5562,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6012,
+      "depth": 0.1292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6342,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7211,
+      "depth": 0.0333
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5382,
+      "depth": 0.1667
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5682,
+      "depth": 0.1333
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5577,
+      "depth": 0.1333
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5562,
+      "depth": 0.1333
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6012,
+      "depth": 0.1
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5547,
+      "depth": 0.1333
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5922,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6372,
+      "depth": 0.0667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5862,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5877,
+      "depth": 0.0958
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5697,
+      "depth": 0.0958
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5607,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5577,
+      "depth": 0.1
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6027,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5892,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5712,
+      "depth": 0.0333
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P13046",
+  "property_label": "publication type of scholarly work",
+  "tau": 0.5,
+  "n_candidates": 3225,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "scholarly article (Q13442814)",
+    "range": "scientific publication (Q591041)",
+    "coverage": 0.9771,
+    "depth": 0.4111
+  },
+  "skyline": [
+    {
+      "domain": "scholarly article (Q13442814)",
+      "range": "scientific publication (Q591041)",
+      "coverage": 0.9771,
+      "depth": 0.4111
+    },
+    {
+      "domain": "scholarly article (Q13442814)",
+      "range": "genre (Q483394)",
+      "coverage": 0.9772,
+      "depth": 0.3556
+    }
+  ]
+}

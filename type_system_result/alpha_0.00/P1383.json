@@ -1,0 +1,33 @@
+{
+  "pid": "P1383",
+  "property_label": "contains settlement",
+  "tau": 0.5,
+  "n_candidates": 1915,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "LAU 2 (Q11618417)",
+    "range": "human settlement (Q486972)",
+    "coverage": 0.5106,
+    "depth": 0.5708
+  },
+  "skyline": [
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "human settlement (Q486972)",
+      "coverage": 0.5106,
+      "depth": 0.5708
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "human settlement (Q486972)",
+      "coverage": 0.5687,
+      "depth": 0.4458
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "rural settlement (Q10354598)",
+      "coverage": 0.5025,
+      "depth": 0.4792
+    }
+  ]
+}

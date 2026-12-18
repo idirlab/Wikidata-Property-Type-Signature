@@ -1,0 +1,45 @@
+{
+  "pid": "P13338",
+  "property_label": "thesis submitted for degree",
+  "tau": 0.5,
+  "n_candidates": 1890,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "thesis (Q1266946)",
+    "range": "means (Q12774177)",
+    "coverage": 0.9903,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "thesis (Q1266946)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9903,
+      "depth": 0.5
+    },
+    {
+      "domain": "thesis (Q1266946)",
+      "range": "qualification (Q4218455)",
+      "coverage": 0.9903,
+      "depth": 0.375
+    },
+    {
+      "domain": "doctoral thesis (Q187685)",
+      "range": "postgraduate diploma (Q117085740)",
+      "coverage": 0.8409,
+      "depth": 0.5
+    },
+    {
+      "domain": "thesis (Q1266946)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9903,
+      "depth": 0.25
+    },
+    {
+      "domain": "thesis (Q1266946)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9903,
+      "depth": 0.1875
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "pid": "P8026",
+  "property_label": "LiverTox likelihood score",
+  "tau": 0.5,
+  "n_candidates": 266,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "LiverTox toxicity likelihood category (Q112845071)",
+    "coverage": 0.8525,
+    "depth": 0.5673
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.8525,
+      "depth": 0.5673
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.9481,
+      "depth": 0.4904
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.8639,
+      "depth": 0.5288
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.8525,
+      "depth": 0.5048
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.9481,
+      "depth": 0.4279
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.9611,
+      "depth": 0.4135
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.9498,
+      "depth": 0.4135
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "LiverTox toxicity likelihood category (Q112845071)",
+      "coverage": 0.9968,
+      "depth": 0.375
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.8639,
+      "depth": 0.4663
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.9611,
+      "depth": 0.351
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.9498,
+      "depth": 0.351
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "rating scale (Q7295720)",
+      "coverage": 0.9968,
+      "depth": 0.3125
+    }
+  ]
+}

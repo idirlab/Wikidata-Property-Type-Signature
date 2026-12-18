@@ -1,0 +1,39 @@
+{
+  "pid": "P3858",
+  "property_label": "route diagram template",
+  "tau": 0.5,
+  "n_candidates": 4350,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "architectural structure (Q811979)",
+    "range": "Wikimedia route diagram (Q17146139)",
+    "coverage": 0.8123,
+    "depth": 0.3472
+  },
+  "skyline": [
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "Wikimedia route diagram (Q17146139)",
+      "coverage": 0.8123,
+      "depth": 0.3472
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "Wikimedia route diagram (Q17146139)",
+      "coverage": 0.7686,
+      "depth": 0.3472
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "Wikimedia route diagram (Q17146139)",
+      "coverage": 0.8174,
+      "depth": 0.2361
+    },
+    {
+      "domain": "railway line (Q728937)",
+      "range": "Wikimedia route diagram (Q17146139)",
+      "coverage": 0.6129,
+      "depth": 0.4028
+    }
+  ]
+}

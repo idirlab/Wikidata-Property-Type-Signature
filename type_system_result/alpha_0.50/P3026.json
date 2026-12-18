@@ -1,0 +1,57 @@
+{
+  "pid": "P3026",
+  "property_label": "closed on",
+  "tau": 0.5,
+  "n_candidates": 1289,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "point in time with respect to recurrent timeframe (Q14795564)",
+    "coverage": 0.6459,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.6459,
+      "depth": 0.45
+    },
+    {
+      "domain": "museum (Q33506)",
+      "range": "set (Q36161)",
+      "coverage": 0.5664,
+      "depth": 0.5
+    },
+    {
+      "domain": "museum (Q33506)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5646,
+      "depth": 0.5
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "set (Q36161)",
+      "coverage": 0.5294,
+      "depth": 0.45
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5266,
+      "depth": 0.45
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.5483,
+      "depth": 0.4
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.6107,
+      "depth": 0.3
+    }
+  ]
+}

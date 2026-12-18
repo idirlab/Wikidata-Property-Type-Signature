@@ -1,0 +1,405 @@
+{
+  "pid": "P1419",
+  "property_label": "shape",
+  "tau": 0.5,
+  "n_candidates": 120,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "set (Q36161)",
+    "coverage": 0.934,
+    "depth": 0.2818
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "set (Q36161)",
+      "coverage": 0.934,
+      "depth": 0.2818
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "geometric object (Q123410745)",
+      "coverage": 0.9297,
+      "depth": 0.2697
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "shape (Q207961)",
+      "coverage": 0.929,
+      "depth": 0.2697
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "set (Q36161)",
+      "coverage": 0.934,
+      "depth": 0.2485
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "geometric object (Q123410745)",
+      "coverage": 0.9346,
+      "depth": 0.2364
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "shape (Q207961)",
+      "coverage": 0.9339,
+      "depth": 0.2364
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "property (Q937228)",
+      "coverage": 0.93,
+      "depth": 0.2242
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9299,
+      "depth": 0.2242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "set (Q36161)",
+      "coverage": 0.9429,
+      "depth": 0.2152
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "set (Q36161)",
+      "coverage": 0.938,
+      "depth": 0.2152
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "geometric object (Q123410745)",
+      "coverage": 0.9347,
+      "depth": 0.203
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "work (Q386724)",
+      "coverage": 0.7453,
+      "depth": 0.2697
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "property (Q937228)",
+      "coverage": 0.935,
+      "depth": 0.1909
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9349,
+      "depth": 0.1909
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9478,
+      "depth": 0.1818
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "locus (Q211548)",
+      "coverage": 0.9477,
+      "depth": 0.1818
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9301,
+      "depth": 0.1788
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geometric object (Q123410745)",
+      "coverage": 0.9435,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "shape (Q207961)",
+      "coverage": 0.9428,
+      "depth": 0.1697
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geometric object (Q123410745)",
+      "coverage": 0.9387,
+      "depth": 0.1697
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "shape (Q207961)",
+      "coverage": 0.9379,
+      "depth": 0.1697
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.7462,
+      "depth": 0.2364
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "property (Q937228)",
+      "coverage": 0.935,
+      "depth": 0.1576
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.935,
+      "depth": 0.1576
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7454,
+      "depth": 0.2242
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "separator (Q135899982)",
+      "coverage": 0.7445,
+      "depth": 0.2242
+    },
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "sign (Q3695082)",
+      "coverage": 0.7445,
+      "depth": 0.2242
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9353,
+      "depth": 0.1455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geometric object (Q123410745)",
+      "coverage": 0.9485,
+      "depth": 0.1364
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "shape (Q207961)",
+      "coverage": 0.9477,
+      "depth": 0.1364
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.944,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9439,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.9392,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.939,
+      "depth": 0.1242
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7463,
+      "depth": 0.1909
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "sign (Q3695082)",
+      "coverage": 0.7453,
+      "depth": 0.1909
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "separator (Q135899982)",
+      "coverage": 0.7452,
+      "depth": 0.1909
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9353,
+      "depth": 0.1121
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9353,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work (Q386724)",
+      "coverage": 0.7463,
+      "depth": 0.1697
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.7463,
+      "depth": 0.1697
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.949,
+      "depth": 0.0909
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9489,
+      "depth": 0.0909
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9444,
+      "depth": 0.0788
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9395,
+      "depth": 0.0788
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.7463,
+      "depth": 0.1455
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9353,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.7475,
+      "depth": 0.1364
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7465,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7464,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "sign (Q3695082)",
+      "coverage": 0.7454,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sign (Q3695082)",
+      "coverage": 0.7454,
+      "depth": 0.1242
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "separator (Q135899982)",
+      "coverage": 0.7453,
+      "depth": 0.1242
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "separator (Q135899982)",
+      "coverage": 0.7453,
+      "depth": 0.1242
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9495,
+      "depth": 0.0455
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "object (Q488383)",
+      "coverage": 0.7464,
+      "depth": 0.1121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9445,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9396,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7476,
+      "depth": 0.0909
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sign (Q3695082)",
+      "coverage": 0.7465,
+      "depth": 0.0909
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "separator (Q135899982)",
+      "coverage": 0.7464,
+      "depth": 0.0909
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.7467,
+      "depth": 0.0788
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.7465,
+      "depth": 0.0788
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9497,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.748,
+      "depth": 0.0455
+    }
+  ]
+}

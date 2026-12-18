@@ -1,0 +1,45 @@
+{
+  "pid": "P200",
+  "property_label": "inflows",
+  "tau": 0.5,
+  "n_candidates": 1564,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "landform (Q271669)",
+    "range": "watercourse (Q355304)",
+    "coverage": 0.8305,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "landform (Q271669)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.8305,
+      "depth": 0.3667
+    },
+    {
+      "domain": "lake (Q23397)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.6586,
+      "depth": 0.4167
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.9518,
+      "depth": 0.2667
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "river (Q4022)",
+      "coverage": 0.6042,
+      "depth": 0.4083
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "river (Q4022)",
+      "coverage": 0.6826,
+      "depth": 0.3083
+    }
+  ]
+}

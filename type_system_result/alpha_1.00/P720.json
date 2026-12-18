@@ -1,0 +1,39 @@
+{
+  "pid": "P720",
+  "property_label": "asteroid spectral type",
+  "tau": 0.5,
+  "n_candidates": 255,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "asteroid (Q3863)",
+    "range": "asteroid spectral type (Q1750705)",
+    "coverage": 0.9983,
+    "depth": 0.85
+  },
+  "skyline": [
+    {
+      "domain": "asteroid (Q3863)",
+      "range": "asteroid spectral type (Q1750705)",
+      "coverage": 0.9983,
+      "depth": 0.85
+    },
+    {
+      "domain": "small Solar System body (Q193275)",
+      "range": "asteroid spectral type (Q1750705)",
+      "coverage": 0.9996,
+      "depth": 0.8
+    },
+    {
+      "domain": "minor planet (Q1022867)",
+      "range": "asteroid spectral type (Q1750705)",
+      "coverage": 0.9992,
+      "depth": 0.8
+    },
+    {
+      "domain": "substellar object (Q3132741)",
+      "range": "asteroid spectral type (Q1750705)",
+      "coverage": 1.0,
+      "depth": 0.75
+    }
+  ]
+}

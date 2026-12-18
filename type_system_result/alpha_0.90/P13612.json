@@ -1,0 +1,27 @@
+{
+  "pid": "P13612",
+  "property_label": "\\u200Ebreed belongs to taxon",
+  "tau": 0.5,
+  "n_candidates": 30,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "group or class of living things (Q21871294)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.7403,
+    "depth": 0.3364
+  },
+  "skyline": [
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7403,
+      "depth": 0.3364
+    },
+    {
+      "domain": "breed (Q38829)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6298,
+      "depth": 0.3818
+    }
+  ]
+}

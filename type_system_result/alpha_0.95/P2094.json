@@ -1,0 +1,39 @@
+{
+  "pid": "P2094",
+  "property_label": "competition class",
+  "tau": 0.5,
+  "n_candidates": 608,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports competition (Q13406554)",
+    "range": "competition class (Q10708051)",
+    "coverage": 0.8538,
+    "depth": 0.5222
+  },
+  "skyline": [
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "competition class (Q10708051)",
+      "coverage": 0.8538,
+      "depth": 0.5222
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "classification in sports (Q1744559)",
+      "coverage": 0.9314,
+      "depth": 0.4667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "competition class (Q10708051)",
+      "coverage": 0.7718,
+      "depth": 0.5556
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "classification in sports (Q1744559)",
+      "coverage": 0.8403,
+      "depth": 0.5
+    }
+  ]
+}

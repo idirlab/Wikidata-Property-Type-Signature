@@ -1,0 +1,51 @@
+{
+  "pid": "P2682",
+  "property_label": "is verso of",
+  "tau": 0.5,
+  "n_candidates": 324,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "two-dimensional visual artwork (Q110304307)",
+    "range": "two-dimensional visual artwork (Q110304307)",
+    "coverage": 0.7122,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "two-dimensional visual artwork (Q110304307)",
+      "range": "two-dimensional visual artwork (Q110304307)",
+      "coverage": 0.7122,
+      "depth": 0.625
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "visual artwork (Q4502142)",
+      "coverage": 0.8265,
+      "depth": 0.5
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9939,
+      "depth": 0.375
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.9571,
+      "depth": 0.375
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "work of art (Q838948)",
+      "coverage": 0.9551,
+      "depth": 0.375
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "work of art (Q838948)",
+      "coverage": 0.951,
+      "depth": 0.375
+    }
+  ]
+}

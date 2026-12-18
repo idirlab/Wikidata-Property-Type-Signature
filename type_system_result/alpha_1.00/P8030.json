@@ -1,0 +1,141 @@
+{
+  "pid": "P8030",
+  "property_label": "military size designation",
+  "tau": 0.5,
+  "n_candidates": 252,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "contributing factor (Q18603648)",
+    "range": "military unit size class (Q21506450)",
+    "coverage": 0.7649,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7649,
+      "depth": 0.5625
+    },
+    {
+      "domain": "military organization (Q15627509)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7632,
+      "depth": 0.5625
+    },
+    {
+      "domain": "organizational subdivision (Q9261468)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7624,
+      "depth": 0.5625
+    },
+    {
+      "domain": "military unit (Q176799)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7616,
+      "depth": 0.5625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.9909,
+      "depth": 0.3625
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.9901,
+      "depth": 0.3625
+    },
+    {
+      "domain": "armed organization (Q17149090)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.764,
+      "depth": 0.5125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.9934,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7665,
+      "depth": 0.4625
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7657,
+      "depth": 0.4125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7682,
+      "depth": 0.3625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9917,
+      "depth": 0.1125
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9909,
+      "depth": 0.1125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9942,
+      "depth": 0.0625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9926,
+      "depth": 0.05
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9917,
+      "depth": 0.05
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.995,
+      "depth": 0.0
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7673,
+      "depth": 0.1625
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7673,
+      "depth": 0.15
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7682,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.769,
+      "depth": 0.05
+    }
+  ]
+}

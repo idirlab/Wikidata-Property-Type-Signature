@@ -1,0 +1,69 @@
+{
+  "pid": "P11385",
+  "property_label": "camera lens",
+  "tau": 0.5,
+  "n_candidates": 576,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "camera model (Q20888659)",
+    "range": "goods (Q28877)",
+    "coverage": 0.9048,
+    "depth": 0.7167
+  },
+  "skyline": [
+    {
+      "domain": "camera model (Q20888659)",
+      "range": "goods (Q28877)",
+      "coverage": 0.9048,
+      "depth": 0.7167
+    },
+    {
+      "domain": "camera model (Q20888659)",
+      "range": "lens model (Q109672300)",
+      "coverage": 0.619,
+      "depth": 0.9167
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "lens model (Q109672300)",
+      "coverage": 0.6667,
+      "depth": 0.75
+    },
+    {
+      "domain": "camera model (Q20888659)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9048,
+      "depth": 0.5167
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 1.0,
+      "depth": 0.35
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7143,
+      "depth": 0.55
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "lens model (Q109672300)",
+      "coverage": 0.6667,
+      "depth": 0.5833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 1.0,
+      "depth": 0.1833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7143,
+      "depth": 0.3833
+    }
+  ]
+}

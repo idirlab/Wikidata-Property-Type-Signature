@@ -1,0 +1,45 @@
+{
+  "pid": "P1620",
+  "property_label": "plaintiff",
+  "tau": 0.5,
+  "n_candidates": 4949,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal case (Q2334719)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9188,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9188,
+      "depth": 0.4
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7564,
+      "depth": 0.4333
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "object (Q488383)",
+      "coverage": 0.9826,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8231,
+      "depth": 0.3
+    },
+    {
+      "domain": "decision of the Supreme Court of the United States (Q19692072)",
+      "range": "state (Q7275)",
+      "coverage": 0.5603,
+      "depth": 0.45
+    }
+  ]
+}

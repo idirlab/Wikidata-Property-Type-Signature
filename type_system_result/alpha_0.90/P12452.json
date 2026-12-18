@@ -1,0 +1,33 @@
+{
+  "pid": "P12452",
+  "property_label": "appeals to",
+  "tau": 0.5,
+  "n_candidates": 957,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "court (Q41487)",
+    "range": "court (Q41487)",
+    "coverage": 0.9696,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "court (Q41487)",
+      "range": "court (Q41487)",
+      "coverage": 0.9696,
+      "depth": 0.5556
+    },
+    {
+      "domain": "local court (Germany) (Q480477)",
+      "range": "court (Q41487)",
+      "coverage": 0.5052,
+      "depth": 0.6667
+    },
+    {
+      "domain": "trial court (Q3125101)",
+      "range": "court (Q41487)",
+      "coverage": 0.5621,
+      "depth": 0.6111
+    }
+  ]
+}

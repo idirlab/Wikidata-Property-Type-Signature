@@ -1,0 +1,51 @@
+{
+  "pid": "P4934",
+  "property_label": "calculated from",
+  "tau": 0.5,
+  "n_candidates": 1440,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "width to height aspect ratio (Q20970434)",
+    "range": "integer (Q12503)",
+    "coverage": 0.5513,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "width to height aspect ratio (Q20970434)",
+      "range": "integer (Q12503)",
+      "coverage": 0.5513,
+      "depth": 0.5625
+    },
+    {
+      "domain": "width to height aspect ratio (Q20970434)",
+      "range": "figurate number (Q1130510)",
+      "coverage": 0.5166,
+      "depth": 0.3958
+    },
+    {
+      "domain": "width to height aspect ratio (Q20970434)",
+      "range": "Q28920044 (Q28920044)",
+      "coverage": 0.5513,
+      "depth": 0.3542
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6639,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6523,
+      "depth": 0.1875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7053,
+      "depth": 0.1042
+    }
+  ]
+}

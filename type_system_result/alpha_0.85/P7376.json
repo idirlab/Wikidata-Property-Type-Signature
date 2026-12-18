@@ -1,0 +1,45 @@
+{
+  "pid": "P7376",
+  "property_label": "worn by",
+  "tau": 0.5,
+  "n_candidates": 28,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "continuant (Q103940464)",
+    "coverage": 0.505,
+    "depth": 0.2333
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.505,
+      "depth": 0.2333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5,
+      "depth": 0.1778
+    },
+    {
+      "domain": "clothing (Q11460)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5151,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7437,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.5101,
+      "depth": 0.0333
+    }
+  ]
+}

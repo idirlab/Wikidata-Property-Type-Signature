@@ -1,0 +1,1641 @@
+{
+  "pid": "P4614",
+  "property_label": "drainage basin",
+  "tau": 0.5,
+  "n_candidates": 963,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "material entity (Q53617407)",
+    "range": "region (Q82794)",
+    "coverage": 0.9674,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "region (Q82794)",
+      "coverage": 0.9674,
+      "depth": 0.45
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8487,
+      "depth": 0.5125
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.848,
+      "depth": 0.5125
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7524,
+      "depth": 0.5625
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7523,
+      "depth": 0.5625
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.7519,
+      "depth": 0.5625
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.7518,
+      "depth": 0.5625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "region (Q82794)",
+      "coverage": 0.9759,
+      "depth": 0.4
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "region (Q82794)",
+      "coverage": 0.9756,
+      "depth": 0.4
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "region (Q82794)",
+      "coverage": 0.9752,
+      "depth": 0.4
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "region (Q82794)",
+      "coverage": 0.9673,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8571,
+      "depth": 0.4625
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9679,
+      "depth": 0.3875
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8569,
+      "depth": 0.4625
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8567,
+      "depth": 0.4625
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9675,
+      "depth": 0.3875
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9674,
+      "depth": 0.3875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8564,
+      "depth": 0.4625
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8562,
+      "depth": 0.4625
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.856,
+      "depth": 0.4625
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "region (Q82794)",
+      "coverage": 0.7973,
+      "depth": 0.5
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "region (Q82794)",
+      "coverage": 0.7972,
+      "depth": 0.5
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8487,
+      "depth": 0.4625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.848,
+      "depth": 0.4625
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7664,
+      "depth": 0.5125
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.7658,
+      "depth": 0.5125
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8544,
+      "depth": 0.45
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7581,
+      "depth": 0.5125
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.7575,
+      "depth": 0.5125
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7548,
+      "depth": 0.5
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7548,
+      "depth": 0.5
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "region (Q82794)",
+      "coverage": 0.9674,
+      "depth": 0.35
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "region (Q82794)",
+      "coverage": 0.9612,
+      "depth": 0.35
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "region (Q82794)",
+      "coverage": 0.8117,
+      "depth": 0.45
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9764,
+      "depth": 0.3375
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9761,
+      "depth": 0.3375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9761,
+      "depth": 0.3375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.976,
+      "depth": 0.3375
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9758,
+      "depth": 0.3375
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9757,
+      "depth": 0.3375
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9757,
+      "depth": 0.3375
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9754,
+      "depth": 0.3375
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9753,
+      "depth": 0.3375
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "region (Q82794)",
+      "coverage": 0.8031,
+      "depth": 0.45
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9679,
+      "depth": 0.3375
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9675,
+      "depth": 0.3375
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9674,
+      "depth": 0.3375
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8487,
+      "depth": 0.4125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.848,
+      "depth": 0.4125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8628,
+      "depth": 0.4
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8626,
+      "depth": 0.4
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8624,
+      "depth": 0.4
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8431,
+      "depth": 0.4125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8424,
+      "depth": 0.4125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7665,
+      "depth": 0.4625
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.766,
+      "depth": 0.4625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8543,
+      "depth": 0.4
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7977,
+      "depth": 0.4375
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7976,
+      "depth": 0.4375
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7973,
+      "depth": 0.4375
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7688,
+      "depth": 0.45
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.855,
+      "depth": 0.3875
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7605,
+      "depth": 0.45
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "region (Q82794)",
+      "coverage": 0.9764,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "region (Q82794)",
+      "coverage": 0.9757,
+      "depth": 0.3
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "region (Q82794)",
+      "coverage": 0.9747,
+      "depth": 0.3
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "depression (Q190429)",
+      "coverage": 0.5815,
+      "depth": 0.5625
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.581,
+      "depth": 0.5625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "region (Q82794)",
+      "coverage": 0.9684,
+      "depth": 0.3
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7239,
+      "depth": 0.4625
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.7234,
+      "depth": 0.4625
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "region (Q82794)",
+      "coverage": 0.8119,
+      "depth": 0.4
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7553,
+      "depth": 0.4375
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7553,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8573,
+      "depth": 0.3625
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "depression (Q190429)",
+      "coverage": 0.857,
+      "depth": 0.3625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9679,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8567,
+      "depth": 0.3625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9676,
+      "depth": 0.2875
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9674,
+      "depth": 0.2875
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8563,
+      "depth": 0.3625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8563,
+      "depth": 0.3625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8556,
+      "depth": 0.3625
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "depression (Q190429)",
+      "coverage": 0.6312,
+      "depth": 0.5125
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.6308,
+      "depth": 0.5125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9617,
+      "depth": 0.2875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9614,
+      "depth": 0.2875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9613,
+      "depth": 0.2875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8497,
+      "depth": 0.3625
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8121,
+      "depth": 0.3875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.849,
+      "depth": 0.3625
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8118,
+      "depth": 0.3875
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8117,
+      "depth": 0.3875
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8035,
+      "depth": 0.3875
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8032,
+      "depth": 0.3875
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8031,
+      "depth": 0.3875
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8544,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "region (Q82794)",
+      "coverage": 0.9977,
+      "depth": 0.25
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8487,
+      "depth": 0.35
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8634,
+      "depth": 0.3375
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8632,
+      "depth": 0.3375
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.863,
+      "depth": 0.3375
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "region (Q82794)",
+      "coverage": 0.917,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "landform (Q271669)",
+      "coverage": 0.769,
+      "depth": 0.4
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9679,
+      "depth": 0.2625
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9676,
+      "depth": 0.2625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.855,
+      "depth": 0.3375
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8127,
+      "depth": 0.3625
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8122,
+      "depth": 0.3625
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "region (Q82794)",
+      "coverage": 0.7512,
+      "depth": 0.4
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7693,
+      "depth": 0.3875
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "region (Q82794)",
+      "coverage": 0.6004,
+      "depth": 0.5
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7256,
+      "depth": 0.4125
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.725,
+      "depth": 0.4125
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "depression (Q190429)",
+      "coverage": 0.5765,
+      "depth": 0.5125
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.761,
+      "depth": 0.3875
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.576,
+      "depth": 0.5125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "depression (Q190429)",
+      "coverage": 0.8681,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.8674,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9769,
+      "depth": 0.2375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9765,
+      "depth": 0.2375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9764,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9762,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9758,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9757,
+      "depth": 0.2375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9752,
+      "depth": 0.2375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9749,
+      "depth": 0.2375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9748,
+      "depth": 0.2375
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "landform (Q271669)",
+      "coverage": 0.5824,
+      "depth": 0.5
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9689,
+      "depth": 0.2375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9686,
+      "depth": 0.2375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9685,
+      "depth": 0.2375
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7251,
+      "depth": 0.4
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "region (Q82794)",
+      "coverage": 0.6502,
+      "depth": 0.45
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8123,
+      "depth": 0.3375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8121,
+      "depth": 0.3375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.812,
+      "depth": 0.3375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "depression (Q190429)",
+      "coverage": 0.7719,
+      "depth": 0.3625
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "drainage basin (Q166620)",
+      "coverage": 0.7714,
+      "depth": 0.3625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "landform (Q271669)",
+      "coverage": 0.863,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8626,
+      "depth": 0.3
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8619,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8553,
+      "depth": 0.3
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "landform (Q271669)",
+      "coverage": 0.6323,
+      "depth": 0.45
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9764,
+      "depth": 0.2125
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9761,
+      "depth": 0.2125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9761,
+      "depth": 0.2125
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9759,
+      "depth": 0.2125
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9757,
+      "depth": 0.2125
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9755,
+      "depth": 0.2125
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9679,
+      "depth": 0.2125
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9676,
+      "depth": 0.2125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.855,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9983,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9979,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9978,
+      "depth": 0.1875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8493,
+      "depth": 0.2875
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "region (Q82794)",
+      "coverage": 0.7535,
+      "depth": 0.35
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7695,
+      "depth": 0.3375
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9173,
+      "depth": 0.2375
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9171,
+      "depth": 0.2375
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.917,
+      "depth": 0.2375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "region (Q82794)",
+      "coverage": 0.8217,
+      "depth": 0.3
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.968,
+      "depth": 0.2
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8178,
+      "depth": 0.3
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "region (Q82794)",
+      "coverage": 0.5946,
+      "depth": 0.45
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7977,
+      "depth": 0.3125
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7976,
+      "depth": 0.3125
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7975,
+      "depth": 0.3125
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7975,
+      "depth": 0.3125
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7514,
+      "depth": 0.3375
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7514,
+      "depth": 0.3375
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7513,
+      "depth": 0.3375
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "region (Q82794)",
+      "coverage": 0.5107,
+      "depth": 0.5
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6005,
+      "depth": 0.4375
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6005,
+      "depth": 0.4375
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.6004,
+      "depth": 0.4375
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7267,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "landform (Q271669)",
+      "coverage": 0.8745,
+      "depth": 0.25
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "landform (Q271669)",
+      "coverage": 0.5774,
+      "depth": 0.45
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5828,
+      "depth": 0.4375
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7255,
+      "depth": 0.3375
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6503,
+      "depth": 0.3875
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6503,
+      "depth": 0.3875
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.6502,
+      "depth": 0.3875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "landform (Q271669)",
+      "coverage": 0.7746,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8637,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8633,
+      "depth": 0.2375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8626,
+      "depth": 0.2375
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9679,
+      "depth": 0.1625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9676,
+      "depth": 0.1625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8559,
+      "depth": 0.2375
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.6325,
+      "depth": 0.3875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9617,
+      "depth": 0.1625
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9614,
+      "depth": 0.1625
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8121,
+      "depth": 0.2625
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8119,
+      "depth": 0.2625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9765,
+      "depth": 0.15
+    },
+    {
+      "domain": "region of space (Q26713767)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9762,
+      "depth": 0.15
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9758,
+      "depth": 0.15
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8035,
+      "depth": 0.2625
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8033,
+      "depth": 0.2625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.968,
+      "depth": 0.15
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7537,
+      "depth": 0.2875
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7536,
+      "depth": 0.2875
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7535,
+      "depth": 0.2875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8221,
+      "depth": 0.2375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8219,
+      "depth": 0.2375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8218,
+      "depth": 0.2375
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8183,
+      "depth": 0.2375
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5947,
+      "depth": 0.3875
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5947,
+      "depth": 0.3875
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5946,
+      "depth": 0.3875
+    },
+    {
+      "domain": "habitat (Q52105)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7978,
+      "depth": 0.25
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7977,
+      "depth": 0.25
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5108,
+      "depth": 0.4375
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5108,
+      "depth": 0.4375
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5107,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8751,
+      "depth": 0.1875
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7272,
+      "depth": 0.2875
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5777,
+      "depth": 0.3875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9769,
+      "depth": 0.1125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9766,
+      "depth": 0.1125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9762,
+      "depth": 0.1125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9759,
+      "depth": 0.1125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9753,
+      "depth": 0.1125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.975,
+      "depth": 0.1125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.969,
+      "depth": 0.1125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9687,
+      "depth": 0.1125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8124,
+      "depth": 0.2125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8122,
+      "depth": 0.2125
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7752,
+      "depth": 0.2375
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.968,
+      "depth": 0.1
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9618,
+      "depth": 0.1
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8122,
+      "depth": 0.2
+    },
+    {
+      "domain": "physico-geographical object (Q20719696)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8036,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9983,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.998,
+      "depth": 0.0625
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9174,
+      "depth": 0.1125
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9172,
+      "depth": 0.1125
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7515,
+      "depth": 0.2125
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7515,
+      "depth": 0.2125
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6006,
+      "depth": 0.3125
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6006,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.977,
+      "depth": 0.05
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9763,
+      "depth": 0.05
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9753,
+      "depth": 0.05
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9691,
+      "depth": 0.05
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6504,
+      "depth": 0.2625
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6504,
+      "depth": 0.2625
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8125,
+      "depth": 0.15
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9984,
+      "depth": 0.0
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7537,
+      "depth": 0.1625
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7537,
+      "depth": 0.1625
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9174,
+      "depth": 0.05
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8221,
+      "depth": 0.1125
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8219,
+      "depth": 0.1125
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5948,
+      "depth": 0.2625
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5947,
+      "depth": 0.2625
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7515,
+      "depth": 0.15
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5109,
+      "depth": 0.3125
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5108,
+      "depth": 0.3125
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6006,
+      "depth": 0.25
+    },
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6504,
+      "depth": 0.2
+    },
+    {
+      "domain": "water area (Q2507626)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7538,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8222,
+      "depth": 0.05
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5948,
+      "depth": 0.2
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5109,
+      "depth": 0.25
+    }
+  ]
+}

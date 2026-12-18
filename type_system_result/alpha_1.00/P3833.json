@@ -1,0 +1,627 @@
+{
+  "pid": "P3833",
+  "property_label": "diaspora",
+  "tau": 0.5,
+  "n_candidates": 550,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "ethnic group (Q41710)",
+    "range": "group of humans (Q16334295)",
+    "coverage": 0.8507,
+    "depth": 0.5458
+  },
+  "skyline": [
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.8507,
+      "depth": 0.5458
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "diaspora (Q133004)",
+      "coverage": 0.8262,
+      "depth": 0.5458
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.8742,
+      "depth": 0.4792
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "population group (Q851990)",
+      "coverage": 0.6525,
+      "depth": 0.6083
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "diaspora (Q133004)",
+      "coverage": 0.8326,
+      "depth": 0.4792
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9104,
+      "depth": 0.4125
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "diaspora (Q133004)",
+      "coverage": 0.8689,
+      "depth": 0.4125
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.8539,
+      "depth": 0.4208
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "population group (Q851990)",
+      "coverage": 0.6599,
+      "depth": 0.5417
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8337,
+      "depth": 0.4208
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8326,
+      "depth": 0.4208
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8294,
+      "depth": 0.4208
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.8273,
+      "depth": 0.4208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.919,
+      "depth": 0.3458
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.8774,
+      "depth": 0.3542
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9371,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "population group (Q851990)",
+      "coverage": 0.6812,
+      "depth": 0.475
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "diaspora (Q133004)",
+      "coverage": 0.8763,
+      "depth": 0.3458
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8507,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8507,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8465,
+      "depth": 0.3542
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.8273,
+      "depth": 0.3583
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.8337,
+      "depth": 0.3542
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "diaspora (Q133004)",
+      "coverage": 0.8881,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.9136,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.887,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.887,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8827,
+      "depth": 0.2875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "population group (Q851990)",
+      "coverage": 0.6898,
+      "depth": 0.4083
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8571,
+      "depth": 0.2958
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.8699,
+      "depth": 0.2875
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8422,
+      "depth": 0.2958
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "object (Q488383)",
+      "coverage": 0.838,
+      "depth": 0.2958
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8284,
+      "depth": 0.2958
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.8348,
+      "depth": 0.2917
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "population group (Q851990)",
+      "coverage": 0.7004,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.9222,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7239,
+      "depth": 0.3458
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8955,
+      "depth": 0.2208
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8817,
+      "depth": 0.2292
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8945,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8902,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.9403,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "diaspora (Q133004)",
+      "coverage": 0.6855,
+      "depth": 0.3458
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8582,
+      "depth": 0.2333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8646,
+      "depth": 0.2292
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.871,
+      "depth": 0.225
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.8774,
+      "depth": 0.2208
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "object (Q488383)",
+      "coverage": 0.8561,
+      "depth": 0.2292
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "population group (Q851990)",
+      "coverage": 0.5682,
+      "depth": 0.4083
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9126,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9115,
+      "depth": 0.1875
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "property (Q937228)",
+      "coverage": 0.6407,
+      "depth": 0.3583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9062,
+      "depth": 0.1875
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8358,
+      "depth": 0.2292
+    },
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.6311,
+      "depth": 0.3583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8891,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.8891,
+      "depth": 0.1875
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9179,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9009,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "object (Q488383)",
+      "coverage": 0.8923,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8827,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9414,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.8795,
+      "depth": 0.1583
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8721,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "property (Q937228)",
+      "coverage": 0.6482,
+      "depth": 0.2917
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.6333,
+      "depth": 0.2917
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.8913,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9275,
+      "depth": 0.0958
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "entity (Q35120)",
+      "coverage": 0.919,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of people (Q134601875)",
+      "coverage": 0.7249,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9104,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.71,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9009,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7058,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7036,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9478,
+      "depth": 0.0625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.6866,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.6866,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8806,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9296,
+      "depth": 0.0625
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "property (Q937228)",
+      "coverage": 0.6695,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.919,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9136,
+      "depth": 0.0625
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.6546,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8923,
+      "depth": 0.0625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9286,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.726,
+      "depth": 0.1583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.6738,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9488,
+      "depth": 0.0
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6887,
+      "depth": 0.1583
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.6791,
+      "depth": 0.1583
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.662,
+      "depth": 0.1583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.549,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.693,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7324,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7217,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.6716,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.7122,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.7111,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.564,
+      "depth": 0.1583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.5469,
+      "depth": 0.1583
+    }
+  ]
+}

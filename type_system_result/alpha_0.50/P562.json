@@ -1,0 +1,27 @@
+{
+  "pid": "P562",
+  "property_label": "central bank/issuer",
+  "tau": 0.5,
+  "n_candidates": 2145,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "coin type (Q113813711)",
+    "range": "human (Q5)",
+    "coverage": 0.671,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "coin type (Q113813711)",
+      "range": "human (Q5)",
+      "coverage": 0.671,
+      "depth": 0.45
+    },
+    {
+      "domain": "coin (Q41207)",
+      "range": "human (Q5)",
+      "coverage": 0.7397,
+      "depth": 0.3875
+    }
+  ]
+}

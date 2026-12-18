@@ -1,0 +1,27 @@
+{
+  "pid": "P4661",
+  "property_label": "reservoir created",
+  "tau": 0.5,
+  "n_candidates": 2556,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "dam (Q12323)",
+    "range": "lake (Q23397)",
+    "coverage": 0.8986,
+    "depth": 0.5982
+  },
+  "skyline": [
+    {
+      "domain": "dam (Q12323)",
+      "range": "lake (Q23397)",
+      "coverage": 0.8986,
+      "depth": 0.5982
+    },
+    {
+      "domain": "dam (Q12323)",
+      "range": "reservoir (Q131681)",
+      "coverage": 0.7948,
+      "depth": 0.6607
+    }
+  ]
+}

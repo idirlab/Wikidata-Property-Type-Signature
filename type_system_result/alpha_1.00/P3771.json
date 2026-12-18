@@ -1,0 +1,93 @@
+{
+  "pid": "P3771",
+  "property_label": "activator of",
+  "tau": 0.5,
+  "n_candidates": 860,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "chemical compound (Q11173)",
+    "range": "gene (Q7187)",
+    "coverage": 0.9977,
+    "depth": 0.5769
+  },
+  "skyline": [
+    {
+      "domain": "chemical compound (Q11173)",
+      "range": "gene (Q7187)",
+      "coverage": 0.9977,
+      "depth": 0.5769
+    },
+    {
+      "domain": "mixture (Q169336)",
+      "range": "gene (Q7187)",
+      "coverage": 0.9977,
+      "depth": 0.5385
+    },
+    {
+      "domain": "non-coding RNA (Q427087)",
+      "range": "gene (Q7187)",
+      "coverage": 0.9971,
+      "depth": 0.4615
+    },
+    {
+      "domain": "chemical compound (Q11173)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9981,
+      "depth": 0.4231
+    },
+    {
+      "domain": "gene product (Q424689)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9974,
+      "depth": 0.4231
+    },
+    {
+      "domain": "mixture (Q169336)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9981,
+      "depth": 0.3846
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "gene (Q7187)",
+      "coverage": 0.9977,
+      "depth": 0.2692
+    },
+    {
+      "domain": "biopolymer (Q422649)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9974,
+      "depth": 0.2308
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "gene (Q7187)",
+      "coverage": 0.9994,
+      "depth": 0.1923
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9997,
+      "depth": 0.1154
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9981,
+      "depth": 0.1154
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9997,
+      "depth": 0.0385
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0
+    }
+  ]
+}

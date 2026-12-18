@@ -1,0 +1,39 @@
+{
+  "pid": "P4968",
+  "property_label": "relevant qualification",
+  "tau": 0.5,
+  "n_candidates": 1005,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "profession (Q28640)",
+    "range": "professional certification (Q16023913)",
+    "coverage": 0.625,
+    "depth": 0.5667
+  },
+  "skyline": [
+    {
+      "domain": "profession (Q28640)",
+      "range": "professional certification (Q16023913)",
+      "coverage": 0.625,
+      "depth": 0.5667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "credential (Q16861606)",
+      "coverage": 0.7552,
+      "depth": 0.4
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "qualification (Q4218455)",
+      "coverage": 0.7812,
+      "depth": 0.2889
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "intangible asset (Q427581)",
+      "coverage": 0.7552,
+      "depth": 0.2889
+    }
+  ]
+}

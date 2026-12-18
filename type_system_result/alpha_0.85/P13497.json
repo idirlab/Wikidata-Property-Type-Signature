@@ -1,0 +1,57 @@
+{
+  "pid": "P13497",
+  "property_label": "interior designer",
+  "tau": 0.5,
+  "n_candidates": 1204,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "artificial physical object (Q8205328)",
+    "range": "human (Q5)",
+    "coverage": 0.8636,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "human (Q5)",
+      "coverage": 0.8636,
+      "depth": 0.3667
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "human (Q5)",
+      "coverage": 0.6364,
+      "depth": 0.4778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "human (Q5)",
+      "coverage": 0.7727,
+      "depth": 0.3667
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "human (Q5)",
+      "coverage": 0.5,
+      "depth": 0.4222
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "human (Q5)",
+      "coverage": 0.5455,
+      "depth": 0.3111
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5,
+      "depth": 0.3111
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.5,
+      "depth": 0.1444
+    }
+  ]
+}

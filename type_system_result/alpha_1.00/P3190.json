@@ -1,0 +1,39 @@
+{
+  "pid": "P3190",
+  "property_label": "innervates",
+  "tau": 0.5,
+  "n_candidates": 8,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "collective entity (Q99527517)",
+    "range": "class (Q5127848)",
+    "coverage": 0.5228,
+    "depth": 0.1625
+  },
+  "skyline": [
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5228,
+      "depth": 0.1625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5444,
+      "depth": 0.1125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5252,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5468,
+      "depth": 0.05
+    }
+  ]
+}

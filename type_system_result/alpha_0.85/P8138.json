@@ -1,0 +1,39 @@
+{
+  "pid": "P8138",
+  "property_label": "located in the statistical territorial entity",
+  "tau": 0.5,
+  "n_candidates": 1700,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographical feature (Q618123)",
+    "range": "statistical territorial entity (Q15042037)",
+    "coverage": 0.972,
+    "depth": 0.4028
+  },
+  "skyline": [
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.972,
+      "depth": 0.4028
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9417,
+      "depth": 0.4028
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9503,
+      "depth": 0.3611
+    },
+    {
+      "domain": "commune of France (Q484170)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.6414,
+      "depth": 0.5278
+    }
+  ]
+}

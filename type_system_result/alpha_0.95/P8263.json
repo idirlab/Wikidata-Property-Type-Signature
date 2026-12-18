@@ -1,0 +1,69 @@
+{
+  "pid": "P8263",
+  "property_label": "curriculum topics",
+  "tau": 0.5,
+  "n_candidates": 1802,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "curriculum (Q207137)",
+    "range": "course (Q600134)",
+    "coverage": 0.7837,
+    "depth": 0.4222
+  },
+  "skyline": [
+    {
+      "domain": "curriculum (Q207137)",
+      "range": "course (Q600134)",
+      "coverage": 0.7837,
+      "depth": 0.4222
+    },
+    {
+      "domain": "curriculum (Q207137)",
+      "range": "work (Q386724)",
+      "coverage": 0.8586,
+      "depth": 0.3667
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.8619,
+      "depth": 0.3556
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "work (Q386724)",
+      "coverage": 0.9368,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "sequence (Q133250)",
+      "coverage": 0.8619,
+      "depth": 0.3222
+    },
+    {
+      "domain": "national curriculum (Q6979578)",
+      "range": "course (Q600134)",
+      "coverage": 0.6223,
+      "depth": 0.4556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.9368,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8702,
+      "depth": 0.1889
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8719,
+      "depth": 0.1556
+    }
+  ]
+}

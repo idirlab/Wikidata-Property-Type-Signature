@@ -1,0 +1,267 @@
+{
+  "pid": "P2846",
+  "property_label": "disabled accessibility",
+  "tau": 0.5,
+  "n_candidates": 136,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "quality (Q1207505)",
+    "coverage": 0.7481,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7481,
+      "depth": 0.4667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.784,
+      "depth": 0.425
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.782,
+      "depth": 0.425
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7575,
+      "depth": 0.425
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7575,
+      "depth": 0.425
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7572,
+      "depth": 0.425
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7562,
+      "depth": 0.425
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7502,
+      "depth": 0.425
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7825,
+      "depth": 0.3833
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7822,
+      "depth": 0.3833
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7576,
+      "depth": 0.3833
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7431,
+      "depth": 0.3833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5069,
+      "depth": 0.5083
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.785,
+      "depth": 0.3417
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7847,
+      "depth": 0.3417
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7839,
+      "depth": 0.3417
+    },
+    {
+      "domain": "artificial physical structure (Q11908691)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5432,
+      "depth": 0.4667
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5421,
+      "depth": 0.4667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7585,
+      "depth": 0.3417
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7579,
+      "depth": 0.3417
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9262,
+      "depth": 0.225
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9234,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7853,
+      "depth": 0.3
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8385,
+      "depth": 0.2667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8486,
+      "depth": 0.225
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8485,
+      "depth": 0.225
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8482,
+      "depth": 0.225
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9239,
+      "depth": 0.1833
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9235,
+      "depth": 0.1833
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8467,
+      "depth": 0.225
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8406,
+      "depth": 0.225
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8824,
+      "depth": 0.1833
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9273,
+      "depth": 0.1417
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.927,
+      "depth": 0.1417
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9259,
+      "depth": 0.1417
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8486,
+      "depth": 0.1833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5642,
+      "depth": 0.3083
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9277,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8496,
+      "depth": 0.1417
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8488,
+      "depth": 0.1417
+    },
+    {
+      "domain": "artificial physical structure (Q11908691)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6019,
+      "depth": 0.2667
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6008,
+      "depth": 0.2667
+    }
+  ]
+}

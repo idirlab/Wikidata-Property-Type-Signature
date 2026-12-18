@@ -1,0 +1,39 @@
+{
+  "pid": "P2341",
+  "property_label": "indigenous to",
+  "tau": 0.5,
+  "n_candidates": 111,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "folklore motif (Q2995443)",
+    "range": "ethnic group (Q41710)",
+    "coverage": 0.6071,
+    "depth": 0.4515
+  },
+  "skyline": [
+    {
+      "domain": "folklore motif (Q2995443)",
+      "range": "ethnic group (Q41710)",
+      "coverage": 0.6071,
+      "depth": 0.4515
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.9315,
+      "depth": 0.2273
+    },
+    {
+      "domain": "narrative motif (Q1697305)",
+      "range": "ethnic group (Q41710)",
+      "coverage": 0.6072,
+      "depth": 0.3848
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.651,
+      "depth": 0.0455
+    }
+  ]
+}

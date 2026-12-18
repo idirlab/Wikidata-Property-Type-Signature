@@ -1,0 +1,39 @@
+{
+  "pid": "P9977",
+  "property_label": "isotopically modified form of",
+  "tau": 0.5,
+  "n_candidates": 49,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "type of chemical entity (Q113145171)",
+    "coverage": 0.9293,
+    "depth": 0.6071
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.9293,
+      "depth": 0.6071
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9495,
+      "depth": 0.5071
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.9394,
+      "depth": 0.4643
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.3643
+    }
+  ]
+}

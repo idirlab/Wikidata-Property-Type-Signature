@@ -1,0 +1,159 @@
+{
+  "pid": "P114",
+  "property_label": "airline alliance",
+  "tau": 0.5,
+  "n_candidates": 800,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "organization (Q43229)",
+    "coverage": 0.9776,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9776,
+      "depth": 0.5556
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "airline alliance (Q465909)",
+      "coverage": 0.8974,
+      "depth": 0.6111
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "system (Q58778)",
+      "coverage": 0.9808,
+      "depth": 0.5
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9679,
+      "depth": 0.5
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9135,
+      "depth": 0.5
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9808,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "airline alliance (Q465909)",
+      "coverage": 0.9006,
+      "depth": 0.5
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "system (Q58778)",
+      "coverage": 0.9712,
+      "depth": 0.4444
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "airline alliance (Q465909)",
+      "coverage": 0.9071,
+      "depth": 0.4444
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9744,
+      "depth": 0.3889
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9712,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9712,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9167,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9904,
+      "depth": 0.3333
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "system (Q58778)",
+      "coverage": 0.9776,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "system (Q58778)",
+      "coverage": 0.9744,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9231,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "system (Q58778)",
+      "coverage": 0.9936,
+      "depth": 0.2778
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9776,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport company (Q740752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9744,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9936,
+      "depth": 0.2222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9936,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.9968,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9968,
+      "depth": 0.1111
+    }
+  ]
+}

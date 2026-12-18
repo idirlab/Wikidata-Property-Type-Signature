@@ -1,0 +1,27 @@
+{
+  "pid": "P5444",
+  "property_label": "model year",
+  "tau": 0.5,
+  "n_candidates": 1592,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "car model (Q3231690)",
+    "range": "common year (Q235729)",
+    "coverage": 0.5269,
+    "depth": 0.7083
+  },
+  "skyline": [
+    {
+      "domain": "car model (Q3231690)",
+      "range": "common year (Q235729)",
+      "coverage": 0.5269,
+      "depth": 0.7083
+    },
+    {
+      "domain": "model year of a specific car model (Q55407666)",
+      "range": "calendar year (Q3186692)",
+      "coverage": 0.5269,
+      "depth": 0.7014
+    }
+  ]
+}

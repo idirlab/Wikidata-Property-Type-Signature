@@ -1,0 +1,27 @@
+{
+  "pid": "P205",
+  "property_label": "basin country",
+  "tau": 0.5,
+  "n_candidates": 2091,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "open water (Q2479431)",
+    "range": "sovereign state (Q3624078)",
+    "coverage": 0.8983,
+    "depth": 0.6875
+  },
+  "skyline": [
+    {
+      "domain": "open water (Q2479431)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.8983,
+      "depth": 0.6875
+    },
+    {
+      "domain": "lake (Q23397)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.7673,
+      "depth": 0.75
+    }
+  ]
+}

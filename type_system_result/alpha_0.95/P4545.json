@@ -1,0 +1,39 @@
+{
+  "pid": "P4545",
+  "property_label": "sexually homologous with",
+  "tau": 0.5,
+  "n_candidates": 16,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class of anatomical entity (Q112826905)",
+    "range": "collective entity (Q99527517)",
+    "coverage": 0.5082,
+    "depth": 0.2222
+  },
+  "skyline": [
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5082,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class of anatomical entity (Q112826905)",
+      "coverage": 0.5082,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6393,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7213,
+      "depth": 0.0
+    }
+  ]
+}

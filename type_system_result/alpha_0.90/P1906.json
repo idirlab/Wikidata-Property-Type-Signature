@@ -1,0 +1,33 @@
+{
+  "pid": "P1906",
+  "property_label": "office held by head of state",
+  "tau": 0.5,
+  "n_candidates": 392,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "administrative territorial entity (Q56061)",
+    "range": "position (Q4164871)",
+    "coverage": 0.865,
+    "depth": 0.4515
+  },
+  "skyline": [
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "position (Q4164871)",
+      "coverage": 0.865,
+      "depth": 0.4515
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "position (Q4164871)",
+      "coverage": 0.6463,
+      "depth": 0.4848
+    },
+    {
+      "domain": "state (Q7275)",
+      "range": "position (Q4164871)",
+      "coverage": 0.5482,
+      "depth": 0.5182
+    }
+  ]
+}

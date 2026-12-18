@@ -1,0 +1,27 @@
+{
+  "pid": "P183",
+  "property_label": "endemic to",
+  "tau": 0.5,
+  "n_candidates": 250,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "state (Q7275)",
+    "coverage": 0.6005,
+    "depth": 0.5083
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "state (Q7275)",
+      "coverage": 0.6005,
+      "depth": 0.5083
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "country (Q6256)",
+      "coverage": 0.5266,
+      "depth": 0.5083
+    }
+  ]
+}

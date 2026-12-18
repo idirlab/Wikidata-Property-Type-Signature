@@ -1,0 +1,33 @@
+{
+  "pid": "P612",
+  "property_label": "mother house",
+  "tau": 0.5,
+  "n_candidates": 7396,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "monastery (Q44613)",
+    "range": "monastery (Q44613)",
+    "coverage": 0.9502,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "monastery (Q44613)",
+      "range": "monastery (Q44613)",
+      "coverage": 0.9502,
+      "depth": 0.625
+    },
+    {
+      "domain": "monastery (Q44613)",
+      "range": "abbey (Q160742)",
+      "coverage": 0.8505,
+      "depth": 0.6875
+    },
+    {
+      "domain": "abbey (Q160742)",
+      "range": "abbey (Q160742)",
+      "coverage": 0.7177,
+      "depth": 0.75
+    }
+  ]
+}

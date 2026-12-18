@@ -1,0 +1,93 @@
+{
+  "pid": "P859",
+  "property_label": "sponsor",
+  "tau": 0.5,
+  "n_candidates": 506,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.5848,
+    "depth": 0.4333
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5848,
+      "depth": 0.4333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8456,
+      "depth": 0.2667
+    },
+    {
+      "domain": "planned process (Q104637332)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5714,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5657,
+      "depth": 0.3667
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7011,
+      "depth": 0.3
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5879,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9714,
+      "depth": 0.1333
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6802,
+      "depth": 0.2333
+    },
+    {
+      "domain": "planned process (Q104637332)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6799,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5048,
+      "depth": 0.3
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7062,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5262,
+      "depth": 0.2
+    },
+    {
+      "domain": "project (Q170584)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5,
+      "depth": 0.2
+    }
+  ]
+}

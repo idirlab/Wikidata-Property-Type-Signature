@@ -1,0 +1,63 @@
+{
+  "pid": "P551",
+  "property_label": "residence",
+  "tau": 0.5,
+  "n_candidates": 2046,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "artificial geographic entity (Q27096235)",
+    "coverage": 0.9676,
+    "depth": 0.2875
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9676,
+      "depth": 0.2875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9472,
+      "depth": 0.2875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.8348,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.7029,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "human settlement (Q486972)",
+      "coverage": 0.7322,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5532,
+      "depth": 0.4208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.5859,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "city or town (Q7930989)",
+      "coverage": 0.5143,
+      "depth": 0.3208
+    }
+  ]
+}

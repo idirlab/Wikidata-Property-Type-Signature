@@ -1,0 +1,105 @@
+{
+  "pid": "P504",
+  "property_label": "shipping port",
+  "tau": 0.5,
+  "n_candidates": 2195,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "watercraft (Q1229765)",
+    "range": "region (Q82794)",
+    "coverage": 0.9886,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "region (Q82794)",
+      "coverage": 0.9886,
+      "depth": 0.5
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9872,
+      "depth": 0.4444
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9802,
+      "depth": 0.4444
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9565,
+      "depth": 0.3889
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7472,
+      "depth": 0.5
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "city (Q515)",
+      "coverage": 0.6605,
+      "depth": 0.5556
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.6432,
+      "depth": 0.5556
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "municipality (Q15284)",
+      "coverage": 0.5613,
+      "depth": 0.5556
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "administrative territorial entity of a specific level (Q1799794)",
+      "coverage": 0.5411,
+      "depth": 0.5556
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "region (Q82794)",
+      "coverage": 0.5674,
+      "depth": 0.5
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.5677,
+      "depth": 0.4444
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5666,
+      "depth": 0.4444
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "work (Q386724)",
+      "coverage": 0.5253,
+      "depth": 0.4444
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5539,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.5001,
+      "depth": 0.2778
+    }
+  ]
+}

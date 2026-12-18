@@ -1,0 +1,39 @@
+{
+  "pid": "P1672",
+  "property_label": "this taxon is source of",
+  "tau": 0.5,
+  "n_candidates": 5,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "entity (Q35120)",
+    "coverage": 0.7462,
+    "depth": 0.1818
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7462,
+      "depth": 0.1818
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7589,
+      "depth": 0.1364
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7595,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7613,
+      "depth": 0.0
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pid": "P520",
+  "property_label": "armament",
+  "tau": 0.5,
+  "n_candidates": 63,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "type of object (Q96251598)",
+    "coverage": 0.8469,
+    "depth": 0.2083
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "type of object (Q96251598)",
+      "coverage": 0.8469,
+      "depth": 0.2083
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type of object (Q96251598)",
+      "coverage": 0.5392,
+      "depth": 0.3083
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "type of object (Q96251598)",
+      "coverage": 0.5825,
+      "depth": 0.2417
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "type of object (Q96251598)",
+      "coverage": 0.51,
+      "depth": 0.2417
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5017,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5131,
+      "depth": 0.1917
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.598,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5651,
+      "depth": 0.125
+    }
+  ]
+}

@@ -1,0 +1,1719 @@
+{
+  "pid": "P5353",
+  "property_label": "school district",
+  "tau": 0.5,
+  "n_candidates": 3478,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational institution (Q2385804)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.8572,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8572,
+      "depth": 0.75
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8561,
+      "depth": 0.75
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9913,
+      "depth": 0.625
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8574,
+      "depth": 0.6875
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8573,
+      "depth": 0.6875
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "school district (Q398141)",
+      "coverage": 0.8571,
+      "depth": 0.6875
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "school district (Q398141)",
+      "coverage": 0.856,
+      "depth": 0.6875
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "school district (Q398141)",
+      "coverage": 0.7624,
+      "depth": 0.75
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "school district (Q398141)",
+      "coverage": 0.991,
+      "depth": 0.5625
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9907,
+      "depth": 0.5625
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9006,
+      "depth": 0.625
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8981,
+      "depth": 0.625
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9671,
+      "depth": 0.5625
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "district (Q149621)",
+      "coverage": 0.8582,
+      "depth": 0.625
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.8577,
+      "depth": 0.625
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "school district (Q398141)",
+      "coverage": 0.8572,
+      "depth": 0.625
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "school district (Q398141)",
+      "coverage": 0.8571,
+      "depth": 0.625
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "district (Q149621)",
+      "coverage": 0.8571,
+      "depth": 0.625
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.8567,
+      "depth": 0.625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9973,
+      "depth": 0.5
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "district (Q149621)",
+      "coverage": 0.7633,
+      "depth": 0.6875
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.763,
+      "depth": 0.6875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "district (Q149621)",
+      "coverage": 0.9922,
+      "depth": 0.5
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9912,
+      "depth": 0.5
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9912,
+      "depth": 0.5
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.9911,
+      "depth": 0.5
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "school district (Q398141)",
+      "coverage": 0.9905,
+      "depth": 0.5
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9021,
+      "depth": 0.5625
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "school district (Q398141)",
+      "coverage": 0.9004,
+      "depth": 0.5625
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "school district (Q398141)",
+      "coverage": 0.8979,
+      "depth": 0.5625
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "school district (Q398141)",
+      "coverage": 0.9669,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "region (Q82794)",
+      "coverage": 0.859,
+      "depth": 0.5625
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.8589,
+      "depth": 0.5625
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "district (Q149621)",
+      "coverage": 0.8583,
+      "depth": 0.5625
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "district (Q149621)",
+      "coverage": 0.8583,
+      "depth": 0.5625
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "region (Q82794)",
+      "coverage": 0.8579,
+      "depth": 0.5625
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.8579,
+      "depth": 0.5625
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.8578,
+      "depth": 0.5625
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.8578,
+      "depth": 0.5625
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.8578,
+      "depth": 0.5625
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.8571,
+      "depth": 0.5625
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.8568,
+      "depth": 0.5625
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.8561,
+      "depth": 0.5625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9967,
+      "depth": 0.4375
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "region (Q82794)",
+      "coverage": 0.7637,
+      "depth": 0.625
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7637,
+      "depth": 0.625
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.7624,
+      "depth": 0.625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "region (Q82794)",
+      "coverage": 0.9929,
+      "depth": 0.4375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9929,
+      "depth": 0.4375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "district (Q149621)",
+      "coverage": 0.9916,
+      "depth": 0.4375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.9912,
+      "depth": 0.4375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "school district (Q398141)",
+      "coverage": 0.991,
+      "depth": 0.4375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "school district (Q398141)",
+      "coverage": 0.991,
+      "depth": 0.4375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.9906,
+      "depth": 0.4375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9062,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9042,
+      "depth": 0.5
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "school district (Q398141)",
+      "coverage": 0.9019,
+      "depth": 0.5
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "district (Q149621)",
+      "coverage": 0.9015,
+      "depth": 0.5
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.9004,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "district (Q149621)",
+      "coverage": 0.8991,
+      "depth": 0.5
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9696,
+      "depth": 0.4375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "district (Q149621)",
+      "coverage": 0.9681,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8597,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8596,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "region (Q82794)",
+      "coverage": 0.8591,
+      "depth": 0.5
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "region (Q82794)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8587,
+      "depth": 0.5
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8586,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.8581,
+      "depth": 0.5
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.858,
+      "depth": 0.5
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.858,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.858,
+      "depth": 0.5
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.8579,
+      "depth": 0.5
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8579,
+      "depth": 0.5
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.8573,
+      "depth": 0.5
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.8572,
+      "depth": 0.5
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.8571,
+      "depth": 0.5
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9994,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9993,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.9977,
+      "depth": 0.375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9973,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9973,
+      "depth": 0.375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9967,
+      "depth": 0.375
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8419,
+      "depth": 0.5
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7643,
+      "depth": 0.5625
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "school district (Q398141)",
+      "coverage": 0.8407,
+      "depth": 0.5
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.7638,
+      "depth": 0.5625
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7638,
+      "depth": 0.5625
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7637,
+      "depth": 0.5625
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7633,
+      "depth": 0.5625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.993,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.993,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9929,
+      "depth": 0.375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "region (Q82794)",
+      "coverage": 0.9924,
+      "depth": 0.375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9923,
+      "depth": 0.375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "district (Q149621)",
+      "coverage": 0.9921,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "district (Q149621)",
+      "coverage": 0.9921,
+      "depth": 0.375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.991,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.991,
+      "depth": 0.375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.9907,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.9082,
+      "depth": 0.4375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9063,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9043,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "district (Q149621)",
+      "coverage": 0.903,
+      "depth": 0.4375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "region (Q82794)",
+      "coverage": 0.9023,
+      "depth": 0.4375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9022,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.902,
+      "depth": 0.4375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.9005,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "region (Q82794)",
+      "coverage": 0.8998,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.8998,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.898,
+      "depth": 0.4375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9697,
+      "depth": 0.375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "region (Q82794)",
+      "coverage": 0.9688,
+      "depth": 0.375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9688,
+      "depth": 0.375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.967,
+      "depth": 0.375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8599,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8598,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8598,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8597,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8597,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.8596,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8592,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8592,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8591,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8591,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8591,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8591,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.859,
+      "depth": 0.4375
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8587,
+      "depth": 0.4375
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.8585,
+      "depth": 0.4375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.8583,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.8582,
+      "depth": 0.4375
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.858,
+      "depth": 0.4375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "school district (Q398141)",
+      "coverage": 0.7018,
+      "depth": 0.5625
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.8469,
+      "depth": 0.4375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9994,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9987,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9986,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9973,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9973,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.997,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "school district (Q398141)",
+      "coverage": 0.8417,
+      "depth": 0.4375
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "district (Q149621)",
+      "coverage": 0.8414,
+      "depth": 0.4375
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.7643,
+      "depth": 0.5
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7643,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.8408,
+      "depth": 0.4375
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7639,
+      "depth": 0.5
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9938,
+      "depth": 0.3125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9931,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "region (Q82794)",
+      "coverage": 0.9929,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "region (Q82794)",
+      "coverage": 0.9929,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9928,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9928,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9925,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9925,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9924,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.9911,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.9911,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9083,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.9083,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9082,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.9066,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9062,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9061,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.9046,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "region (Q82794)",
+      "coverage": 0.9038,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9037,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9023,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9023,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9023,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "government organization (Q2659904)",
+      "coverage": 0.902,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8999,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8999,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8998,
+      "depth": 0.375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9716,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9715,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.97,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9689,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9689,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9688,
+      "depth": 0.3125
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8599,
+      "depth": 0.375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8598,
+      "depth": 0.375
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "object (Q488383)",
+      "coverage": 0.8598,
+      "depth": 0.375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.8597,
+      "depth": 0.375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.8596,
+      "depth": 0.375
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8593,
+      "depth": 0.375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8592,
+      "depth": 0.375
+    },
+    {
+      "domain": "school (Q3914)",
+      "range": "object (Q488383)",
+      "coverage": 0.8587,
+      "depth": 0.375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "district (Q149621)",
+      "coverage": 0.7024,
+      "depth": 0.5
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.7024,
+      "depth": 0.5
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "educational institution (Q2385804)",
+      "coverage": 0.8479,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9995,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9993,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9993,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9992,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9992,
+      "depth": 0.25
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9987,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.9976,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.9976,
+      "depth": 0.25
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "district (Q149621)",
+      "coverage": 0.8424,
+      "depth": 0.375
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "government agency (Q327333)",
+      "coverage": 0.8418,
+      "depth": 0.375
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "region (Q82794)",
+      "coverage": 0.8416,
+      "depth": 0.375
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.8416,
+      "depth": 0.375
+    },
+    {
+      "domain": "secondary school (Q159334)",
+      "range": "object (Q488383)",
+      "coverage": 0.7644,
+      "depth": 0.4375
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9933,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9929,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9929,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9929,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9929,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9929,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9929,
+      "depth": 0.25
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9926,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9103,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9102,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.9086,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9083,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9062,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9039,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9039,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9038,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9032,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9024,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9008,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9716,
+      "depth": 0.25
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9695,
+      "depth": 0.25
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.969,
+      "depth": 0.25
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "object (Q488383)",
+      "coverage": 0.8599,
+      "depth": 0.3125
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "object (Q488383)",
+      "coverage": 0.8599,
+      "depth": 0.3125
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "region (Q82794)",
+      "coverage": 0.7026,
+      "depth": 0.4375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7026,
+      "depth": 0.4375
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8479,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8479,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.847,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9993,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9993,
+      "depth": 0.1875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.9988,
+      "depth": 0.1875
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "region (Q82794)",
+      "coverage": 0.8427,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.8426,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8417,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8417,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8416,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9938,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9938,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.993,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.993,
+      "depth": 0.1875
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9103,
+      "depth": 0.25
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.9084,
+      "depth": 0.25
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "object (Q488383)",
+      "coverage": 0.9063,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.9047,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9039,
+      "depth": 0.25
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "object (Q488383)",
+      "coverage": 0.9717,
+      "depth": 0.1875
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7032,
+      "depth": 0.375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.7027,
+      "depth": 0.375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7027,
+      "depth": 0.375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7026,
+      "depth": 0.375
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.7025,
+      "depth": 0.375
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.849,
+      "depth": 0.25
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8489,
+      "depth": 0.25
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "group of physical objects (Q61961344)",
+      "coverage": 0.848,
+      "depth": 0.25
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8479,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9994,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9994,
+      "depth": 0.125
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8428,
+      "depth": 0.25
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8428,
+      "depth": 0.25
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8427,
+      "depth": 0.25
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.8425,
+      "depth": 0.25
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8418,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "object (Q488383)",
+      "coverage": 0.9103,
+      "depth": 0.1875
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.7032,
+      "depth": 0.3125
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7032,
+      "depth": 0.3125
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7028,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.849,
+      "depth": 0.1875
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "object (Q488383)",
+      "coverage": 0.848,
+      "depth": 0.1875
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "geographic entity (Q27096213)",
+      "coverage": 0.8436,
+      "depth": 0.1875
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8428,
+      "depth": 0.1875
+    },
+    {
+      "domain": "high school (Q9826)",
+      "range": "object (Q488383)",
+      "coverage": 0.7033,
+      "depth": 0.25
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "object (Q488383)",
+      "coverage": 0.8491,
+      "depth": 0.125
+    }
+  ]
+}

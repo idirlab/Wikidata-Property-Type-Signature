@@ -1,0 +1,93 @@
+{
+  "pid": "P1981",
+  "property_label": "FSK film rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "FSK rating category (Q23649977)",
+    "coverage": 0.9999,
+    "depth": 0.8333
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.8333
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 1.0,
+      "depth": 0.7778
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.7778
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9997,
+      "depth": 0.7778
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9953,
+      "depth": 0.7778
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.7222
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9998,
+      "depth": 0.7222
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9998,
+      "depth": 0.7222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.6667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 1.0,
+      "depth": 0.6111
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.6111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.5556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "FSK rating category (Q23649977)",
+      "coverage": 0.9999,
+      "depth": 0.5556
+    }
+  ]
+}

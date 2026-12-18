@@ -1,0 +1,27 @@
+{
+  "pid": "P2784",
+  "property_label": "modified Mercalli intensity scale",
+  "tau": 0.5,
+  "n_candidates": 270,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "earthquake (Q7944)",
+    "range": "magnitude (Q2091629)",
+    "coverage": 0.9953,
+    "depth": 0.4643
+  },
+  "skyline": [
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "magnitude (Q2091629)",
+      "coverage": 0.9953,
+      "depth": 0.4643
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.2143
+    }
+  ]
+}

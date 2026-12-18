@@ -1,0 +1,27 @@
+{
+  "pid": "P12650",
+  "property_label": "electoral symbol",
+  "tau": 0.5,
+  "n_candidates": 264,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "political party (Q7278)",
+    "range": "symbol (Q80071)",
+    "coverage": 1.0,
+    "depth": 0.6571
+  },
+  "skyline": [
+    {
+      "domain": "political party (Q7278)",
+      "range": "symbol (Q80071)",
+      "coverage": 1.0,
+      "depth": 0.6571
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "electoral symbol (Q19604742)",
+      "coverage": 0.6667,
+      "depth": 0.8571
+    }
+  ]
+}

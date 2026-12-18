@@ -1,0 +1,81 @@
+{
+  "pid": "P4202",
+  "property_label": "WFD Chemical status",
+  "tau": 0.5,
+  "n_candidates": 966,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "waterbody (Q1389310)",
+    "range": "chemical status (Q23034859)",
+    "coverage": 0.9995,
+    "depth": 0.7411
+  },
+  "skyline": [
+    {
+      "domain": "waterbody (Q1389310)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9995,
+      "depth": 0.7411
+    },
+    {
+      "domain": "body of water (Q15324)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9999,
+      "depth": 0.6696
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9993,
+      "depth": 0.5982
+    },
+    {
+      "domain": "lake (Q23397)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9108,
+      "depth": 0.6696
+    },
+    {
+      "domain": "lake water body (Q30092776)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9089,
+      "depth": 0.6696
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 1.0,
+      "depth": 0.5268
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 1.0,
+      "depth": 0.5268
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9997,
+      "depth": 0.5268
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9992,
+      "depth": 0.5268
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 0.9116,
+      "depth": 0.5982
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "chemical status (Q23034859)",
+      "coverage": 1.0,
+      "depth": 0.4554
+    }
+  ]
+}

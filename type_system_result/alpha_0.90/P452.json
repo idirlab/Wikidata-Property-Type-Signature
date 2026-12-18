@@ -1,0 +1,27 @@
+{
+  "pid": "P452",
+  "property_label": "industry",
+  "tau": 0.5,
+  "n_candidates": 340,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "economic activity (Q8187769)",
+    "coverage": 0.7069,
+    "depth": 0.2562
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7069,
+      "depth": 0.2562
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8169,
+      "depth": 0.1313
+    }
+  ]
+}

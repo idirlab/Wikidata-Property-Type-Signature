@@ -1,0 +1,27 @@
+{
+  "pid": "P8225",
+  "property_label": "is metaclass for",
+  "tau": 0.5,
+  "n_candidates": 17,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "metaclass (Q19478619)",
+    "range": "abstract entity (Q7048977)",
+    "coverage": 0.5123,
+    "depth": 0.2455
+  },
+  "skyline": [
+    {
+      "domain": "metaclass (Q19478619)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5123,
+      "depth": 0.2455
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5079,
+      "depth": 0.1955
+    }
+  ]
+}

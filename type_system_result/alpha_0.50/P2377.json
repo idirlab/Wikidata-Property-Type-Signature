@@ -1,0 +1,27 @@
+{
+  "pid": "P2377",
+  "property_label": "MediaWiki hooks used",
+  "tau": 0.5,
+  "n_candidates": 560,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "MediaWiki extension (Q6805426)",
+    "range": "MediaWiki hook (Q21674818)",
+    "coverage": 0.9953,
+    "depth": 0.6875
+  },
+  "skyline": [
+    {
+      "domain": "MediaWiki extension (Q6805426)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.9953,
+      "depth": 0.6875
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.7078,
+      "depth": 0.6875
+    }
+  ]
+}

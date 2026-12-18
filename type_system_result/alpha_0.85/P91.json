@@ -1,0 +1,27 @@
+{
+  "pid": "P91",
+  "property_label": "sexual orientation",
+  "tau": 0.5,
+  "n_candidates": 528,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "sexual orientation (Q17888)",
+    "coverage": 0.8007,
+    "depth": 0.4778
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "sexual orientation (Q17888)",
+      "coverage": 0.8007,
+      "depth": 0.4778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sexual orientation (Q17888)",
+      "coverage": 0.9865,
+      "depth": 0.2778
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "pid": "P2872",
+  "property_label": "visitor center",
+  "tau": 0.5,
+  "n_candidates": 2190,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "building (Q41176)",
+    "coverage": 0.5043,
+    "depth": 0.5111
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "building (Q41176)",
+      "coverage": 0.5043,
+      "depth": 0.5111
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "destination marketing organization (Q3689421)",
+      "coverage": 0.6981,
+      "depth": 0.4111
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "destination marketing organization (Q3689421)",
+      "coverage": 0.7427,
+      "depth": 0.3778
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "building (Q41176)",
+      "coverage": 0.6758,
+      "depth": 0.4111
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "building (Q41176)",
+      "coverage": 0.7187,
+      "depth": 0.3778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "building (Q41176)",
+      "coverage": 0.578,
+      "depth": 0.3778
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "destination marketing organization (Q3689421)",
+      "coverage": 0.5094,
+      "depth": 0.4111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "destination marketing organization (Q3689421)",
+      "coverage": 0.5094,
+      "depth": 0.3778
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5746,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5077,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5026,
+      "depth": 0.3222
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5009,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5043,
+      "depth": 0.2667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5026,
+      "depth": 0.2556
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5009,
+      "depth": 0.2444
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "system (Q58778)",
+      "coverage": 0.5026,
+      "depth": 0.2111
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5009,
+      "depth": 0.1556
+    }
+  ]
+}

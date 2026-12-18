@@ -1,0 +1,27 @@
+{
+  "pid": "P113",
+  "property_label": "airline hub",
+  "tau": 0.5,
+  "n_candidates": 1472,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "airline (Q46970)",
+    "range": "international airport (Q644371)",
+    "coverage": 0.7634,
+    "depth": 0.8125
+  },
+  "skyline": [
+    {
+      "domain": "airline (Q46970)",
+      "range": "international airport (Q644371)",
+      "coverage": 0.7634,
+      "depth": 0.8125
+    },
+    {
+      "domain": "airline (Q46970)",
+      "range": "commercial traffic aerodrome (Q94993988)",
+      "coverage": 0.83,
+      "depth": 0.75
+    }
+  ]
+}

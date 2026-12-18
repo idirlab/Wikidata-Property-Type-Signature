@@ -1,0 +1,27 @@
+{
+  "pid": "P1606",
+  "property_label": "natural reservoir of",
+  "tau": 0.5,
+  "n_candidates": 25,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.9444,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9444,
+      "depth": 0.75
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 1.0,
+      "depth": 0.5625
+    }
+  ]
+}

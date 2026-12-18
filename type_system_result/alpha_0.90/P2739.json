@@ -1,0 +1,81 @@
+{
+  "pid": "P2739",
+  "property_label": "typeface/font used",
+  "tau": 0.5,
+  "n_candidates": 473,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "work (Q386724)",
+    "coverage": 0.885,
+    "depth": 0.3542
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.885,
+      "depth": 0.3542
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "work (Q386724)",
+      "coverage": 0.754,
+      "depth": 0.4097
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.738,
+      "depth": 0.3542
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "work (Q386724)",
+      "coverage": 0.631,
+      "depth": 0.4097
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9225,
+      "depth": 0.2292
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "typeface family (Q58481926)",
+      "coverage": 0.5187,
+      "depth": 0.4722
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "typeface family (Q58481926)",
+      "coverage": 0.5989,
+      "depth": 0.4167
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7647,
+      "depth": 0.2847
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "typeface family (Q58481926)",
+      "coverage": 0.5134,
+      "depth": 0.4167
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7433,
+      "depth": 0.2292
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6364,
+      "depth": 0.2847
+    }
+  ]
+}

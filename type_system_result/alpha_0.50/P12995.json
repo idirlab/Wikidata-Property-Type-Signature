@@ -1,0 +1,105 @@
+{
+  "pid": "P12995",
+  "property_label": "agent of action",
+  "tau": 0.5,
+  "n_candidates": 305,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.558,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.558,
+      "depth": 0.4
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5915,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5714,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5647,
+      "depth": 0.3
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5134,
+      "depth": 0.3
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5112,
+      "depth": 0.2667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5022,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5022,
+      "depth": 0.2667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5201,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5,
+      "depth": 0.2333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "object (Q488383)",
+      "coverage": 0.567,
+      "depth": 0.1667
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "object (Q488383)",
+      "coverage": 0.5134,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5112,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.5022,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.6295,
+      "depth": 0.0667
+    }
+  ]
+}

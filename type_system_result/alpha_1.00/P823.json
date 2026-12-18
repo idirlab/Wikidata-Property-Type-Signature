@@ -1,0 +1,1437 @@
+{
+  "pid": "P823",
+  "property_label": "speaker",
+  "tau": 0.5,
+  "n_candidates": 1782,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9151,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9151,
+      "depth": 0.4
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "human (Q5)",
+      "coverage": 0.9149,
+      "depth": 0.4
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9157,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person (Q215627)",
+      "coverage": 0.915,
+      "depth": 0.3667
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9083,
+      "depth": 0.3667
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "human (Q5)",
+      "coverage": 0.908,
+      "depth": 0.3667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9488,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "human (Q5)",
+      "coverage": 0.9485,
+      "depth": 0.3333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9481,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.948,
+      "depth": 0.3333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "human (Q5)",
+      "coverage": 0.9478,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "human (Q5)",
+      "coverage": 0.9477,
+      "depth": 0.3333
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9088,
+      "depth": 0.3333
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "person (Q215627)",
+      "coverage": 0.9081,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9074,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "human (Q5)",
+      "coverage": 0.9072,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9494,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.949,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "human (Q5)",
+      "coverage": 0.9487,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person (Q215627)",
+      "coverage": 0.9487,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9487,
+      "depth": 0.3
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9485,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9484,
+      "depth": 0.3
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9481,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "human (Q5)",
+      "coverage": 0.9481,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person (Q215627)",
+      "coverage": 0.948,
+      "depth": 0.3
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "human (Q5)",
+      "coverage": 0.9478,
+      "depth": 0.3
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "person (Q215627)",
+      "coverage": 0.9478,
+      "depth": 0.3
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9081,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.908,
+      "depth": 0.3
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "human (Q5)",
+      "coverage": 0.9079,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "person (Q215627)",
+      "coverage": 0.9073,
+      "depth": 0.3
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9538,
+      "depth": 0.2667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "human (Q5)",
+      "coverage": 0.9533,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9504,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "human (Q5)",
+      "coverage": 0.9501,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9496,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.949,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "person (Q215627)",
+      "coverage": 0.9489,
+      "depth": 0.2667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9487,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "person (Q215627)",
+      "coverage": 0.9483,
+      "depth": 0.2667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "person (Q215627)",
+      "coverage": 0.948,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9733,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9175,
+      "depth": 0.2667
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "human (Q5)",
+      "coverage": 0.7255,
+      "depth": 0.4
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9137,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "human (Q5)",
+      "coverage": 0.9135,
+      "depth": 0.2667
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9087,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9085,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9558,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "human (Q5)",
+      "coverage": 0.9083,
+      "depth": 0.2667
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "person (Q215627)",
+      "coverage": 0.908,
+      "depth": 0.2667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9549,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "human (Q5)",
+      "coverage": 0.9545,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human (Q5)",
+      "coverage": 0.9544,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9544,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person (Q215627)",
+      "coverage": 0.9537,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.951,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "person (Q215627)",
+      "coverage": 0.9503,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "human (Q5)",
+      "coverage": 0.9482,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9827,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.975,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person (Q215627)",
+      "coverage": 0.9722,
+      "depth": 0.2
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "object (Q488383)",
+      "coverage": 0.9157,
+      "depth": 0.2333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7263,
+      "depth": 0.3667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "human (Q5)",
+      "coverage": 0.7259,
+      "depth": 0.3667
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "person (Q215627)",
+      "coverage": 0.7257,
+      "depth": 0.3667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9143,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person (Q215627)",
+      "coverage": 0.9136,
+      "depth": 0.2333
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9105,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9574,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human (Q5)",
+      "coverage": 0.9574,
+      "depth": 0.2
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9091,
+      "depth": 0.2333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9086,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "person (Q215627)",
+      "coverage": 0.9084,
+      "depth": 0.2333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "human (Q5)",
+      "coverage": 0.9084,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9555,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person (Q215627)",
+      "coverage": 0.9548,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person (Q215627)",
+      "coverage": 0.9546,
+      "depth": 0.2
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9512,
+      "depth": 0.2
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9504,
+      "depth": 0.2
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9503,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9843,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person (Q215627)",
+      "coverage": 0.9815,
+      "depth": 0.1667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "human (Q5)",
+      "coverage": 0.7874,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "entity (Q35120)",
+      "coverage": 0.918,
+      "depth": 0.2
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7267,
+      "depth": 0.3333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "person (Q215627)",
+      "coverage": 0.7262,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9097,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9092,
+      "depth": 0.2
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "object (Q488383)",
+      "coverage": 0.9088,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "person (Q215627)",
+      "coverage": 0.9085,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.812,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person (Q215627)",
+      "coverage": 0.8114,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9513,
+      "depth": 0.1667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9508,
+      "depth": 0.1667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9504,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "object (Q488383)",
+      "coverage": 0.9494,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "object (Q488383)",
+      "coverage": 0.9487,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "object (Q488383)",
+      "coverage": 0.9485,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "human (Q5)",
+      "coverage": 0.788,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9767,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9723,
+      "depth": 0.1333
+    },
+    {
+      "domain": "gathering (Q56283016)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6348,
+      "depth": 0.3667
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6346,
+      "depth": 0.3667
+    },
+    {
+      "domain": "gathering (Q56283016)",
+      "range": "human (Q5)",
+      "coverage": 0.6346,
+      "depth": 0.3667
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "human (Q5)",
+      "coverage": 0.6345,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9591,
+      "depth": 0.1333
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "entity (Q35120)",
+      "coverage": 0.911,
+      "depth": 0.1667
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9104,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9565,
+      "depth": 0.1333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.908,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9547,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8126,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person (Q215627)",
+      "coverage": 0.812,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9528,
+      "depth": 0.1333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9519,
+      "depth": 0.1333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "entity (Q35120)",
+      "coverage": 0.951,
+      "depth": 0.1333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9509,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9496,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "object (Q488383)",
+      "coverage": 0.9487,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.986,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "human (Q5)",
+      "coverage": 0.7461,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9816,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9788,
+      "depth": 0.1
+    },
+    {
+      "domain": "gathering (Q56283016)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6349,
+      "depth": 0.3333
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6348,
+      "depth": 0.3333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7272,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9162,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9613,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9107,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9576,
+      "depth": 0.1
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9102,
+      "depth": 0.1333
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "object (Q488383)",
+      "coverage": 0.9087,
+      "depth": 0.1333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9544,
+      "depth": 0.1
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q35120)",
+      "coverage": 0.952,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9519,
+      "depth": 0.1
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9511,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "object (Q488383)",
+      "coverage": 0.951,
+      "depth": 0.1
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5668,
+      "depth": 0.3667
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "human (Q5)",
+      "coverage": 0.5667,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9884,
+      "depth": 0.0667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7469,
+      "depth": 0.2333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "person (Q215627)",
+      "coverage": 0.7463,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9803,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9781,
+      "depth": 0.0667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7277,
+      "depth": 0.2333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "object (Q488383)",
+      "coverage": 0.7263,
+      "depth": 0.2333
+    },
+    {
+      "domain": "convention (Q625994)",
+      "range": "human (Q5)",
+      "coverage": 0.5368,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9629,
+      "depth": 0.0667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9143,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9605,
+      "depth": 0.0667
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9109,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9108,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9579,
+      "depth": 0.0667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.9091,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9555,
+      "depth": 0.0667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8129,
+      "depth": 0.1667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9535,
+      "depth": 0.0667
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5669,
+      "depth": 0.3333
+    },
+    {
+      "domain": "recurring event edition (Q27968055)",
+      "range": "human (Q5)",
+      "coverage": 0.5186,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.99,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9874,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9845,
+      "depth": 0.0333
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "human (Q5)",
+      "coverage": 0.5536,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5987,
+      "depth": 0.3
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "human (Q5)",
+      "coverage": 0.5512,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6926,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human (Q5)",
+      "coverage": 0.6924,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "human (Q5)",
+      "coverage": 0.5975,
+      "depth": 0.3
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7279,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9168,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9636,
+      "depth": 0.0333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "object (Q488383)",
+      "coverage": 0.7267,
+      "depth": 0.2
+    },
+    {
+      "domain": "convention (Q625994)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.537,
+      "depth": 0.3333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.959,
+      "depth": 0.0333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9113,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9092,
+      "depth": 0.0667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8135,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.812,
+      "depth": 0.1333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "human (Q5)",
+      "coverage": 0.5275,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9942,
+      "depth": 0.0
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.5573,
+      "depth": 0.3
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5541,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6002,
+      "depth": 0.2667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5991,
+      "depth": 0.2667
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5516,
+      "depth": 0.3
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6932,
+      "depth": 0.2
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "human (Q5)",
+      "coverage": 0.598,
+      "depth": 0.2667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person (Q215627)",
+      "coverage": 0.6925,
+      "depth": 0.2
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7284,
+      "depth": 0.1667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8171,
+      "depth": 0.1
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9114,
+      "depth": 0.0333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.8126,
+      "depth": 0.1
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.528,
+      "depth": 0.3
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.7479,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5579,
+      "depth": 0.2667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person (Q215627)",
+      "coverage": 0.5575,
+      "depth": 0.2667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6007,
+      "depth": 0.2333
+    },
+    {
+      "domain": "gathering (Q56283016)",
+      "range": "object (Q488383)",
+      "coverage": 0.6349,
+      "depth": 0.2
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "object (Q488383)",
+      "coverage": 0.6348,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8177,
+      "depth": 0.0667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.7469,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6019,
+      "depth": 0.2
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "human (Q5)",
+      "coverage": 0.5543,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5976,
+      "depth": 0.2
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "object (Q488383)",
+      "coverage": 0.5669,
+      "depth": 0.2
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7486,
+      "depth": 0.0667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.6024,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6024,
+      "depth": 0.1667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5548,
+      "depth": 0.2
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5544,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.6946,
+      "depth": 0.1
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.552,
+      "depth": 0.2
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5981,
+      "depth": 0.1667
+    },
+    {
+      "domain": "convention (Q625994)",
+      "range": "object (Q488383)",
+      "coverage": 0.537,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5592,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6039,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.6033,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.603,
+      "depth": 0.1333
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "object (Q488383)",
+      "coverage": 0.5541,
+      "depth": 0.1667
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "object (Q488383)",
+      "coverage": 0.5516,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.6932,
+      "depth": 0.0667
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "object (Q488383)",
+      "coverage": 0.528,
+      "depth": 0.1667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.5579,
+      "depth": 0.1333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6045,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.604,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "object (Q488383)",
+      "coverage": 0.6038,
+      "depth": 0.1
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5545,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6953,
+      "depth": 0.0333
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5521,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5599,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6046,
+      "depth": 0.0667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5551,
+      "depth": 0.1
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "object (Q488383)",
+      "coverage": 0.5548,
+      "depth": 0.0667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5552,
+      "depth": 0.0333
+    }
+  ]
+}

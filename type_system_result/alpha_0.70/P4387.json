@@ -1,0 +1,45 @@
+{
+  "pid": "P4387",
+  "property_label": "update method",
+  "tau": 0.5,
+  "n_candidates": 360,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "operating system (Q9135)",
+    "range": "software (Q7397)",
+    "coverage": 0.7047,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "operating system (Q9135)",
+      "range": "software (Q7397)",
+      "coverage": 0.7047,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5235,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6577,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5772,
+      "depth": 0.2778
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5101,
+      "depth": 0.2222
+    }
+  ]
+}

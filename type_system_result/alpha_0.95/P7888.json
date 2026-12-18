@@ -1,0 +1,39 @@
+{
+  "pid": "P7888",
+  "property_label": "merged into",
+  "tau": 0.5,
+  "n_candidates": 484,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.5374,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5374,
+      "depth": 0.4667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9216,
+      "depth": 0.2
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5895,
+      "depth": 0.3333
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5811,
+      "depth": 0.3333
+    }
+  ]
+}

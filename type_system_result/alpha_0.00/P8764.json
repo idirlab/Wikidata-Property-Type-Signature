@@ -1,0 +1,57 @@
+{
+  "pid": "P8764",
+  "property_label": "port calls",
+  "tau": 0.5,
+  "n_candidates": 3365,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "U-boat (Q428661)",
+    "range": "administrative territorial entity (Q56061)",
+    "coverage": 0.5625,
+    "depth": 0.6389
+  },
+  "skyline": [
+    {
+      "domain": "U-boat (Q428661)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.5625,
+      "depth": 0.6389
+    },
+    {
+      "domain": "watercraft (Q1229765)",
+      "range": "port (Q44782)",
+      "coverage": 0.5938,
+      "depth": 0.5903
+    },
+    {
+      "domain": "U-boat (Q428661)",
+      "range": "work (Q386724)",
+      "coverage": 0.5312,
+      "depth": 0.5764
+    },
+    {
+      "domain": "U-boat (Q428661)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5,
+      "depth": 0.4514
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "region (Q82794)",
+      "coverage": 0.5,
+      "depth": 0.3056
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5,
+      "depth": 0.2431
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.5,
+      "depth": 0.2431
+    }
+  ]
+}

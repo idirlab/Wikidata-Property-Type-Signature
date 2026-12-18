@@ -1,0 +1,441 @@
+{
+  "pid": "P3496",
+  "property_label": "teams classification by points",
+  "tau": 0.5,
+  "n_candidates": 4920,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cycling race (Q15091377)",
+    "range": "cycling team season (Q53534649)",
+    "coverage": 0.6208,
+    "depth": 0.8264
+  },
+  "skyline": [
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.6208,
+      "depth": 0.8264
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.801,
+      "depth": 0.6597
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.7178,
+      "depth": 0.7153
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.643,
+      "depth": 0.7639
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.832,
+      "depth": 0.5972
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.7489,
+      "depth": 0.6528
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.8376,
+      "depth": 0.5347
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7544,
+      "depth": 0.5903
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.939,
+      "depth": 0.4375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8016,
+      "depth": 0.5417
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.8021,
+      "depth": 0.5347
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.719,
+      "depth": 0.5903
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.9706,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "means (Q12774177)",
+      "coverage": 0.9396,
+      "depth": 0.375
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8016,
+      "depth": 0.4861
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8016,
+      "depth": 0.4861
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8016,
+      "depth": 0.4861
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8609,
+      "depth": 0.4097
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.9762,
+      "depth": 0.3125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.8381,
+      "depth": 0.4167
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7627,
+      "depth": 0.4653
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8243,
+      "depth": 0.4097
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "work (Q386724)",
+      "coverage": 0.6214,
+      "depth": 0.5764
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.9401,
+      "depth": 0.3125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.8027,
+      "depth": 0.4167
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "work (Q386724)",
+      "coverage": 0.8038,
+      "depth": 0.4097
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7262,
+      "depth": 0.4653
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "work (Q386724)",
+      "coverage": 0.7206,
+      "depth": 0.4653
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8609,
+      "depth": 0.3472
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.9767,
+      "depth": 0.25
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.8381,
+      "depth": 0.3611
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.8381,
+      "depth": 0.3611
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "classification scheme (Q5962346)",
+      "coverage": 0.8381,
+      "depth": 0.3611
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7627,
+      "depth": 0.4028
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.9407,
+      "depth": 0.25
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.8027,
+      "depth": 0.3611
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.8027,
+      "depth": 0.3611
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "activity (Q1914636)",
+      "coverage": 0.8027,
+      "depth": 0.3611
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8016,
+      "depth": 0.3542
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9994,
+      "depth": 0.1875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8614,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.8614,
+      "depth": 0.2917
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8609,
+      "depth": 0.2847
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9623,
+      "depth": 0.1875
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7627,
+      "depth": 0.3403
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.8243,
+      "depth": 0.2847
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9418,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9396,
+      "depth": 0.1875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8016,
+      "depth": 0.2986
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8016,
+      "depth": 0.2986
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8016,
+      "depth": 0.2986
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 1.0,
+      "depth": 0.125
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8614,
+      "depth": 0.2361
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "system (Q58778)",
+      "coverage": 0.8614,
+      "depth": 0.2361
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8614,
+      "depth": 0.2361
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "system (Q58778)",
+      "coverage": 0.8614,
+      "depth": 0.2361
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8614,
+      "depth": 0.2361
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "system (Q58778)",
+      "coverage": 0.8614,
+      "depth": 0.2361
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8614,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8614,
+      "depth": 0.2292
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.7262,
+      "depth": 0.3403
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 1.0,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.0625
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8614,
+      "depth": 0.1736
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8614,
+      "depth": 0.1736
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8614,
+      "depth": 0.1736
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8614,
+      "depth": 0.1736
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8614,
+      "depth": 0.1736
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8614,
+      "depth": 0.1736
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9623,
+      "depth": 0.0625
+    }
+  ]
+}

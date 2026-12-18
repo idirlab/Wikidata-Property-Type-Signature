@@ -1,0 +1,45 @@
+{
+  "pid": "P2568",
+  "property_label": "repealed by",
+  "tau": 0.5,
+  "n_candidates": 8464,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legislation (Q49371)",
+    "range": "legislation (Q49371)",
+    "coverage": 0.8583,
+    "depth": 0.3833
+  },
+  "skyline": [
+    {
+      "domain": "legislation (Q49371)",
+      "range": "legislation (Q49371)",
+      "coverage": 0.8583,
+      "depth": 0.3833
+    },
+    {
+      "domain": "act of parliament (Q1076579)",
+      "range": "act of parliament (Q1076579)",
+      "coverage": 0.5316,
+      "depth": 0.575
+    },
+    {
+      "domain": "instruction (Q12772763)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.9071,
+      "depth": 0.2875
+    },
+    {
+      "domain": "legislation (Q49371)",
+      "range": "instruction (Q12772763)",
+      "coverage": 0.814,
+      "depth": 0.35
+    },
+    {
+      "domain": "instruction (Q12772763)",
+      "range": "legislation (Q49371)",
+      "coverage": 0.8178,
+      "depth": 0.3208
+    }
+  ]
+}

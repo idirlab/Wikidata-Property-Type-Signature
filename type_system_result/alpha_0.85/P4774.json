@@ -1,0 +1,39 @@
+{
+  "pid": "P4774",
+  "property_label": "biological phase",
+  "tau": 0.5,
+  "n_candidates": 16,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "biological process (Q2996394)",
+    "coverage": 0.5,
+    "depth": 0.3571
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "biological process (Q2996394)",
+      "coverage": 0.5,
+      "depth": 0.3571
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8667,
+      "depth": 0.0714
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5,
+      "depth": 0.1429
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5333,
+      "depth": 0.0714
+    }
+  ]
+}

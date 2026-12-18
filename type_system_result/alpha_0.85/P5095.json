@@ -1,0 +1,51 @@
+{
+  "pid": "P5095",
+  "property_label": "fault",
+  "tau": 0.5,
+  "n_candidates": 1890,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "earthquake (Q7944)",
+    "range": "geographical feature (Q618123)",
+    "coverage": 0.8158,
+    "depth": 0.381
+  },
+  "skyline": [
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8158,
+      "depth": 0.381
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "fault (Q47089)",
+      "coverage": 0.5132,
+      "depth": 0.4921
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "part (Q13196193)",
+      "coverage": 0.7632,
+      "depth": 0.2698
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "natural geographic object (Q35145263)",
+      "coverage": 0.6184,
+      "depth": 0.381
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "zone (Q219858)",
+      "coverage": 0.6447,
+      "depth": 0.3254
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "property (Q937228)",
+      "coverage": 0.6447,
+      "depth": 0.3254
+    }
+  ]
+}

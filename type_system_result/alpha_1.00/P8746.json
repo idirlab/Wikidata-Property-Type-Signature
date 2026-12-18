@@ -1,0 +1,93 @@
+{
+  "pid": "P8746",
+  "property_label": "check-out time",
+  "tau": 0.5,
+  "n_candidates": 1540,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "lodging (Q5056668)",
+    "range": "time of day (Q1260524)",
+    "coverage": 0.999,
+    "depth": 0.4762
+  },
+  "skyline": [
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.999,
+      "depth": 0.4762
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9994,
+      "depth": 0.4206
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9993,
+      "depth": 0.4206
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9978,
+      "depth": 0.4206
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9996,
+      "depth": 0.3651
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9979,
+      "depth": 0.3651
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9997,
+      "depth": 0.3095
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9991,
+      "depth": 0.3095
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9996,
+      "depth": 0.254
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9993,
+      "depth": 0.254
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time of day (Q1260524)",
+      "coverage": 1.0,
+      "depth": 0.1984
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9997,
+      "depth": 0.1984
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9997,
+      "depth": 0.1984
+    }
+  ]
+}

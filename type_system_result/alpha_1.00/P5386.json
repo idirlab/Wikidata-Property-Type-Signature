@@ -1,0 +1,51 @@
+{
+  "pid": "P5386",
+  "property_label": "JMA Seismic Intensity Scale",
+  "tau": 0.5,
+  "n_candidates": 270,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "occurrence (Q1190554)",
+    "range": "magnitude (Q2091629)",
+    "coverage": 0.9531,
+    "depth": 0.4018
+  },
+  "skyline": [
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "magnitude (Q2091629)",
+      "coverage": 0.9531,
+      "depth": 0.4018
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "magnitude (Q2091629)",
+      "coverage": 0.9453,
+      "depth": 0.4018
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "magnitude (Q2091629)",
+      "coverage": 0.9531,
+      "depth": 0.3393
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.2589
+    },
+    {
+      "domain": "earthquake (Q7944)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9922,
+      "depth": 0.2589
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.1964
+    }
+  ]
+}

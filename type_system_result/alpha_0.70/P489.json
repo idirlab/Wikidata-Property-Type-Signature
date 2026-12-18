@@ -1,0 +1,27 @@
+{
+  "pid": "P489",
+  "property_label": "currency sign",
+  "tau": 0.5,
+  "n_candidates": 2279,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "currency (Q8142)",
+    "range": "currency sign (Q308229)",
+    "coverage": 0.8418,
+    "depth": 0.4458
+  },
+  "skyline": [
+    {
+      "domain": "currency (Q8142)",
+      "range": "currency sign (Q308229)",
+      "coverage": 0.8418,
+      "depth": 0.4458
+    },
+    {
+      "domain": "currency (Q8142)",
+      "range": "Unicode character (Q29654788)",
+      "coverage": 0.5051,
+      "depth": 0.4458
+    }
+  ]
+}

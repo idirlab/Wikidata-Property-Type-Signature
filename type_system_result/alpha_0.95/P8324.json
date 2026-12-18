@@ -1,0 +1,75 @@
+{
+  "pid": "P8324",
+  "property_label": "funder",
+  "tau": 0.5,
+  "n_candidates": 500,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.8448,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8448,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7748,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8551,
+      "depth": 0.2667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8386,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9079,
+      "depth": 0.2
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "foundation (Q157031)",
+      "coverage": 0.7319,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "charitable organization (Q708676)",
+      "coverage": 0.7308,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8005,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.926,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8931,
+      "depth": 0.1333
+    }
+  ]
+}

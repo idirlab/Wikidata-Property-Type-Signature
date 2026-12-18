@@ -1,0 +1,33 @@
+{
+  "pid": "P157",
+  "property_label": "killed by",
+  "tau": 0.5,
+  "n_candidates": 231,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.6857,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6857,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "object (Q488383)",
+      "coverage": 0.6893,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.993,
+      "depth": 0.0
+    }
+  ]
+}

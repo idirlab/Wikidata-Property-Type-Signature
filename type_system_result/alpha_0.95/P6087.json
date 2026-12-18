@@ -1,0 +1,45 @@
+{
+  "pid": "P6087",
+  "property_label": "coach of sports team",
+  "tau": 0.5,
+  "n_candidates": 924,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "sports organization (Q4438121)",
+    "coverage": 0.9925,
+    "depth": 0.3208
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9925,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "club (Q988108)",
+      "coverage": 0.7889,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.7097,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.6561,
+      "depth": 0.3875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.6038,
+      "depth": 0.3875
+    }
+  ]
+}

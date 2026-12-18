@@ -1,0 +1,105 @@
+{
+  "pid": "P2377",
+  "property_label": "MediaWiki hooks used",
+  "tau": 0.5,
+  "n_candidates": 560,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "computer program (Q40056)",
+    "range": "MediaWiki hook (Q21674818)",
+    "coverage": 0.9966,
+    "depth": 0.6875
+  },
+  "skyline": [
+    {
+      "domain": "computer program (Q40056)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.9966,
+      "depth": 0.6875
+    },
+    {
+      "domain": "MediaWiki extension (Q6805426)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.9953,
+      "depth": 0.6875
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.9993,
+      "depth": 0.5625
+    },
+    {
+      "domain": "software component (Q17176533)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.9966,
+      "depth": 0.5625
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.7091,
+      "depth": 0.6875
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.7078,
+      "depth": 0.6875
+    },
+    {
+      "domain": "content (Q1260632)",
+      "range": "MediaWiki hook (Q21674818)",
+      "coverage": 0.7108,
+      "depth": 0.5625
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "property (Q937228)",
+      "coverage": 0.9997,
+      "depth": 0.3125
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "property (Q937228)",
+      "coverage": 0.7095,
+      "depth": 0.4375
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "property (Q937228)",
+      "coverage": 0.7081,
+      "depth": 0.4375
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.1875
+    },
+    {
+      "domain": "content (Q1260632)",
+      "range": "property (Q937228)",
+      "coverage": 0.7112,
+      "depth": 0.3125
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7098,
+      "depth": 0.3125
+    },
+    {
+      "domain": "free software (Q341)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7085,
+      "depth": 0.3125
+    },
+    {
+      "domain": "content (Q1260632)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7115,
+      "depth": 0.1875
+    }
+  ]
+}

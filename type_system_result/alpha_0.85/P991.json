@@ -1,0 +1,45 @@
+{
+  "pid": "P991",
+  "property_label": "successful candidate",
+  "tau": 0.5,
+  "n_candidates": 2419,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "public election (Q40231)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9212,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "public election (Q40231)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9212,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public election (Q40231)",
+      "range": "object (Q488383)",
+      "coverage": 0.9719,
+      "depth": 0.1667
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6843,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public election (Q40231)",
+      "range": "human (Q5)",
+      "coverage": 0.5768,
+      "depth": 0.3333
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "object (Q488383)",
+      "coverage": 0.7307,
+      "depth": 0.1667
+    }
+  ]
+}

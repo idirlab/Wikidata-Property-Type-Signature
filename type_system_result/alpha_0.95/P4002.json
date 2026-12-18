@@ -1,0 +1,39 @@
+{
+  "pid": "P4002",
+  "property_label": "WFD Ecological status",
+  "tau": 0.5,
+  "n_candidates": 966,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "open water (Q2479431)",
+    "range": "ecological status (Q23681639)",
+    "coverage": 0.9991,
+    "depth": 0.5982
+  },
+  "skyline": [
+    {
+      "domain": "open water (Q2479431)",
+      "range": "ecological status (Q23681639)",
+      "coverage": 0.9991,
+      "depth": 0.5982
+    },
+    {
+      "domain": "lake (Q23397)",
+      "range": "ecological status (Q23681639)",
+      "coverage": 0.9096,
+      "depth": 0.6696
+    },
+    {
+      "domain": "lake water body (Q30092776)",
+      "range": "ecological status (Q23681639)",
+      "coverage": 0.9074,
+      "depth": 0.6696
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "ecological status (Q23681639)",
+      "coverage": 0.9983,
+      "depth": 0.5268
+    }
+  ]
+}

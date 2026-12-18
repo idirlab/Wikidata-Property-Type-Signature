@@ -1,0 +1,81 @@
+{
+  "pid": "P647",
+  "property_label": "drafted by",
+  "tau": 0.5,
+  "n_candidates": 1155,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "sports team (Q12973014)",
+    "coverage": 0.9992,
+    "depth": 0.5571
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.9992,
+      "depth": 0.5571
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9996,
+      "depth": 0.4857
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.9995,
+      "depth": 0.3571
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "ice hockey team (Q4498974)",
+      "coverage": 0.6337,
+      "depth": 0.6286
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9998,
+      "depth": 0.2857
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9996,
+      "depth": 0.2714
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9993,
+      "depth": 0.2714
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "ice hockey team (Q4498974)",
+      "coverage": 0.6338,
+      "depth": 0.4286
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9999,
+      "depth": 0.0714
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9996,
+      "depth": 0.0714
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9999,
+      "depth": 0.0
+    }
+  ]
+}

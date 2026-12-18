@@ -1,0 +1,69 @@
+{
+  "pid": "P2012",
+  "property_label": "cuisine",
+  "tau": 0.5,
+  "n_candidates": 237,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "concrete object (Q4406616)",
+    "range": "aspect (Q21040055)",
+    "coverage": 0.6303,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "aspect (Q21040055)",
+      "coverage": 0.6303,
+      "depth": 0.4
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "aspect (Q21040055)",
+      "coverage": 0.5856,
+      "depth": 0.4
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "aspect (Q21040055)",
+      "coverage": 0.6275,
+      "depth": 0.3667
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "regional cuisine (Q94951)",
+      "coverage": 0.5906,
+      "depth": 0.3444
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "regional cuisine (Q94951)",
+      "coverage": 0.5519,
+      "depth": 0.3444
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "regional cuisine (Q94951)",
+      "coverage": 0.5879,
+      "depth": 0.3111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "national cuisine (Q1968435)",
+      "coverage": 0.5057,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.6219,
+      "depth": 0.1222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.5023,
+      "depth": 0.0889
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P12081",
+  "property_label": "WHO Aware Classification",
+  "tau": 0.5,
+  "n_candidates": 56,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "drug class (Q2585617)",
+    "coverage": 0.971,
+    "depth": 0.525
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "drug class (Q2585617)",
+      "coverage": 0.971,
+      "depth": 0.525
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "drug class (Q2585617)",
+      "coverage": 0.8465,
+      "depth": 0.6083
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "drug class (Q2585617)",
+      "coverage": 0.8838,
+      "depth": 0.5667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "drug class (Q2585617)",
+      "coverage": 1.0,
+      "depth": 0.4
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P54",
+  "property_label": "member of sports team",
+  "tau": 0.5,
+  "n_candidates": 1353,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "association football club (Q476028)",
+    "coverage": 0.5296,
+    "depth": 0.3875
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.5296,
+      "depth": 0.3875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.5009,
+      "depth": 0.3542
+    }
+  ]
+}

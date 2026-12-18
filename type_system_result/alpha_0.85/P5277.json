@@ -1,0 +1,27 @@
+{
+  "pid": "P5277",
+  "property_label": "grade of kanji",
+  "tau": 0.5,
+  "n_candidates": 3172,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "kanji character (Q53764782)",
+    "range": "grade of kanji (Q53786149)",
+    "coverage": 0.9896,
+    "depth": 0.8036
+  },
+  "skyline": [
+    {
+      "domain": "kanji character (Q53764782)",
+      "range": "grade of kanji (Q53786149)",
+      "coverage": 0.9896,
+      "depth": 0.8036
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "grade of kanji (Q53786149)",
+      "coverage": 1.0,
+      "depth": 0.7411
+    }
+  ]
+}

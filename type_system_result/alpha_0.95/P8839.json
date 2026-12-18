@@ -1,0 +1,69 @@
+{
+  "pid": "P8839",
+  "property_label": "hair style / hair length",
+  "tau": 0.5,
+  "n_candidates": 146,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "hairstyle (Q327496)",
+    "coverage": 0.8286,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "hairstyle (Q327496)",
+      "coverage": 0.8286,
+      "depth": 0.25
+    },
+    {
+      "domain": "fictional creature (Q2593744)",
+      "range": "hairstyle (Q327496)",
+      "coverage": 0.5184,
+      "depth": 0.3833
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "hairstyle (Q327496)",
+      "coverage": 0.5836,
+      "depth": 0.35
+    },
+    {
+      "domain": "fictional organism (Q30017383)",
+      "range": "hairstyle (Q327496)",
+      "coverage": 0.5021,
+      "depth": 0.3833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9271,
+      "depth": 0.0625
+    },
+    {
+      "domain": "fictional creature (Q2593744)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5751,
+      "depth": 0.1958
+    },
+    {
+      "domain": "fictional person (Q97498056)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5042,
+      "depth": 0.2292
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6431,
+      "depth": 0.1625
+    },
+    {
+      "domain": "fictional organism (Q30017383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5581,
+      "depth": 0.1958
+    }
+  ]
+}

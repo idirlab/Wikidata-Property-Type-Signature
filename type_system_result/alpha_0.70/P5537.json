@@ -1,0 +1,63 @@
+{
+  "pid": "P5537",
+  "property_label": "Hangul pronunciation",
+  "tau": 0.5,
+  "n_candidates": 3468,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sinogram (Q17300291)",
+    "range": "Hangul syllable (Q55809450)",
+    "coverage": 1.0,
+    "depth": 0.7778
+  },
+  "skyline": [
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "Hangul syllable (Q55809450)",
+      "coverage": 1.0,
+      "depth": 0.7778
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "Hangul syllable (Q55809450)",
+      "coverage": 1.0,
+      "depth": 0.7778
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "KPS 9566 character (Q109483621)",
+      "coverage": 1.0,
+      "depth": 0.6111
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "GB 12052 character (Q109483637)",
+      "coverage": 1.0,
+      "depth": 0.6111
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "KPS 9566 character (Q109483621)",
+      "coverage": 1.0,
+      "depth": 0.6111
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "GB 12052 character (Q109483637)",
+      "coverage": 1.0,
+      "depth": 0.6111
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "KS X 1001 character (Q109483571)",
+      "coverage": 0.9999,
+      "depth": 0.6111
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "KS X 1001 character (Q109483571)",
+      "coverage": 0.9999,
+      "depth": 0.6111
+    }
+  ]
+}

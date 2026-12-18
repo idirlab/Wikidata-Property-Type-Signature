@@ -1,0 +1,735 @@
+{
+  "pid": "P1196",
+  "property_label": "manner of death",
+  "tau": 0.5,
+  "n_candidates": 231,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "primate (Q7380)",
+    "range": "manner of death (Q2438541)",
+    "coverage": 0.9709,
+    "depth": 0.5417
+  },
+  "skyline": [
+    {
+      "domain": "primate (Q7380)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9709,
+      "depth": 0.5417
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9714,
+      "depth": 0.5104
+    },
+    {
+      "domain": "primate (Q7380)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9727,
+      "depth": 0.5083
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9714,
+      "depth": 0.4792
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9731,
+      "depth": 0.4771
+    },
+    {
+      "domain": "primate (Q7380)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9743,
+      "depth": 0.475
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9731,
+      "depth": 0.4458
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9747,
+      "depth": 0.4437
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9747,
+      "depth": 0.4125
+    },
+    {
+      "domain": "primate (Q7380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9781,
+      "depth": 0.4083
+    },
+    {
+      "domain": "primate (Q7380)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9744,
+      "depth": 0.4083
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9785,
+      "depth": 0.3771
+    },
+    {
+      "domain": "primate (Q7380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9788,
+      "depth": 0.375
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9748,
+      "depth": 0.3771
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9714,
+      "depth": 0.3542
+    },
+    {
+      "domain": "consumer (Q72638)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.971,
+      "depth": 0.3542
+    },
+    {
+      "domain": "omnivore (Q164509)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9709,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9709,
+      "depth": 0.3542
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9785,
+      "depth": 0.3458
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9792,
+      "depth": 0.3438
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9748,
+      "depth": 0.3458
+    },
+    {
+      "domain": "heterotroph (Q159344)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9722,
+      "depth": 0.3229
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9721,
+      "depth": 0.3229
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.972,
+      "depth": 0.3229
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9715,
+      "depth": 0.3229
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9714,
+      "depth": 0.3229
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9731,
+      "depth": 0.3208
+    },
+    {
+      "domain": "consumer (Q72638)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9727,
+      "depth": 0.3208
+    },
+    {
+      "domain": "omnivore (Q164509)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9727,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9727,
+      "depth": 0.3208
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9792,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9728,
+      "depth": 0.2917
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9722,
+      "depth": 0.2917
+    },
+    {
+      "domain": "heterotroph (Q159344)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9739,
+      "depth": 0.2896
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9739,
+      "depth": 0.2896
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9737,
+      "depth": 0.2896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9733,
+      "depth": 0.2896
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9731,
+      "depth": 0.2896
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9747,
+      "depth": 0.2875
+    },
+    {
+      "domain": "consumer (Q72638)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9743,
+      "depth": 0.2875
+    },
+    {
+      "domain": "omnivore (Q164509)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9742,
+      "depth": 0.2875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9742,
+      "depth": 0.2875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9731,
+      "depth": 0.2604
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9728,
+      "depth": 0.2604
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9746,
+      "depth": 0.2583
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9739,
+      "depth": 0.2583
+    },
+    {
+      "domain": "heterotroph (Q159344)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9755,
+      "depth": 0.2562
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9755,
+      "depth": 0.2562
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9753,
+      "depth": 0.2562
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9748,
+      "depth": 0.2562
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9747,
+      "depth": 0.2562
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9731,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9748,
+      "depth": 0.2271
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9746,
+      "depth": 0.2271
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9762,
+      "depth": 0.225
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9755,
+      "depth": 0.225
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9786,
+      "depth": 0.2208
+    },
+    {
+      "domain": "consumer (Q72638)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9781,
+      "depth": 0.2208
+    },
+    {
+      "domain": "omnivore (Q164509)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9781,
+      "depth": 0.2208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9781,
+      "depth": 0.2208
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9748,
+      "depth": 0.2208
+    },
+    {
+      "domain": "consumer (Q72638)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9744,
+      "depth": 0.2208
+    },
+    {
+      "domain": "omnivore (Q164509)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9743,
+      "depth": 0.2208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9743,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9733,
+      "depth": 0.1979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9732,
+      "depth": 0.1979
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9748,
+      "depth": 0.1958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9764,
+      "depth": 0.1938
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9762,
+      "depth": 0.1938
+    },
+    {
+      "domain": "heterotroph (Q159344)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9793,
+      "depth": 0.1896
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9793,
+      "depth": 0.1896
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9791,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9787,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9785,
+      "depth": 0.1896
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9793,
+      "depth": 0.1875
+    },
+    {
+      "domain": "heterotroph (Q159344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9756,
+      "depth": 0.1896
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9756,
+      "depth": 0.1896
+    },
+    {
+      "domain": "consumer (Q72638)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9788,
+      "depth": 0.1875
+    },
+    {
+      "domain": "omnivore (Q164509)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9788,
+      "depth": 0.1875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9788,
+      "depth": 0.1875
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9754,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9749,
+      "depth": 0.1896
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9748,
+      "depth": 0.1896
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.9881,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.975,
+      "depth": 0.1646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9749,
+      "depth": 0.1646
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9764,
+      "depth": 0.1625
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.98,
+      "depth": 0.1583
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9794,
+      "depth": 0.1583
+    },
+    {
+      "domain": "heterotroph (Q159344)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9801,
+      "depth": 0.1562
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "entity (Q35120)",
+      "coverage": 0.98,
+      "depth": 0.1562
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9799,
+      "depth": 0.1562
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9763,
+      "depth": 0.1583
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9794,
+      "depth": 0.1562
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9793,
+      "depth": 0.1562
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9756,
+      "depth": 0.1583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.99,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9766,
+      "depth": 0.1313
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9765,
+      "depth": 0.1313
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9803,
+      "depth": 0.1271
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.98,
+      "depth": 0.1271
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9807,
+      "depth": 0.125
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9801,
+      "depth": 0.125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9765,
+      "depth": 0.1271
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9763,
+      "depth": 0.1271
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9916,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9803,
+      "depth": 0.0958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.981,
+      "depth": 0.0938
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9807,
+      "depth": 0.0938
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9765,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9805,
+      "depth": 0.0646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9804,
+      "depth": 0.0646
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.981,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9767,
+      "depth": 0.0646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9766,
+      "depth": 0.0646
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9956,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9917,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9812,
+      "depth": 0.0312
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9811,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9963,
+      "depth": 0.0
+    }
+  ]
+}

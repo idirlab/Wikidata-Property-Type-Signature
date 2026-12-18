@@ -1,0 +1,33 @@
+{
+  "pid": "P2550",
+  "property_label": "recording or performance of",
+  "tau": 0.5,
+  "n_candidates": 468,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "audio track (Q7302866)",
+    "range": "musical work/composition (Q105543609)",
+    "coverage": 0.9127,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "audio track (Q7302866)",
+      "range": "musical work/composition (Q105543609)",
+      "coverage": 0.9127,
+      "depth": 0.3333
+    },
+    {
+      "domain": "recorded music (Q49017950)",
+      "range": "musical work/composition (Q105543609)",
+      "coverage": 0.8749,
+      "depth": 0.3
+    },
+    {
+      "domain": "music track with vocals (Q55850593)",
+      "range": "musical work/composition (Q105543609)",
+      "coverage": 0.7828,
+      "depth": 0.3333
+    }
+  ]
+}

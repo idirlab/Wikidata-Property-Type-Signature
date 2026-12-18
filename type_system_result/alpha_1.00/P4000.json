@@ -1,0 +1,39 @@
+{
+  "pid": "P4000",
+  "property_label": "has fruit type",
+  "tau": 0.5,
+  "n_candidates": 35,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "type of fruit (Q28149961)",
+    "coverage": 0.9937,
+    "depth": 0.4596
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "type of fruit (Q28149961)",
+      "coverage": 0.9937,
+      "depth": 0.4596
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type of fruit (Q28149961)",
+      "coverage": 0.994,
+      "depth": 0.2778
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9991,
+      "depth": 0.2374
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9994,
+      "depth": 0.0556
+    }
+  ]
+}

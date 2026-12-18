@@ -1,0 +1,33 @@
+{
+  "pid": "P11801",
+  "property_label": "visited by",
+  "tau": 0.5,
+  "n_candidates": 25,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "group or class of living things (Q21871294)",
+    "coverage": 0.8176,
+    "depth": 0.35
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8176,
+      "depth": 0.35
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5294,
+      "depth": 0.3833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8412,
+      "depth": 0.0625
+    }
+  ]
+}

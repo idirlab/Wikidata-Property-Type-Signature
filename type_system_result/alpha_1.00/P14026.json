@@ -1,0 +1,45 @@
+{
+  "pid": "P14026",
+  "property_label": "specimen classifier",
+  "tau": 0.5,
+  "n_candidates": 1023,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "individual organism (Q10855152)",
+    "range": "human (Q5)",
+    "coverage": 1.0,
+    "depth": 0.5571
+  },
+  "skyline": [
+    {
+      "domain": "individual organism (Q10855152)",
+      "range": "human (Q5)",
+      "coverage": 1.0,
+      "depth": 0.5571
+    },
+    {
+      "domain": "holotype (Q1061403)",
+      "range": "human (Q5)",
+      "coverage": 0.9996,
+      "depth": 0.5571
+    },
+    {
+      "domain": "preserved specimen (Q137936990)",
+      "range": "human (Q5)",
+      "coverage": 0.9987,
+      "depth": 0.5571
+    },
+    {
+      "domain": "specimen (Q85869058)",
+      "range": "human (Q5)",
+      "coverage": 1.0,
+      "depth": 0.4857
+    },
+    {
+      "domain": "item of collection or exhibition (Q18593264)",
+      "range": "human (Q5)",
+      "coverage": 1.0,
+      "depth": 0.4143
+    }
+  ]
+}

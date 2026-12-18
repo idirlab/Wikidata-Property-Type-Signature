@@ -1,0 +1,63 @@
+{
+  "pid": "P7309",
+  "property_label": "has climbing route",
+  "tau": 0.5,
+  "n_candidates": 2184,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "landform (Q271669)",
+    "range": "trail (Q628179)",
+    "coverage": 0.8553,
+    "depth": 0.6458
+  },
+  "skyline": [
+    {
+      "domain": "landform (Q271669)",
+      "range": "trail (Q628179)",
+      "coverage": 0.8553,
+      "depth": 0.6458
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "trail (Q628179)",
+      "coverage": 0.7632,
+      "depth": 0.6458
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "trail (Q628179)",
+      "coverage": 0.8158,
+      "depth": 0.5625
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "trail (Q628179)",
+      "coverage": 0.6579,
+      "depth": 0.6458
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "hiking trail (Q2143825)",
+      "coverage": 0.75,
+      "depth": 0.5208
+    },
+    {
+      "domain": "elevation (Q106589819)",
+      "range": "hiking trail (Q2143825)",
+      "coverage": 0.6711,
+      "depth": 0.5208
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "hiking trail (Q2143825)",
+      "coverage": 0.7237,
+      "depth": 0.4375
+    },
+    {
+      "domain": "mountain (Q8502)",
+      "range": "hiking trail (Q2143825)",
+      "coverage": 0.5789,
+      "depth": 0.5208
+    }
+  ]
+}

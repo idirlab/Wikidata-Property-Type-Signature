@@ -1,0 +1,27 @@
+{
+  "pid": "P7086",
+  "property_label": "start grade",
+  "tau": 0.5,
+  "n_candidates": 1634,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "school (Q3914)",
+    "range": "educational year (Q10291405)",
+    "coverage": 0.9984,
+    "depth": 0.5982
+  },
+  "skyline": [
+    {
+      "domain": "school (Q3914)",
+      "range": "educational year (Q10291405)",
+      "coverage": 0.9984,
+      "depth": 0.5982
+    },
+    {
+      "domain": "primary school (Q9842)",
+      "range": "educational year (Q10291405)",
+      "coverage": 0.6616,
+      "depth": 0.6607
+    }
+  ]
+}

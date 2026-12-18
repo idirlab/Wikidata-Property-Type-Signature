@@ -1,0 +1,33 @@
+{
+  "pid": "P2517",
+  "property_label": "category for recipients of this award",
+  "tau": 0.5,
+  "n_candidates": 1037,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "award (Q618779)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9923,
+    "depth": 0.3375
+  },
+  "skyline": [
+    {
+      "domain": "award (Q618779)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9923,
+      "depth": 0.3375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5387,
+      "depth": 0.3375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6373,
+      "depth": 0.2375
+    }
+  ]
+}

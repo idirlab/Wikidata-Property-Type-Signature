@@ -1,0 +1,93 @@
+{
+  "pid": "P306",
+  "property_label": "operating system",
+  "tau": 0.5,
+  "n_candidates": 148,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "operating system (Q9135)",
+    "coverage": 0.6406,
+    "depth": 0.3778
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "operating system (Q9135)",
+      "coverage": 0.6406,
+      "depth": 0.3778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "operating system (Q9135)",
+      "coverage": 0.6309,
+      "depth": 0.3444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7584,
+      "depth": 0.2111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "product (Q2424752)",
+      "coverage": 0.7567,
+      "depth": 0.2111
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7479,
+      "depth": 0.1778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "product (Q2424752)",
+      "coverage": 0.7462,
+      "depth": 0.1778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5312,
+      "depth": 0.2111
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5299,
+      "depth": 0.2111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6094,
+      "depth": 0.1444
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6077,
+      "depth": 0.1444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5232,
+      "depth": 0.1444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5222,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5023,
+      "depth": 0.0333
+    }
+  ]
+}

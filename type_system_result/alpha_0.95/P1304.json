@@ -1,0 +1,27 @@
+{
+  "pid": "P1304",
+  "property_label": "central bank",
+  "tau": 0.5,
+  "n_candidates": 1683,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sovereign state (Q3624078)",
+    "range": "central bank (Q66344)",
+    "coverage": 0.8744,
+    "depth": 0.6667
+  },
+  "skyline": [
+    {
+      "domain": "sovereign state (Q3624078)",
+      "range": "central bank (Q66344)",
+      "coverage": 0.8744,
+      "depth": 0.6667
+    },
+    {
+      "domain": "state (Q7275)",
+      "range": "central bank (Q66344)",
+      "coverage": 0.9227,
+      "depth": 0.6111
+    }
+  ]
+}

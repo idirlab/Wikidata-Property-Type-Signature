@@ -1,0 +1,33 @@
+{
+  "pid": "P13723",
+  "property_label": "shrine ranking",
+  "tau": 0.5,
+  "n_candidates": 2175,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "Shinto shrine (Q845945)",
+    "range": "shrine rank (Q10444029)",
+    "coverage": 0.9885,
+    "depth": 0.5571
+  },
+  "skyline": [
+    {
+      "domain": "Shinto shrine (Q845945)",
+      "range": "shrine rank (Q10444029)",
+      "coverage": 0.9885,
+      "depth": 0.5571
+    },
+    {
+      "domain": "Shikinaisha (Q134917286)",
+      "range": "shrine rank (Q10444029)",
+      "coverage": 0.7873,
+      "depth": 0.5905
+    },
+    {
+      "domain": "Kokuhei-sha (Q135160342)",
+      "range": "shrine rank (Q10444029)",
+      "coverage": 0.6064,
+      "depth": 0.5905
+    }
+  ]
+}

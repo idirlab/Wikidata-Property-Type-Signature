@@ -1,0 +1,915 @@
+{
+  "pid": "P6758",
+  "property_label": "supported sports team",
+  "tau": 0.5,
+  "n_candidates": 924,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal person (Q3778211)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.9325,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9325,
+      "depth": 0.3667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.957,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7982,
+      "depth": 0.4333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "being (Q24229398)",
+      "coverage": 0.934,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9206,
+      "depth": 0.3333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9585,
+      "depth": 0.3
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9577,
+      "depth": 0.3
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9451,
+      "depth": 0.3
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8042,
+      "depth": 0.4
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7997,
+      "depth": 0.4
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9347,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9318,
+      "depth": 0.3
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9599,
+      "depth": 0.2667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9592,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9592,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9562,
+      "depth": 0.2667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9458,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8056,
+      "depth": 0.3667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9332,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "system (Q58778)",
+      "coverage": 0.9325,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9325,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "club (Q988108)",
+      "coverage": 0.7945,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.6936,
+      "depth": 0.4333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.7797,
+      "depth": 0.3667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9607,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9607,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9577,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "system (Q58778)",
+      "coverage": 0.957,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.957,
+      "depth": 0.2333
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "organization (Q43229)",
+      "coverage": 0.957,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9473,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.7196,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8056,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9844,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "club (Q988108)",
+      "coverage": 0.8004,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9355,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "object (Q488383)",
+      "coverage": 0.9355,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.799,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.934,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7025,
+      "depth": 0.4
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.7856,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6944,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9622,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9607,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.9607,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9585,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9585,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9585,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "system (Q58778)",
+      "coverage": 0.9577,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9577,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.724,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8123,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9926,
+      "depth": 0.1667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8101,
+      "depth": 0.3
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.8093,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8071,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9859,
+      "depth": 0.1667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9362,
+      "depth": 0.2
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.6617,
+      "depth": 0.4
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7033,
+      "depth": 0.3667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.7033,
+      "depth": 0.3667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9726,
+      "depth": 0.1667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "club (Q988108)",
+      "coverage": 0.6899,
+      "depth": 0.3667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9614,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9614,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "object (Q488383)",
+      "coverage": 0.9614,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9599,
+      "depth": 0.1667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9592,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.9592,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9592,
+      "depth": 0.1667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8227,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8205,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8205,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "being (Q24229398)",
+      "coverage": 0.9941,
+      "depth": 0.1333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.6766,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.8116,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "system (Q58778)",
+      "coverage": 0.8108,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8108,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.8101,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.6254,
+      "depth": 0.4
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9874,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9837,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "club (Q988108)",
+      "coverage": 0.8019,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9807,
+      "depth": 0.1333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.6625,
+      "depth": 0.3667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.704,
+      "depth": 0.3333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "club (Q988108)",
+      "coverage": 0.6988,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.7871,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9629,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9629,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.8264,
+      "depth": 0.2333
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9622,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9607,
+      "depth": 0.1333
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8234,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.822,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.822,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.6855,
+      "depth": 0.3333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "system (Q58778)",
+      "coverage": 0.8212,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8212,
+      "depth": 0.2333
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8212,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.7255,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9955,
+      "depth": 0.1
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.6328,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8131,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "object (Q488383)",
+      "coverage": 0.8131,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8123,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9918,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9852,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9844,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9844,
+      "depth": 0.1
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.569,
+      "depth": 0.4
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "club (Q988108)",
+      "coverage": 0.6996,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8279,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9636,
+      "depth": 0.1
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8234,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "object (Q488383)",
+      "coverage": 0.8234,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8227,
+      "depth": 0.2
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.8227,
+      "depth": 0.2
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.6862,
+      "depth": 0.3
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "system (Q58778)",
+      "coverage": 0.822,
+      "depth": 0.2
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.822,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "club (Q988108)",
+      "coverage": 0.8168,
+      "depth": 0.2
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.6335,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8138,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "corporate body (Q106668099)",
+      "coverage": 0.9933,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9926,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9926,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9881,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9881,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9859,
+      "depth": 0.0667
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.5764,
+      "depth": 0.3667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.8019,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.6639,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.7381,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8242,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8242,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "object (Q488383)",
+      "coverage": 0.8242,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8234,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "club (Q988108)",
+      "coverage": 0.8227,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9963,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9963,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9941,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.8079,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9889,
+      "depth": 0.0333
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.5772,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.7441,
+      "depth": 0.2
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8249,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.997,
+      "depth": 0.0
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.6669,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "association football club (Q476028)",
+      "coverage": 0.6728,
+      "depth": 0.2
+    }
+  ]
+}

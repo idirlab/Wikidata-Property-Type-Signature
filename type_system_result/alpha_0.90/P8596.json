@@ -1,0 +1,51 @@
+{
+  "pid": "P8596",
+  "property_label": "category for the exterior of the item",
+  "tau": 0.5,
+  "n_candidates": 2928,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.8501,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8501,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8853,
+      "depth": 0.3
+    },
+    {
+      "domain": "venue (Q17350442)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7022,
+      "depth": 0.3
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8297,
+      "depth": 0.2
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7112,
+      "depth": 0.2333
+    },
+    {
+      "domain": "church building (Q16970)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5399,
+      "depth": 0.3333
+    }
+  ]
+}

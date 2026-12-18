@@ -1,0 +1,33 @@
+{
+  "pid": "P660",
+  "property_label": "EC enzyme classification",
+  "tau": 0.5,
+  "n_candidates": 620,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "physical object (Q223557)",
+    "range": "group or class of enzymes (Q67015883)",
+    "coverage": 1.0,
+    "depth": 0.5321
+  },
+  "skyline": [
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group or class of enzymes (Q67015883)",
+      "coverage": 1.0,
+      "depth": 0.5321
+    },
+    {
+      "domain": "protein (Q8054)",
+      "range": "group or class of enzymes (Q67015883)",
+      "coverage": 0.5,
+      "depth": 0.6474
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "group or class of enzymes (Q67015883)",
+      "coverage": 0.5,
+      "depth": 0.609
+    }
+  ]
+}

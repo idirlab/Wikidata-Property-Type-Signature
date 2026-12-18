@@ -1,0 +1,117 @@
+{
+  "pid": "P2288",
+  "property_label": "lymphatic drainage",
+  "tau": 0.5,
+  "n_candidates": 155,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "organ part (Q27162596)",
+    "coverage": 0.7403,
+    "depth": 0.3125
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "organ part (Q27162596)",
+      "coverage": 0.7403,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organ part (Q27162596)",
+      "coverage": 0.6494,
+      "depth": 0.3681
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "lymph node (Q170758)",
+      "coverage": 0.5195,
+      "depth": 0.4167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "general anatomical term (Q28843519)",
+      "coverage": 0.6494,
+      "depth": 0.3056
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "general anatomical term (Q28843519)",
+      "coverage": 0.7273,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "lymph node (Q170758)",
+      "coverage": 0.6234,
+      "depth": 0.3056
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "lymph node (Q170758)",
+      "coverage": 0.5325,
+      "depth": 0.3611
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "particular anatomical entity (Q112826975)",
+      "coverage": 0.7403,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "particular anatomical entity (Q112826975)",
+      "coverage": 0.6494,
+      "depth": 0.2431
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8182,
+      "depth": 0.0625
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5325,
+      "depth": 0.2292
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8701,
+      "depth": 0.0
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6753,
+      "depth": 0.1181
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5584,
+      "depth": 0.1667
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5455,
+      "depth": 0.1736
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7273,
+      "depth": 0.0556
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5714,
+      "depth": 0.1111
+    }
+  ]
+}

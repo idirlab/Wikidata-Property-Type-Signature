@@ -1,0 +1,33 @@
+{
+  "pid": "P1399",
+  "property_label": "convicted of",
+  "tau": 0.5,
+  "n_candidates": 759,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "crime (Q83267)",
+    "coverage": 0.5985,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "crime (Q83267)",
+      "coverage": 0.5985,
+      "depth": 0.4
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "type of crime (Q130583773)",
+      "coverage": 0.5556,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6382,
+      "depth": 0.2333
+    }
+  ]
+}

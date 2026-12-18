@@ -1,0 +1,87 @@
+{
+  "pid": "P1604",
+  "property_label": "biosafety level",
+  "tau": 0.5,
+  "n_candidates": 90,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "group or class of living things (Q21871294)",
+    "range": "biosafety level (Q898943)",
+    "coverage": 0.7692,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "biosafety level (Q898943)",
+      "coverage": 0.7692,
+      "depth": 0.5
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "biosafety level (Q898943)",
+      "coverage": 0.6154,
+      "depth": 0.5625
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "value (Q2912517)",
+      "coverage": 0.9231,
+      "depth": 0.375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "value (Q2912517)",
+      "coverage": 0.7692,
+      "depth": 0.4375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "biosafety level (Q898943)",
+      "coverage": 0.8462,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "property (Q937228)",
+      "coverage": 0.9231,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "value (Q2912517)",
+      "coverage": 1.0,
+      "depth": 0.25
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "property (Q937228)",
+      "coverage": 0.7692,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "object (Q488383)",
+      "coverage": 0.9231,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 1.0,
+      "depth": 0.1875
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "object (Q488383)",
+      "coverage": 0.7692,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.125
+    }
+  ]
+}

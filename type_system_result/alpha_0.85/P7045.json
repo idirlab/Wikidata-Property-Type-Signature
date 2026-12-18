@@ -1,0 +1,33 @@
+{
+  "pid": "P7045",
+  "property_label": "chassis",
+  "tau": 0.5,
+  "n_candidates": 575,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "vehicle model (Q29048322)",
+    "range": "work (Q386724)",
+    "coverage": 0.6667,
+    "depth": 0.4935
+  },
+  "skyline": [
+    {
+      "domain": "vehicle model (Q29048322)",
+      "range": "work (Q386724)",
+      "coverage": 0.6667,
+      "depth": 0.4935
+    },
+    {
+      "domain": "vehicle model (Q29048322)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.56,
+      "depth": 0.539
+    },
+    {
+      "domain": "vehicle model (Q29048322)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6933,
+      "depth": 0.4481
+    }
+  ]
+}

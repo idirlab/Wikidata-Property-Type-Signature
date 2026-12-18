@@ -1,0 +1,93 @@
+{
+  "pid": "P2756",
+  "property_label": "EIRIN film rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "EIRIN film rating category (Q23790276)",
+    "coverage": 0.9991,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9991,
+      "depth": 0.75
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9996,
+      "depth": 0.6944
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.999,
+      "depth": 0.6944
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9987,
+      "depth": 0.6944
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9976,
+      "depth": 0.6944
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9991,
+      "depth": 0.6389
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9991,
+      "depth": 0.6389
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.999,
+      "depth": 0.6389
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9995,
+      "depth": 0.5833
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9991,
+      "depth": 0.5278
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9991,
+      "depth": 0.5278
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9996,
+      "depth": 0.4722
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "EIRIN film rating category (Q23790276)",
+      "coverage": 0.9991,
+      "depth": 0.4722
+    }
+  ]
+}

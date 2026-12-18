@@ -1,0 +1,33 @@
+{
+  "pid": "P8627",
+  "property_label": "closing time",
+  "tau": 0.5,
+  "n_candidates": 833,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "hour (Q25235)",
+    "coverage": 0.6341,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6341,
+      "depth": 0.4375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6098,
+      "depth": 0.375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.5447,
+      "depth": 0.375
+    }
+  ]
+}

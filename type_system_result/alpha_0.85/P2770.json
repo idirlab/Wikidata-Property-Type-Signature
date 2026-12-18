@@ -1,0 +1,45 @@
+{
+  "pid": "P2770",
+  "property_label": "source of income",
+  "tau": 0.5,
+  "n_candidates": 86,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "collective entity (Q99527517)",
+    "coverage": 0.5029,
+    "depth": 0.2788
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5029,
+      "depth": 0.2788
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.6739,
+      "depth": 0.1455
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6566,
+      "depth": 0.1455
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.592,
+      "depth": 0.1455
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.5029,
+      "depth": 0.0788
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "pid": "P1344",
+  "property_label": "participant in",
+  "tau": 0.5,
+  "n_candidates": 1262,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "event (Q1656682)",
+    "coverage": 0.9408,
+    "depth": 0.2896
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9408,
+      "depth": 0.2896
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "event (Q1656682)",
+      "coverage": 0.8529,
+      "depth": 0.3208
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.8226,
+      "depth": 0.2896
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.7463,
+      "depth": 0.3229
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.7388,
+      "depth": 0.3208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.6733,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9473,
+      "depth": 0.1646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sports competition (Q13406554)",
+      "coverage": 0.823,
+      "depth": 0.1646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sporting event (Q16510064)",
+      "coverage": 0.7466,
+      "depth": 0.1979
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5631,
+      "depth": 0.1896
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5068,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5696,
+      "depth": 0.0646
+    }
+  ]
+}

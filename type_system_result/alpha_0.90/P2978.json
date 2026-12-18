@@ -1,0 +1,39 @@
+{
+  "pid": "P2978",
+  "property_label": "wheel arrangement",
+  "tau": 0.5,
+  "n_candidates": 539,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "wheel arrangement (Q672593)",
+    "coverage": 0.9967,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "wheel arrangement (Q672593)",
+      "coverage": 0.9967,
+      "depth": 0.4167
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "wheel arrangement (Q672593)",
+      "coverage": 0.9965,
+      "depth": 0.4167
+    },
+    {
+      "domain": "locomotive class (Q19832486)",
+      "range": "wheel arrangement (Q672593)",
+      "coverage": 0.6822,
+      "depth": 0.5833
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "wheel arrangement (Q672593)",
+      "coverage": 0.9631,
+      "depth": 0.3056
+    }
+  ]
+}

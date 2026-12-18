@@ -1,0 +1,87 @@
+{
+  "pid": "P10836",
+  "property_label": "inker",
+  "tau": 0.5,
+  "n_candidates": 2607,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "comics (Q1004)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9991,
+    "depth": 0.4222
+  },
+  "skyline": [
+    {
+      "domain": "comics (Q1004)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9991,
+      "depth": 0.4222
+    },
+    {
+      "domain": "comics (Q1004)",
+      "range": "human (Q5)",
+      "coverage": 0.9982,
+      "depth": 0.4222
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9619,
+      "depth": 0.4222
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "human (Q5)",
+      "coverage": 0.961,
+      "depth": 0.4222
+    },
+    {
+      "domain": "comics (Q1004)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 1.0,
+      "depth": 0.3889
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9628,
+      "depth": 0.3889
+    },
+    {
+      "domain": "comics (Q1004)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.2556
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "object (Q488383)",
+      "coverage": 0.9628,
+      "depth": 0.2556
+    },
+    {
+      "domain": "comic book series (Q14406742)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5199,
+      "depth": 0.4778
+    },
+    {
+      "domain": "comic book series (Q14406742)",
+      "range": "human (Q5)",
+      "coverage": 0.519,
+      "depth": 0.4778
+    },
+    {
+      "domain": "comic book series (Q14406742)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5208,
+      "depth": 0.4444
+    },
+    {
+      "domain": "comic book series (Q14406742)",
+      "range": "object (Q488383)",
+      "coverage": 0.5208,
+      "depth": 0.3111
+    }
+  ]
+}

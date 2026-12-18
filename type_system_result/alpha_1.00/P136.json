@@ -1,0 +1,687 @@
+{
+  "pid": "P136",
+  "property_label": "genre",
+  "tau": 0.5,
+  "n_candidates": 119,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "creative work (Q17537576)",
+    "range": "art genre (Q1792379)",
+    "coverage": 0.7842,
+    "depth": 0.3229
+  },
+  "skyline": [
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.7842,
+      "depth": 0.3229
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "genre (Q483394)",
+      "coverage": 0.8107,
+      "depth": 0.2917
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.8105,
+      "depth": 0.2896
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "genre (Q483394)",
+      "coverage": 0.8414,
+      "depth": 0.2583
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8253,
+      "depth": 0.2604
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.8152,
+      "depth": 0.2562
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.7773,
+      "depth": 0.2562
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8565,
+      "depth": 0.2271
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "genre (Q483394)",
+      "coverage": 0.8474,
+      "depth": 0.225
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8253,
+      "depth": 0.2292
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.9306,
+      "depth": 0.1896
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.8167,
+      "depth": 0.2229
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.6088,
+      "depth": 0.2896
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "genre (Q483394)",
+      "coverage": 0.7998,
+      "depth": 0.225
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.6772,
+      "depth": 0.2562
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8641,
+      "depth": 0.1938
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8565,
+      "depth": 0.1958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "genre (Q483394)",
+      "coverage": 0.9635,
+      "depth": 0.1583
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "genre (Q483394)",
+      "coverage": 0.849,
+      "depth": 0.1917
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8292,
+      "depth": 0.1979
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.828,
+      "depth": 0.1979
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.9311,
+      "depth": 0.1562
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.521,
+      "depth": 0.2896
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.5208,
+      "depth": 0.2896
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8137,
+      "depth": 0.1938
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "genre (Q483394)",
+      "coverage": 0.6145,
+      "depth": 0.2583
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.6088,
+      "depth": 0.2562
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "genre (Q483394)",
+      "coverage": 0.7029,
+      "depth": 0.225
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9829,
+      "depth": 0.1271
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8609,
+      "depth": 0.1646
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8596,
+      "depth": 0.1646
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8641,
+      "depth": 0.1625
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.6772,
+      "depth": 0.2229
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8664,
+      "depth": 0.1604
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "genre (Q483394)",
+      "coverage": 0.9641,
+      "depth": 0.125
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8299,
+      "depth": 0.1667
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "genre (Q483394)",
+      "coverage": 0.5296,
+      "depth": 0.2583
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "genre (Q483394)",
+      "coverage": 0.5251,
+      "depth": 0.2583
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6196,
+      "depth": 0.2271
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.5295,
+      "depth": 0.2562
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8137,
+      "depth": 0.1625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "genre (Q483394)",
+      "coverage": 0.6141,
+      "depth": 0.225
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7099,
+      "depth": 0.1938
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.6088,
+      "depth": 0.2229
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "genre (Q483394)",
+      "coverage": 0.7029,
+      "depth": 0.1917
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q5127848)",
+      "coverage": 0.9829,
+      "depth": 0.0958
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8702,
+      "depth": 0.1313
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8685,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9835,
+      "depth": 0.0938
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8616,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8664,
+      "depth": 0.1292
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.6791,
+      "depth": 0.1896
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5317,
+      "depth": 0.2271
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "genre (Q483394)",
+      "coverage": 0.5342,
+      "depth": 0.225
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5271,
+      "depth": 0.2271
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "class (Q5127848)",
+      "coverage": 0.6196,
+      "depth": 0.1958
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8175,
+      "depth": 0.1313
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8163,
+      "depth": 0.1313
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6192,
+      "depth": 0.1938
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q5127848)",
+      "coverage": 0.7099,
+      "depth": 0.1625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "genre (Q483394)",
+      "coverage": 0.6141,
+      "depth": 0.1917
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7099,
+      "depth": 0.1604
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "genre (Q483394)",
+      "coverage": 0.7049,
+      "depth": 0.1583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9901,
+      "depth": 0.0646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9881,
+      "depth": 0.0646
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.871,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q5127848)",
+      "coverage": 0.9835,
+      "depth": 0.0625
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8725,
+      "depth": 0.0979
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8708,
+      "depth": 0.0979
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5317,
+      "depth": 0.1958
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5375,
+      "depth": 0.1938
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5271,
+      "depth": 0.1958
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6228,
+      "depth": 0.1646
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6217,
+      "depth": 0.1646
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8182,
+      "depth": 0.1
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q5127848)",
+      "coverage": 0.6192,
+      "depth": 0.1625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7148,
+      "depth": 0.1313
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7131,
+      "depth": 0.1313
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6192,
+      "depth": 0.1604
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q5127848)",
+      "coverage": 0.7099,
+      "depth": 0.1292
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.712,
+      "depth": 0.1271
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9911,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9907,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9888,
+      "depth": 0.0312
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8733,
+      "depth": 0.0667
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5329,
+      "depth": 0.1646
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.532,
+      "depth": 0.1646
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5375,
+      "depth": 0.1625
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5283,
+      "depth": 0.1646
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6236,
+      "depth": 0.1333
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5274,
+      "depth": 0.1646
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6224,
+      "depth": 0.1313
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6213,
+      "depth": 0.1313
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7156,
+      "depth": 0.1
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q5127848)",
+      "coverage": 0.6192,
+      "depth": 0.1292
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7148,
+      "depth": 0.0979
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7131,
+      "depth": 0.0979
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q5127848)",
+      "coverage": 0.712,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9917,
+      "depth": 0.0
+    },
+    {
+      "domain": "visual work (Q110910970)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5335,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5398,
+      "depth": 0.1313
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5389,
+      "depth": 0.1313
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5289,
+      "depth": 0.1333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6232,
+      "depth": 0.1
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6224,
+      "depth": 0.0979
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6213,
+      "depth": 0.0979
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7157,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.717,
+      "depth": 0.0646
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7153,
+      "depth": 0.0646
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5404,
+      "depth": 0.1
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6232,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7178,
+      "depth": 0.0333
+    }
+  ]
+}

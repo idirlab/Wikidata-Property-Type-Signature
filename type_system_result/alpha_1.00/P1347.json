@@ -1,0 +1,303 @@
+{
+  "pid": "P1347",
+  "property_label": "military casualty classification",
+  "tau": 0.5,
+  "n_candidates": 660,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "military casualty classification (Q16861376)",
+    "coverage": 0.9765,
+    "depth": 0.6375
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "military casualty classification (Q16861376)",
+      "coverage": 0.9765,
+      "depth": 0.6375
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "military casualty classification (Q16861376)",
+      "coverage": 0.9767,
+      "depth": 0.6042
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "military casualty classification (Q16861376)",
+      "coverage": 0.9769,
+      "depth": 0.5375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "military casualty classification (Q16861376)",
+      "coverage": 0.9772,
+      "depth": 0.4708
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "military casualty classification (Q16861376)",
+      "coverage": 0.9769,
+      "depth": 0.4708
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "military casualty classification (Q16861376)",
+      "coverage": 0.9798,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.8463,
+      "depth": 0.5125
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.8464,
+      "depth": 0.4792
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9891,
+      "depth": 0.325
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8464,
+      "depth": 0.45
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9893,
+      "depth": 0.2917
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8465,
+      "depth": 0.4167
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.8465,
+      "depth": 0.4125
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9896,
+      "depth": 0.2625
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8467,
+      "depth": 0.3875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9772,
+      "depth": 0.2625
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9898,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9894,
+      "depth": 0.225
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8469,
+      "depth": 0.3542
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9774,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8466,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.8468,
+      "depth": 0.3458
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.8465,
+      "depth": 0.3458
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9897,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.8493,
+      "depth": 0.3125
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9899,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.99,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9897,
+      "depth": 0.1583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9894,
+      "depth": 0.1583
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.847,
+      "depth": 0.2875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9776,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8469,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8466,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9923,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8494,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9903,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.99,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8473,
+      "depth": 0.2208
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.847,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9779,
+      "depth": 0.0958
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9776,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9929,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8498,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9805,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9904,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.993,
+      "depth": 0.0
+    }
+  ]
+}

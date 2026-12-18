@@ -1,0 +1,93 @@
+{
+  "pid": "P6531",
+  "property_label": "observed in",
+  "tau": 0.5,
+  "n_candidates": 965,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "administrative territorial entity (Q56061)",
+    "coverage": 0.5246,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.5246,
+      "depth": 0.4
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5082,
+      "depth": 0.3833
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.5246,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "region (Q82794)",
+      "coverage": 0.5082,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "state (Q7275)",
+      "coverage": 0.5082,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.5082,
+      "depth": 0.1833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5082,
+      "depth": 0.1833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5082,
+      "depth": 0.15
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5082,
+      "depth": 0.15
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5246,
+      "depth": 0.1333
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5082,
+      "depth": 0.1333
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "object (Q488383)",
+      "coverage": 0.5082,
+      "depth": 0.1167
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "object (Q488383)",
+      "coverage": 0.5082,
+      "depth": 0.1167
+    }
+  ]
+}

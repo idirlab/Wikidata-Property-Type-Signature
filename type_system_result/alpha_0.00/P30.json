@@ -1,0 +1,75 @@
+{
+  "pid": "P30",
+  "property_label": "continent",
+  "tau": 0.5,
+  "n_candidates": 913,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographic location (Q2221906)",
+    "range": "continent (Q5107)",
+    "coverage": 0.8091,
+    "depth": 0.3857
+  },
+  "skyline": [
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "continent (Q5107)",
+      "coverage": 0.8091,
+      "depth": 0.3857
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "continent (Q5107)",
+      "coverage": 0.7296,
+      "depth": 0.419
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "part of the world (Q2418896)",
+      "coverage": 0.6337,
+      "depth": 0.4571
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "part of the world (Q2418896)",
+      "coverage": 0.5574,
+      "depth": 0.4905
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "continent (Q5107)",
+      "coverage": 0.6404,
+      "depth": 0.3857
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "part of the world (Q2418896)",
+      "coverage": 0.5599,
+      "depth": 0.4238
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "continent (Q5107)",
+      "coverage": 0.6548,
+      "depth": 0.3524
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "continent (Q5107)",
+      "coverage": 0.5554,
+      "depth": 0.3857
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "continent (Q5107)",
+      "coverage": 0.5725,
+      "depth": 0.3524
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "continent (Q5107)",
+      "coverage": 0.5408,
+      "depth": 0.319
+    }
+  ]
+}

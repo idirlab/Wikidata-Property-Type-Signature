@@ -1,0 +1,39 @@
+{
+  "pid": "P14005",
+  "property_label": "Japanese court rank",
+  "tau": 0.5,
+  "n_candidates": 4992,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "Shikinaisha (Q134917286)",
+    "range": "court rank in Japan (Q99196082)",
+    "coverage": 0.8947,
+    "depth": 0.5905
+  },
+  "skyline": [
+    {
+      "domain": "Shikinaisha (Q134917286)",
+      "range": "court rank in Japan (Q99196082)",
+      "coverage": 0.8947,
+      "depth": 0.5905
+    },
+    {
+      "domain": "Kokuhei-sha (Q135160342)",
+      "range": "role (Q214339)",
+      "coverage": 0.6489,
+      "depth": 0.6619
+    },
+    {
+      "domain": "Kokuhei-sha (Q135160342)",
+      "range": "court rank in Japan (Q99196082)",
+      "coverage": 0.5722,
+      "depth": 0.5905
+    },
+    {
+      "domain": "Shikinaisha (Q134917286)",
+      "range": "title of honor (Q3320743)",
+      "coverage": 0.5577,
+      "depth": 0.519
+    }
+  ]
+}

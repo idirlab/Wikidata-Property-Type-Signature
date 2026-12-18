@@ -1,0 +1,825 @@
+{
+  "pid": "P8744",
+  "property_label": "economy of topic",
+  "tau": 0.5,
+  "n_candidates": 816,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "political entity (Q16562419)",
+    "range": "regional economy (Q100773131)",
+    "coverage": 0.8872,
+    "depth": 0.6458
+  },
+  "skyline": [
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8872,
+      "depth": 0.6458
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9843,
+      "depth": 0.5347
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9015,
+      "depth": 0.5903
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.8951,
+      "depth": 0.5903
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8944,
+      "depth": 0.5903
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9864,
+      "depth": 0.4792
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9857,
+      "depth": 0.4792
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8951,
+      "depth": 0.5347
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8266,
+      "depth": 0.5903
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.96,
+      "depth": 0.4792
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8887,
+      "depth": 0.5347
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9536,
+      "depth": 0.4792
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8844,
+      "depth": 0.5347
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "work (Q386724)",
+      "coverage": 0.8879,
+      "depth": 0.5208
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "economy (Q159810)",
+      "coverage": 0.9872,
+      "depth": 0.4167
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "work (Q386724)",
+      "coverage": 0.985,
+      "depth": 0.4097
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8936,
+      "depth": 0.4792
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.9565,
+      "depth": 0.4236
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9557,
+      "depth": 0.4236
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.955,
+      "depth": 0.4236
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9543,
+      "depth": 0.4236
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "work (Q386724)",
+      "coverage": 0.9022,
+      "depth": 0.4653
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "work (Q386724)",
+      "coverage": 0.8958,
+      "depth": 0.4653
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.5882,
+      "depth": 0.7014
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.9893,
+      "depth": 0.3681
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9886,
+      "depth": 0.3681
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9872,
+      "depth": 0.3681
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.9872,
+      "depth": 0.3681
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "work (Q386724)",
+      "coverage": 0.9872,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.97,
+      "depth": 0.3681
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.9864,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9693,
+      "depth": 0.3681
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.8944,
+      "depth": 0.4236
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9857,
+      "depth": 0.3472
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "system (Q58778)",
+      "coverage": 0.985,
+      "depth": 0.3472
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "economy (Q159810)",
+      "coverage": 0.9557,
+      "depth": 0.3611
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "work (Q386724)",
+      "coverage": 0.8958,
+      "depth": 0.4097
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "work (Q386724)",
+      "coverage": 0.8273,
+      "depth": 0.4653
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "work (Q386724)",
+      "coverage": 0.9607,
+      "depth": 0.3542
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "work (Q386724)",
+      "coverage": 0.8894,
+      "depth": 0.4097
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "work (Q386724)",
+      "coverage": 0.9543,
+      "depth": 0.3542
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "work (Q386724)",
+      "coverage": 0.8851,
+      "depth": 0.4097
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.5917,
+      "depth": 0.6458
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "economy in a country or region (Q137185571)",
+      "coverage": 0.9907,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.9893,
+      "depth": 0.3125
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8879,
+      "depth": 0.3958
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "economy (Q159810)",
+      "coverage": 0.9879,
+      "depth": 0.3056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "economy (Q159810)",
+      "coverage": 0.9879,
+      "depth": 0.3056
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "economy (Q159810)",
+      "coverage": 0.985,
+      "depth": 0.3056
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9879,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.9879,
+      "depth": 0.2917
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "economy (Q159810)",
+      "coverage": 0.9707,
+      "depth": 0.3056
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9872,
+      "depth": 0.2917
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "system (Q58778)",
+      "coverage": 0.9864,
+      "depth": 0.2917
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.6231,
+      "depth": 0.5903
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9864,
+      "depth": 0.2847
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "work (Q386724)",
+      "coverage": 0.8944,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "work (Q386724)",
+      "coverage": 0.9572,
+      "depth": 0.2986
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "work (Q386724)",
+      "coverage": 0.9557,
+      "depth": 0.2986
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9615,
+      "depth": 0.2917
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9022,
+      "depth": 0.3403
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "system (Q58778)",
+      "coverage": 0.9607,
+      "depth": 0.2917
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8972,
+      "depth": 0.3403
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.955,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "system (Q58778)",
+      "coverage": 0.9543,
+      "depth": 0.2917
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8887,
+      "depth": 0.3403
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "economy (Q159810)",
+      "coverage": 0.9914,
+      "depth": 0.25
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "work (Q386724)",
+      "coverage": 0.5889,
+      "depth": 0.5764
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "regional economy (Q100773131)",
+      "coverage": 0.5717,
+      "depth": 0.5903
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work (Q386724)",
+      "coverage": 0.99,
+      "depth": 0.2431
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "work (Q386724)",
+      "coverage": 0.9879,
+      "depth": 0.2431
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.9879,
+      "depth": 0.2431
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.99,
+      "depth": 0.2292
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9886,
+      "depth": 0.2292
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9879,
+      "depth": 0.2292
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "work (Q386724)",
+      "coverage": 0.9707,
+      "depth": 0.2431
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "work (Q386724)",
+      "coverage": 0.8951,
+      "depth": 0.2986
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9872,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9579,
+      "depth": 0.2361
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "system (Q58778)",
+      "coverage": 0.9572,
+      "depth": 0.2361
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9565,
+      "depth": 0.2361
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "system (Q58778)",
+      "coverage": 0.9565,
+      "depth": 0.2361
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8958,
+      "depth": 0.2847
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9622,
+      "depth": 0.2292
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8273,
+      "depth": 0.3403
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8901,
+      "depth": 0.2847
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9557,
+      "depth": 0.2292
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8851,
+      "depth": 0.2847
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "work (Q386724)",
+      "coverage": 0.5924,
+      "depth": 0.5208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9914,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9907,
+      "depth": 0.1806
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.99,
+      "depth": 0.1806
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9893,
+      "depth": 0.1806
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system (Q58778)",
+      "coverage": 0.9893,
+      "depth": 0.1806
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9886,
+      "depth": 0.1806
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.9886,
+      "depth": 0.1806
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.9857,
+      "depth": 0.1806
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9907,
+      "depth": 0.1667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9886,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9714,
+      "depth": 0.1806
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9714,
+      "depth": 0.1806
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "work (Q386724)",
+      "coverage": 0.6238,
+      "depth": 0.4653
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8951,
+      "depth": 0.2292
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.96,
+      "depth": 0.1736
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9579,
+      "depth": 0.1736
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9572,
+      "depth": 0.1736
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9629,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9565,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9929,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9929,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9929,
+      "depth": 0.1181
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "work (Q386724)",
+      "coverage": 0.5724,
+      "depth": 0.4653
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5889,
+      "depth": 0.4514
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9907,
+      "depth": 0.1181
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9907,
+      "depth": 0.1181
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.99,
+      "depth": 0.1181
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9893,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9872,
+      "depth": 0.1181
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9864,
+      "depth": 0.1181
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9736,
+      "depth": 0.1181
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9722,
+      "depth": 0.1181
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8958,
+      "depth": 0.1736
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9607,
+      "depth": 0.1111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9586,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9957,
+      "depth": 0.0625
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5924,
+      "depth": 0.3958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9936,
+      "depth": 0.0625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9936,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9914,
+      "depth": 0.0556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9914,
+      "depth": 0.0556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9879,
+      "depth": 0.0556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9743,
+      "depth": 0.0556
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6238,
+      "depth": 0.3403
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9964,
+      "depth": 0.0
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5724,
+      "depth": 0.3403
+    }
+  ]
+}

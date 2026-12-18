@@ -1,0 +1,27 @@
+{
+  "pid": "P814",
+  "property_label": "IUCN protected areas category",
+  "tau": 0.5,
+  "n_candidates": 222,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "protected area (Q473972)",
+    "range": "IUCN management category (Q3679744)",
+    "coverage": 0.992,
+    "depth": 0.4857
+  },
+  "skyline": [
+    {
+      "domain": "protected area (Q473972)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.992,
+      "depth": 0.4857
+    },
+    {
+      "domain": "natural heritage (Q386426)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6334,
+      "depth": 0.4857
+    }
+  ]
+}

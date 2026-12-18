@@ -1,0 +1,39 @@
+{
+  "pid": "P3497",
+  "property_label": "teams classification by time",
+  "tau": 0.5,
+  "n_candidates": 5785,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sporting event (Q16510064)",
+    "range": "cycling team (Q1785271)",
+    "coverage": 0.993,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.993,
+      "depth": 0.45
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.8068,
+      "depth": 0.4833
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.535,
+      "depth": 0.55
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.5052,
+      "depth": 0.35
+    }
+  ]
+}

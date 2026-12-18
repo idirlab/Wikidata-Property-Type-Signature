@@ -1,0 +1,87 @@
+{
+  "pid": "P1192",
+  "property_label": "connecting service",
+  "tau": 0.5,
+  "n_candidates": 1174,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "rail transport station (Q124673697)",
+    "range": "train service (Q15141321)",
+    "coverage": 0.6153,
+    "depth": 0.6111
+  },
+  "skyline": [
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6153,
+      "depth": 0.6111
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9375,
+      "depth": 0.3889
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6629,
+      "depth": 0.5556
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9967,
+      "depth": 0.2778
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.5182,
+      "depth": 0.5556
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "object (Q488383)",
+      "coverage": 0.9544,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9469,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9462,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7303,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5831,
+      "depth": 0.3333
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5291,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5134,
+      "depth": 0.2778
+    }
+  ]
+}

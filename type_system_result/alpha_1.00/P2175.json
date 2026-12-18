@@ -1,0 +1,255 @@
+{
+  "pid": "P2175",
+  "property_label": "medical condition treated",
+  "tau": 0.5,
+  "n_candidates": 70,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.6277,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.6277,
+      "depth": 0.4167
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.64,
+      "depth": 0.3833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7117,
+      "depth": 0.35
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7556,
+      "depth": 0.3167
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8549,
+      "depth": 0.25
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7704,
+      "depth": 0.2833
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7408,
+      "depth": 0.2833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7148,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.769,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8946,
+      "depth": 0.1833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8588,
+      "depth": 0.1833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9277,
+      "depth": 0.15
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7565,
+      "depth": 0.2167
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7557,
+      "depth": 0.2167
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8564,
+      "depth": 0.15
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.855,
+      "depth": 0.15
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7717,
+      "depth": 0.1833
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7705,
+      "depth": 0.1833
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5062,
+      "depth": 0.2833
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7569,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5264,
+      "depth": 0.25
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8972,
+      "depth": 0.0833
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.895,
+      "depth": 0.0833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8568,
+      "depth": 0.1
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7721,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8605,
+      "depth": 0.0833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.859,
+      "depth": 0.0833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9302,
+      "depth": 0.05
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9282,
+      "depth": 0.05
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "condition (Q813912)",
+      "coverage": 0.515,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.5077,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5353,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.5278,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8977,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8609,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9309,
+      "depth": 0.0
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.5185,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.5185,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.5392,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.539,
+      "depth": 0.1
+    }
+  ]
+}

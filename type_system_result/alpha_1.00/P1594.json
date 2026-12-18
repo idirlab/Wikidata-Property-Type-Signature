@@ -1,0 +1,1689 @@
+{
+  "pid": "P1594",
+  "property_label": "judge",
+  "tau": 0.5,
+  "n_candidates": 3300,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "human (Q5)",
+    "coverage": 0.9873,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "human (Q5)",
+      "coverage": 0.9873,
+      "depth": 0.4
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "human (Q5)",
+      "coverage": 0.9905,
+      "depth": 0.3667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "human (Q5)",
+      "coverage": 0.9888,
+      "depth": 0.3667
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "human (Q5)",
+      "coverage": 0.9886,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9877,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "human (Q5)",
+      "coverage": 0.9875,
+      "depth": 0.3667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person (Q215627)",
+      "coverage": 0.9874,
+      "depth": 0.3667
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "human (Q5)",
+      "coverage": 0.9862,
+      "depth": 0.3667
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "human (Q5)",
+      "coverage": 0.9859,
+      "depth": 0.3667
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "human (Q5)",
+      "coverage": 0.9926,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "human (Q5)",
+      "coverage": 0.9923,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "human (Q5)",
+      "coverage": 0.9909,
+      "depth": 0.3333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9908,
+      "depth": 0.3333
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "person (Q215627)",
+      "coverage": 0.9905,
+      "depth": 0.3333
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "human (Q5)",
+      "coverage": 0.9904,
+      "depth": 0.3333
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "human (Q5)",
+      "coverage": 0.99,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9891,
+      "depth": 0.3333
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9889,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "person (Q215627)",
+      "coverage": 0.9888,
+      "depth": 0.3333
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "person (Q215627)",
+      "coverage": 0.9886,
+      "depth": 0.3333
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "human (Q5)",
+      "coverage": 0.9885,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9878,
+      "depth": 0.3333
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "person (Q215627)",
+      "coverage": 0.9875,
+      "depth": 0.3333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "human (Q5)",
+      "coverage": 0.987,
+      "depth": 0.3333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "human (Q5)",
+      "coverage": 0.9868,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9865,
+      "depth": 0.3333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "human (Q5)",
+      "coverage": 0.9865,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "person (Q215627)",
+      "coverage": 0.9863,
+      "depth": 0.3333
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9863,
+      "depth": 0.3333
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "human (Q5)",
+      "coverage": 0.986,
+      "depth": 0.3333
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "person (Q215627)",
+      "coverage": 0.986,
+      "depth": 0.3333
+    },
+    {
+      "domain": "strife (Q2447975)",
+      "range": "human (Q5)",
+      "coverage": 0.9859,
+      "depth": 0.3333
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "human (Q5)",
+      "coverage": 0.9858,
+      "depth": 0.3333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "human (Q5)",
+      "coverage": 0.9934,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "human (Q5)",
+      "coverage": 0.9931,
+      "depth": 0.3
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.993,
+      "depth": 0.3
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "person (Q215627)",
+      "coverage": 0.9927,
+      "depth": 0.3
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9926,
+      "depth": 0.3
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "person (Q215627)",
+      "coverage": 0.9923,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "human (Q5)",
+      "coverage": 0.9922,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9913,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person (Q215627)",
+      "coverage": 0.9909,
+      "depth": 0.3
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "human (Q5)",
+      "coverage": 0.9455,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.9908,
+      "depth": 0.3
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9908,
+      "depth": 0.3
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "person (Q215627)",
+      "coverage": 0.9904,
+      "depth": 0.3
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9903,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "human (Q5)",
+      "coverage": 0.9903,
+      "depth": 0.3
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "person (Q215627)",
+      "coverage": 0.99,
+      "depth": 0.3
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "human (Q5)",
+      "coverage": 0.9897,
+      "depth": 0.3
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9888,
+      "depth": 0.3
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "human (Q5)",
+      "coverage": 0.9888,
+      "depth": 0.3
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "person (Q215627)",
+      "coverage": 0.9885,
+      "depth": 0.3
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9884,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9873,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9871,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person (Q215627)",
+      "coverage": 0.987,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "person (Q215627)",
+      "coverage": 0.9868,
+      "depth": 0.3
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9868,
+      "depth": 0.3
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "human (Q5)",
+      "coverage": 0.9865,
+      "depth": 0.3
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "person (Q215627)",
+      "coverage": 0.9865,
+      "depth": 0.3
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9864,
+      "depth": 0.3
+    },
+    {
+      "domain": "strife (Q2447975)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9862,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9861,
+      "depth": 0.3
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "person (Q215627)",
+      "coverage": 0.9861,
+      "depth": 0.3
+    },
+    {
+      "domain": "strife (Q2447975)",
+      "range": "person (Q215627)",
+      "coverage": 0.9859,
+      "depth": 0.3
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "person (Q215627)",
+      "coverage": 0.9858,
+      "depth": 0.3
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "human (Q5)",
+      "coverage": 0.9938,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9938,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9935,
+      "depth": 0.2667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "person (Q215627)",
+      "coverage": 0.9934,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person (Q215627)",
+      "coverage": 0.9932,
+      "depth": 0.2667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "human (Q5)",
+      "coverage": 0.993,
+      "depth": 0.2667
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "human (Q5)",
+      "coverage": 0.9928,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9926,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person (Q215627)",
+      "coverage": 0.9922,
+      "depth": 0.2667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9916,
+      "depth": 0.2667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9912,
+      "depth": 0.2667
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9458,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person (Q215627)",
+      "coverage": 0.9908,
+      "depth": 0.2667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "human (Q5)",
+      "coverage": 0.9908,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9907,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "person (Q215627)",
+      "coverage": 0.9903,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "human (Q5)",
+      "coverage": 0.9903,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.99,
+      "depth": 0.2667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9898,
+      "depth": 0.2667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "person (Q215627)",
+      "coverage": 0.9897,
+      "depth": 0.2667
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9896,
+      "depth": 0.2667
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9891,
+      "depth": 0.2667
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "human (Q5)",
+      "coverage": 0.9888,
+      "depth": 0.2667
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "person (Q215627)",
+      "coverage": 0.9888,
+      "depth": 0.2667
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "human (Q5)",
+      "coverage": 0.9887,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9885,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9873,
+      "depth": 0.2667
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.987,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9869,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "person (Q215627)",
+      "coverage": 0.9866,
+      "depth": 0.2667
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "human (Q5)",
+      "coverage": 0.986,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human (Q5)",
+      "coverage": 0.9949,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "human (Q5)",
+      "coverage": 0.9947,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9942,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "human (Q5)",
+      "coverage": 0.994,
+      "depth": 0.2333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person (Q215627)",
+      "coverage": 0.9939,
+      "depth": 0.2333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9937,
+      "depth": 0.2333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9934,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9934,
+      "depth": 0.2333
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9932,
+      "depth": 0.2333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "person (Q215627)",
+      "coverage": 0.9931,
+      "depth": 0.2333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "human (Q5)",
+      "coverage": 0.993,
+      "depth": 0.2333
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "person (Q215627)",
+      "coverage": 0.9929,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.992,
+      "depth": 0.2333
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9915,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human (Q5)",
+      "coverage": 0.9914,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9912,
+      "depth": 0.2333
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9911,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person (Q215627)",
+      "coverage": 0.9909,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9907,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person (Q215627)",
+      "coverage": 0.9903,
+      "depth": 0.2333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9898,
+      "depth": 0.2333
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9896,
+      "depth": 0.2333
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9895,
+      "depth": 0.2333
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9891,
+      "depth": 0.2333
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9891,
+      "depth": 0.2333
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "person (Q215627)",
+      "coverage": 0.9888,
+      "depth": 0.2333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "object (Q488383)",
+      "coverage": 0.9888,
+      "depth": 0.2333
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "person (Q215627)",
+      "coverage": 0.9888,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.988,
+      "depth": 0.2333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9878,
+      "depth": 0.2333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9875,
+      "depth": 0.2333
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9871,
+      "depth": 0.2333
+    },
+    {
+      "domain": "strife (Q2447975)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9869,
+      "depth": 0.2333
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9868,
+      "depth": 0.2333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9863,
+      "depth": 0.2333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "person (Q215627)",
+      "coverage": 0.986,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9952,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9951,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human (Q5)",
+      "coverage": 0.9951,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person (Q215627)",
+      "coverage": 0.9949,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person (Q215627)",
+      "coverage": 0.9948,
+      "depth": 0.2
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9945,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9944,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9942,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person (Q215627)",
+      "coverage": 0.994,
+      "depth": 0.2
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9938,
+      "depth": 0.2
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9934,
+      "depth": 0.2
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9934,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9933,
+      "depth": 0.2
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "person (Q215627)",
+      "coverage": 0.993,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9923,
+      "depth": 0.2
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "object (Q488383)",
+      "coverage": 0.992,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9919,
+      "depth": 0.2
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9465,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9918,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person (Q215627)",
+      "coverage": 0.9914,
+      "depth": 0.2
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9914,
+      "depth": 0.2
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "human (Q5)",
+      "coverage": 0.9457,
+      "depth": 0.2333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9907,
+      "depth": 0.2
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.2
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "object (Q488383)",
+      "coverage": 0.9901,
+      "depth": 0.2
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9898,
+      "depth": 0.2
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9896,
+      "depth": 0.2
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "object (Q488383)",
+      "coverage": 0.989,
+      "depth": 0.2
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9889,
+      "depth": 0.2
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "object (Q488383)",
+      "coverage": 0.9877,
+      "depth": 0.2
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9876,
+      "depth": 0.2
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "object (Q488383)",
+      "coverage": 0.9874,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9954,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person (Q215627)",
+      "coverage": 0.9951,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9949,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9945,
+      "depth": 0.1667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9943,
+      "depth": 0.1667
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "object (Q488383)",
+      "coverage": 0.9942,
+      "depth": 0.1667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9941,
+      "depth": 0.1667
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9939,
+      "depth": 0.1667
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "object (Q488383)",
+      "coverage": 0.9938,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "object (Q488383)",
+      "coverage": 0.9924,
+      "depth": 0.1667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9921,
+      "depth": 0.1667
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "object (Q488383)",
+      "coverage": 0.9919,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9919,
+      "depth": 0.1667
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "object (Q488383)",
+      "coverage": 0.9915,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9914,
+      "depth": 0.1667
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.946,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9908,
+      "depth": 0.1667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9903,
+      "depth": 0.1667
+    },
+    {
+      "domain": "court proceeding (Q6087062)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "object (Q488383)",
+      "coverage": 0.99,
+      "depth": 0.1667
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "entity (Q35120)",
+      "coverage": 0.989,
+      "depth": 0.1667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "object (Q488383)",
+      "coverage": 0.9885,
+      "depth": 0.1667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "object (Q488383)",
+      "coverage": 0.9883,
+      "depth": 0.1667
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "object (Q488383)",
+      "coverage": 0.988,
+      "depth": 0.1667
+    },
+    {
+      "domain": "legal act (Q1864008)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9878,
+      "depth": 0.1667
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "object (Q488383)",
+      "coverage": 0.9875,
+      "depth": 0.1667
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9875,
+      "depth": 0.1667
+    },
+    {
+      "domain": "strife (Q2447975)",
+      "range": "object (Q488383)",
+      "coverage": 0.9874,
+      "depth": 0.1667
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "object (Q488383)",
+      "coverage": 0.9873,
+      "depth": 0.1667
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.987,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.996,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9959,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9951,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "object (Q488383)",
+      "coverage": 0.9949,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9948,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9947,
+      "depth": 0.1333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9943,
+      "depth": 0.1333
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9942,
+      "depth": 0.1333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9941,
+      "depth": 0.1333
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9939,
+      "depth": 0.1333
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9939,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9938,
+      "depth": 0.1333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9925,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9925,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.9924,
+      "depth": 0.1333
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "object (Q488383)",
+      "coverage": 0.947,
+      "depth": 0.1667
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.992,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.9919,
+      "depth": 0.1333
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9916,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9912,
+      "depth": 0.1333
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.1333
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.1333
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9899,
+      "depth": 0.1333
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9898,
+      "depth": 0.1333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9886,
+      "depth": 0.1333
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9883,
+      "depth": 0.1333
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "object (Q488383)",
+      "coverage": 0.988,
+      "depth": 0.1333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "entity (Q35120)",
+      "coverage": 0.988,
+      "depth": 0.1333
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9876,
+      "depth": 0.1333
+    },
+    {
+      "domain": "strife (Q2447975)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9874,
+      "depth": 0.1333
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9873,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9962,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.996,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9959,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9954,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9952,
+      "depth": 0.1
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9951,
+      "depth": 0.1
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "entity (Q35120)",
+      "coverage": 0.995,
+      "depth": 0.1
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9948,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.9946,
+      "depth": 0.1
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "object (Q488383)",
+      "coverage": 0.9944,
+      "depth": 0.1
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9941,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9938,
+      "depth": 0.1
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9924,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9924,
+      "depth": 0.1
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "entity (Q35120)",
+      "coverage": 0.947,
+      "depth": 0.1333
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9467,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9919,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9919,
+      "depth": 0.1
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9913,
+      "depth": 0.1
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9903,
+      "depth": 0.1
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.1
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "object (Q488383)",
+      "coverage": 0.9902,
+      "depth": 0.1
+    },
+    {
+      "domain": "social phenomenon (Q602884)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9881,
+      "depth": 0.1
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "object (Q488383)",
+      "coverage": 0.9875,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9964,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9963,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9962,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9955,
+      "depth": 0.0667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9954,
+      "depth": 0.0667
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9947,
+      "depth": 0.0667
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "object (Q488383)",
+      "coverage": 0.9945,
+      "depth": 0.0667
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9944,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9929,
+      "depth": 0.0667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9924,
+      "depth": 0.0667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9919,
+      "depth": 0.0667
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9904,
+      "depth": 0.0667
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9903,
+      "depth": 0.0667
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9875,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9967,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9965,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9964,
+      "depth": 0.0333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9956,
+      "depth": 0.0333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9946,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.993,
+      "depth": 0.0333
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "object (Q488383)",
+      "coverage": 0.9472,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9967,
+      "depth": 0.0
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9472,
+      "depth": 0.0333
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "pid": "P1605",
+  "property_label": "has natural reservoir",
+  "tau": 0.5,
+  "n_candidates": 150,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "infectious disease (Q18123741)",
+    "range": "group or class of living things (Q21871294)",
+    "coverage": 0.8113,
+    "depth": 0.6042
+  },
+  "skyline": [
+    {
+      "domain": "infectious disease (Q18123741)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8113,
+      "depth": 0.6042
+    },
+    {
+      "domain": "disease (Q12136)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.82,
+      "depth": 0.5417
+    },
+    {
+      "domain": "infectious disease (Q18123741)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6464,
+      "depth": 0.6597
+    },
+    {
+      "domain": "infectious disease (Q18123741)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8178,
+      "depth": 0.4931
+    },
+    {
+      "domain": "disease (Q12136)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6508,
+      "depth": 0.5972
+    },
+    {
+      "domain": "disease (Q12136)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8265,
+      "depth": 0.4306
+    },
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.718,
+      "depth": 0.4792
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8525,
+      "depth": 0.3542
+    },
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5727,
+      "depth": 0.5347
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9544,
+      "depth": 0.2292
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.6725,
+      "depth": 0.4097
+    },
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7223,
+      "depth": 0.3681
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8612,
+      "depth": 0.2431
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7679,
+      "depth": 0.2847
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9675,
+      "depth": 0.1181
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8286,
+      "depth": 0.1181
+    }
+  ]
+}

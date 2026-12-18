@@ -1,0 +1,63 @@
+{
+  "pid": "P2935",
+  "property_label": "connector",
+  "tau": 0.5,
+  "n_candidates": 1357,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "product model (Q10929058)",
+    "range": "technical standard (Q317623)",
+    "coverage": 0.5385,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "product model (Q10929058)",
+      "range": "technical standard (Q317623)",
+      "coverage": 0.5385,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "technical standard (Q317623)",
+      "coverage": 0.5775,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.6278,
+      "depth": 0.25
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.568,
+      "depth": 0.2833
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6308,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "technical standard (Q317623)",
+      "coverage": 0.5857,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial physical object (Q8205328)",
+      "coverage": 0.6359,
+      "depth": 0.1833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.639,
+      "depth": 0.1333
+    }
+  ]
+}

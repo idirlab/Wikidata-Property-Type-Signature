@@ -1,0 +1,93 @@
+{
+  "pid": "P1924",
+  "property_label": "vaccine for",
+  "tau": 0.5,
+  "n_candidates": 60,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "vaccine type (Q105967696)",
+    "range": "class (Q16889133)",
+    "coverage": 0.5212,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "vaccine type (Q105967696)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5212,
+      "depth": 0.4167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "infectious disease (Q18123741)",
+      "coverage": 0.5085,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "disease (Q12136)",
+      "coverage": 0.6017,
+      "depth": 0.3333
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5254,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6568,
+      "depth": 0.2778
+    },
+    {
+      "domain": "vaccine type (Q105967696)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.589,
+      "depth": 0.3056
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.6186,
+      "depth": 0.2778
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5932,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7161,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5297,
+      "depth": 0.2167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7924,
+      "depth": 0.0556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5975,
+      "depth": 0.1056
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5975,
+      "depth": 0.1056
+    }
+  ]
+}

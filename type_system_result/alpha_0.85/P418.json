@@ -1,0 +1,45 @@
+{
+  "pid": "P418",
+  "property_label": "has seal, badge, or sigil",
+  "tau": 0.5,
+  "n_candidates": 3534,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "emblem (Q112110)",
+    "coverage": 0.7167,
+    "depth": 0.4833
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "emblem (Q112110)",
+      "coverage": 0.7167,
+      "depth": 0.4833
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "seal (Q162919)",
+      "coverage": 0.5667,
+      "depth": 0.5458
+    },
+    {
+      "domain": "state (Q7275)",
+      "range": "emblem (Q112110)",
+      "coverage": 0.6,
+      "depth": 0.45
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "seal (Q162919)",
+      "coverage": 0.5417,
+      "depth": 0.4792
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "emblem (Q112110)",
+      "coverage": 0.5333,
+      "depth": 0.4167
+    }
+  ]
+}

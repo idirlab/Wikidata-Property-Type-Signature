@@ -1,0 +1,27 @@
+{
+  "pid": "P2922",
+  "property_label": "month of the year",
+  "tau": 0.5,
+  "n_candidates": 3526,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "point in time (Q186408)",
+    "range": "calendar month (Q47018901)",
+    "coverage": 0.544,
+    "depth": 0.4602
+  },
+  "skyline": [
+    {
+      "domain": "point in time (Q186408)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.544,
+      "depth": 0.4602
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.5278,
+      "depth": 0.3239
+    }
+  ]
+}

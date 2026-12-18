@@ -1,0 +1,879 @@
+{
+  "pid": "P930",
+  "property_label": "type of electrification",
+  "tau": 0.5,
+  "n_candidates": 734,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "railway electrification system (Q388201)",
+    "coverage": 0.7218,
+    "depth": 0.6905
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.7218,
+      "depth": 0.6905
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9009,
+      "depth": 0.5238
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9655,
+      "depth": 0.4683
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9952,
+      "depth": 0.4127
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9939,
+      "depth": 0.4127
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9837,
+      "depth": 0.4127
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9531,
+      "depth": 0.4127
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.9975,
+      "depth": 0.3571
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.8174,
+      "depth": 0.4683
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5551,
+      "depth": 0.6349
+    },
+    {
+      "domain": "railway line (Q728937)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.546,
+      "depth": 0.6349
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.8409,
+      "depth": 0.4127
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.7356,
+      "depth": 0.4683
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5863,
+      "depth": 0.5794
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7222,
+      "depth": 0.4762
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "information (Q11028)",
+      "coverage": 0.7221,
+      "depth": 0.4762
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "system (Q58778)",
+      "coverage": 0.7221,
+      "depth": 0.4762
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6511,
+      "depth": 0.5238
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.563,
+      "depth": 0.5794
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5621,
+      "depth": 0.5794
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6286,
+      "depth": 0.5238
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6285,
+      "depth": 0.5238
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6285,
+      "depth": 0.5238
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6282,
+      "depth": 0.5238
+    },
+    {
+      "domain": "rail network (Q57498564)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5475,
+      "depth": 0.5794
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9014,
+      "depth": 0.3095
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "information (Q11028)",
+      "coverage": 0.9012,
+      "depth": 0.3095
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "system (Q58778)",
+      "coverage": 0.9012,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9663,
+      "depth": 0.254
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "information (Q11028)",
+      "coverage": 0.9661,
+      "depth": 0.254
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "system (Q58778)",
+      "coverage": 0.9661,
+      "depth": 0.254
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5853,
+      "depth": 0.5238
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5851,
+      "depth": 0.5238
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7222,
+      "depth": 0.4048
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.996,
+      "depth": 0.1984
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "information (Q11028)",
+      "coverage": 0.9958,
+      "depth": 0.1984
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.9958,
+      "depth": 0.1984
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9947,
+      "depth": 0.1984
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "information (Q11028)",
+      "coverage": 0.9945,
+      "depth": 0.1984
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.9945,
+      "depth": 0.1984
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6292,
+      "depth": 0.4683
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5336,
+      "depth": 0.5397
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.6286,
+      "depth": 0.4683
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9844,
+      "depth": 0.1984
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "information (Q11028)",
+      "coverage": 0.9843,
+      "depth": 0.1984
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system (Q58778)",
+      "coverage": 0.9843,
+      "depth": 0.1984
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9014,
+      "depth": 0.2381
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9538,
+      "depth": 0.1984
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "information (Q11028)",
+      "coverage": 0.9537,
+      "depth": 0.1984
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.9537,
+      "depth": 0.1984
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9663,
+      "depth": 0.1825
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5744,
+      "depth": 0.4683
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5484,
+      "depth": 0.4841
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5472,
+      "depth": 0.4841
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5658,
+      "depth": 0.4683
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9982,
+      "depth": 0.1429
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "information (Q11028)",
+      "coverage": 0.9981,
+      "depth": 0.1429
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.9981,
+      "depth": 0.1429
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5401,
+      "depth": 0.4841
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5255,
+      "depth": 0.4841
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.996,
+      "depth": 0.127
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9947,
+      "depth": 0.127
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8182,
+      "depth": 0.254
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "information (Q11028)",
+      "coverage": 0.818,
+      "depth": 0.254
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "system (Q58778)",
+      "coverage": 0.818,
+      "depth": 0.254
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9844,
+      "depth": 0.127
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9538,
+      "depth": 0.127
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.549,
+      "depth": 0.4286
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5556,
+      "depth": 0.4206
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "information (Q11028)",
+      "coverage": 0.5554,
+      "depth": 0.4206
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "system (Q58778)",
+      "coverage": 0.5554,
+      "depth": 0.4206
+    },
+    {
+      "domain": "railway line (Q728937)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5463,
+      "depth": 0.4206
+    },
+    {
+      "domain": "railway line (Q728937)",
+      "range": "information (Q11028)",
+      "coverage": 0.5462,
+      "depth": 0.4206
+    },
+    {
+      "domain": "railway line (Q728937)",
+      "range": "system (Q58778)",
+      "coverage": 0.5462,
+      "depth": 0.4206
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8417,
+      "depth": 0.1984
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "information (Q11028)",
+      "coverage": 0.8415,
+      "depth": 0.1984
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.8415,
+      "depth": 0.1984
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9982,
+      "depth": 0.0714
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.736,
+      "depth": 0.254
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "information (Q11028)",
+      "coverage": 0.7359,
+      "depth": 0.254
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "system (Q58778)",
+      "coverage": 0.7359,
+      "depth": 0.254
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5869,
+      "depth": 0.3651
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "information (Q11028)",
+      "coverage": 0.5867,
+      "depth": 0.3651
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "system (Q58778)",
+      "coverage": 0.5867,
+      "depth": 0.3651
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6518,
+      "depth": 0.3095
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "information (Q11028)",
+      "coverage": 0.6517,
+      "depth": 0.3095
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.6517,
+      "depth": 0.3095
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8182,
+      "depth": 0.1825
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5634,
+      "depth": 0.3651
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "information (Q11028)",
+      "coverage": 0.5633,
+      "depth": 0.3651
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "system (Q58778)",
+      "coverage": 0.5633,
+      "depth": 0.3651
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5625,
+      "depth": 0.3651
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "information (Q11028)",
+      "coverage": 0.5624,
+      "depth": 0.3651
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "system (Q58778)",
+      "coverage": 0.5624,
+      "depth": 0.3651
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6294,
+      "depth": 0.3095
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6292,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6292,
+      "depth": 0.3095
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "information (Q11028)",
+      "coverage": 0.6292,
+      "depth": 0.3095
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "system (Q58778)",
+      "coverage": 0.6292,
+      "depth": 0.3095
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "information (Q11028)",
+      "coverage": 0.6291,
+      "depth": 0.3095
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "system (Q58778)",
+      "coverage": 0.6291,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "information (Q11028)",
+      "coverage": 0.6291,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "system (Q58778)",
+      "coverage": 0.6291,
+      "depth": 0.3095
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6289,
+      "depth": 0.3095
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "information (Q11028)",
+      "coverage": 0.6288,
+      "depth": 0.3095
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "system (Q58778)",
+      "coverage": 0.6288,
+      "depth": 0.3095
+    },
+    {
+      "domain": "rail network (Q57498564)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.548,
+      "depth": 0.3651
+    },
+    {
+      "domain": "rail network (Q57498564)",
+      "range": "information (Q11028)",
+      "coverage": 0.5478,
+      "depth": 0.3651
+    },
+    {
+      "domain": "rail network (Q57498564)",
+      "range": "system (Q58778)",
+      "coverage": 0.5478,
+      "depth": 0.3651
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5556,
+      "depth": 0.3492
+    },
+    {
+      "domain": "railway line (Q728937)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5463,
+      "depth": 0.3492
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8417,
+      "depth": 0.127
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5857,
+      "depth": 0.3095
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "information (Q11028)",
+      "coverage": 0.5856,
+      "depth": 0.3095
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "system (Q58778)",
+      "coverage": 0.5856,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5856,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "information (Q11028)",
+      "coverage": 0.5854,
+      "depth": 0.3095
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "system (Q58778)",
+      "coverage": 0.5854,
+      "depth": 0.3095
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.736,
+      "depth": 0.1825
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5869,
+      "depth": 0.2937
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6518,
+      "depth": 0.2381
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.63,
+      "depth": 0.254
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "information (Q11028)",
+      "coverage": 0.6298,
+      "depth": 0.254
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "system (Q58778)",
+      "coverage": 0.6298,
+      "depth": 0.254
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6294,
+      "depth": 0.254
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "information (Q11028)",
+      "coverage": 0.6292,
+      "depth": 0.254
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "system (Q58778)",
+      "coverage": 0.6292,
+      "depth": 0.254
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5634,
+      "depth": 0.2937
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5625,
+      "depth": 0.2937
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6294,
+      "depth": 0.2381
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6292,
+      "depth": 0.2381
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6292,
+      "depth": 0.2381
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6289,
+      "depth": 0.2381
+    },
+    {
+      "domain": "rail network (Q57498564)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.548,
+      "depth": 0.2937
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "information (Q11028)",
+      "coverage": 0.575,
+      "depth": 0.254
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.575,
+      "depth": 0.254
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "system (Q58778)",
+      "coverage": 0.575,
+      "depth": 0.254
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "information (Q11028)",
+      "coverage": 0.5663,
+      "depth": 0.254
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5663,
+      "depth": 0.254
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "system (Q58778)",
+      "coverage": 0.5663,
+      "depth": 0.254
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5857,
+      "depth": 0.2381
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5856,
+      "depth": 0.2381
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.63,
+      "depth": 0.1825
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6294,
+      "depth": 0.1825
+    }
+  ]
+}

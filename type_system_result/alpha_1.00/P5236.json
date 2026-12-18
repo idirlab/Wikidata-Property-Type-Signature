@@ -1,0 +1,411 @@
+{
+  "pid": "P5236",
+  "property_label": "prime factor",
+  "tau": 0.5,
+  "n_candidates": 5616,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "element (Q379825)",
+    "range": "prime element (Q240651)",
+    "coverage": 0.9999,
+    "depth": 0.5347
+  },
+  "skyline": [
+    {
+      "domain": "element (Q379825)",
+      "range": "prime element (Q240651)",
+      "coverage": 0.9999,
+      "depth": 0.5347
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7197,
+      "depth": 0.7083
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.7083
+    },
+    {
+      "domain": "integer (Q12503)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.7083
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "prime element (Q240651)",
+      "coverage": 0.9999,
+      "depth": 0.4236
+    },
+    {
+      "domain": "element (Q379825)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.9999,
+      "depth": 0.4097
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7197,
+      "depth": 0.6528
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.6528
+    },
+    {
+      "domain": "rational number (Q1244890)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.6528
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "prime element (Q240651)",
+      "coverage": 0.7197,
+      "depth": 0.6458
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.7708
+    },
+    {
+      "domain": "integer (Q12503)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.7708
+    },
+    {
+      "domain": "element (Q379825)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9999,
+      "depth": 0.3472
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7197,
+      "depth": 0.5972
+    },
+    {
+      "domain": "element (Q379825)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7197,
+      "depth": 0.5972
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.5972
+    },
+    {
+      "domain": "element (Q379825)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.5972
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "prime element (Q240651)",
+      "coverage": 0.7197,
+      "depth": 0.5903
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.7153
+    },
+    {
+      "domain": "rational number (Q1244890)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.7153
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "prime element (Q240651)",
+      "coverage": 1.0,
+      "depth": 0.3125
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.9999,
+      "depth": 0.2986
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7197,
+      "depth": 0.5417
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.5417
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "prime element (Q240651)",
+      "coverage": 0.7197,
+      "depth": 0.5347
+    },
+    {
+      "domain": "element (Q379825)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.6597
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.5208
+    },
+    {
+      "domain": "integer (Q12503)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.5208
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.7197,
+      "depth": 0.5208
+    },
+    {
+      "domain": "integer (Q12503)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.7197,
+      "depth": 0.5208
+    },
+    {
+      "domain": "Q28920044 (Q28920044)",
+      "range": "prime number (Q49008)",
+      "coverage": 1.0,
+      "depth": 0.2431
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9999,
+      "depth": 0.2361
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7197,
+      "depth": 0.4861
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7197,
+      "depth": 0.4861
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "prime element (Q240651)",
+      "coverage": 0.7197,
+      "depth": 0.4792
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.6042
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.4653
+    },
+    {
+      "domain": "rational number (Q1244890)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.4653
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.7197,
+      "depth": 0.4653
+    },
+    {
+      "domain": "rational number (Q1244890)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.7197,
+      "depth": 0.4653
+    },
+    {
+      "domain": "Gaussian integer (Q724975)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7197,
+      "depth": 0.4583
+    },
+    {
+      "domain": "integer (Q12503)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7197,
+      "depth": 0.4583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "prime number (Q49008)",
+      "coverage": 1.0,
+      "depth": 0.1875
+    },
+    {
+      "domain": "Q28920044 (Q28920044)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 1.0,
+      "depth": 0.1806
+    },
+    {
+      "domain": "composite number (Q50707)",
+      "range": "integer (Q12503)",
+      "coverage": 0.6711,
+      "depth": 0.4861
+    },
+    {
+      "domain": "Q28920044 (Q28920044)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7198,
+      "depth": 0.4306
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5841,
+      "depth": 0.5486
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.4097
+    },
+    {
+      "domain": "element (Q379825)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.4097
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.7197,
+      "depth": 0.4097
+    },
+    {
+      "domain": "algebraic number (Q168817)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7197,
+      "depth": 0.4028
+    },
+    {
+      "domain": "rational number (Q1244890)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7197,
+      "depth": 0.4028
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 1.0,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Gaussian integer (Q724975)",
+      "coverage": 0.7198,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "integer (Q12503)",
+      "coverage": 0.7198,
+      "depth": 0.375
+    },
+    {
+      "domain": "composite number (Q50707)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5357,
+      "depth": 0.5486
+    },
+    {
+      "domain": "Q28920044 (Q28920044)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5842,
+      "depth": 0.4931
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.3542
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.7197,
+      "depth": 0.3542
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7197,
+      "depth": 0.3472
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "odd number (Q13366129)",
+      "coverage": 0.5842,
+      "depth": 0.4375
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7197,
+      "depth": 0.2986
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7197,
+      "depth": 0.2917
+    },
+    {
+      "domain": "composite number (Q50707)",
+      "range": "prime number (Q49008)",
+      "coverage": 0.6711,
+      "depth": 0.2986
+    },
+    {
+      "domain": "Q28920044 (Q28920044)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7198,
+      "depth": 0.2431
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7198,
+      "depth": 0.1875
+    }
+  ]
+}

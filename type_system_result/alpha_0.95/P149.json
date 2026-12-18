@@ -1,0 +1,57 @@
+{
+  "pid": "P149",
+  "property_label": "architectural style",
+  "tau": 0.5,
+  "n_candidates": 432,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "architectural style (Q32880)",
+    "coverage": 0.8312,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "architectural style (Q32880)",
+      "coverage": 0.8312,
+      "depth": 0.3667
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "architectural style (Q32880)",
+      "coverage": 0.9024,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "art style (Q1792644)",
+      "coverage": 0.9507,
+      "depth": 0.3
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "architectural style (Q32880)",
+      "coverage": 0.7373,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "art style (Q1792644)",
+      "coverage": 0.7763,
+      "depth": 0.3
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "architectural style (Q32880)",
+      "coverage": 0.6487,
+      "depth": 0.2667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "architectural style (Q32880)",
+      "coverage": 0.6982,
+      "depth": 0.2333
+    }
+  ]
+}

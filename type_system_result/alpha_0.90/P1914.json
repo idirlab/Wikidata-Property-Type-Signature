@@ -1,0 +1,33 @@
+{
+  "pid": "P1914",
+  "property_label": "gene insertion association with",
+  "tau": 0.5,
+  "n_candidates": 640,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "gene (Q7187)",
+    "range": "rare disease (Q929833)",
+    "coverage": 1.0,
+    "depth": 1.0
+  },
+  "skyline": [
+    {
+      "domain": "gene (Q7187)",
+      "range": "rare disease (Q929833)",
+      "coverage": 1.0,
+      "depth": 1.0
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "designated intractable/rare disease (Q42303753)",
+      "coverage": 0.5,
+      "depth": 0.9286
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.5,
+      "depth": 0.8571
+    }
+  ]
+}

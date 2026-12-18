@@ -1,0 +1,411 @@
+{
+  "pid": "P4777",
+  "property_label": "has boundary",
+  "tau": 0.5,
+  "n_candidates": 799,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographical feature (Q618123)",
+    "range": "geographical feature (Q618123)",
+    "coverage": 0.9387,
+    "depth": 0.3167
+  },
+  "skyline": [
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9387,
+      "depth": 0.3167
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7748,
+      "depth": 0.3667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8611,
+      "depth": 0.3167
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8589,
+      "depth": 0.3167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.8372,
+      "depth": 0.3167
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "region (Q82794)",
+      "coverage": 0.6419,
+      "depth": 0.4222
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7271,
+      "depth": 0.3667
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8117,
+      "depth": 0.3167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "region (Q82794)",
+      "coverage": 0.6831,
+      "depth": 0.3722
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.682,
+      "depth": 0.3667
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7694,
+      "depth": 0.3167
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "region (Q82794)",
+      "coverage": 0.5719,
+      "depth": 0.4222
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "region (Q82794)",
+      "coverage": 0.6555,
+      "depth": 0.3722
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.7569,
+      "depth": 0.3167
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7265,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8996,
+      "depth": 0.2167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8985,
+      "depth": 0.2167
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.6142,
+      "depth": 0.3667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.9072,
+      "depth": 0.2056
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9067,
+      "depth": 0.2056
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.701,
+      "depth": 0.3167
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6978,
+      "depth": 0.3167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8785,
+      "depth": 0.2167
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.599,
+      "depth": 0.3667
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.6902,
+      "depth": 0.3167
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "region (Q82794)",
+      "coverage": 0.561,
+      "depth": 0.3722
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8378,
+      "depth": 0.2167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8318,
+      "depth": 0.2167
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5524,
+      "depth": 0.3667
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "object (Q488383)",
+      "coverage": 0.7482,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8112,
+      "depth": 0.2167
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "object (Q488383)",
+      "coverage": 0.828,
+      "depth": 0.2056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.803,
+      "depth": 0.2167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.803,
+      "depth": 0.2167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.7944,
+      "depth": 0.2167
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.6061,
+      "depth": 0.3167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "region (Q82794)",
+      "coverage": 0.6348,
+      "depth": 0.2722
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.7412,
+      "depth": 0.2056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7108,
+      "depth": 0.2167
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5231,
+      "depth": 0.3167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.707,
+      "depth": 0.2167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.7043,
+      "depth": 0.2167
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5046,
+      "depth": 0.3167
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5019,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8899,
+      "depth": 0.1056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.8833,
+      "depth": 0.1056
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.873,
+      "depth": 0.1056
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.8703,
+      "depth": 0.1056
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8606,
+      "depth": 0.1056
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5714,
+      "depth": 0.2556
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "region (Q82794)",
+      "coverage": 0.5176,
+      "depth": 0.2722
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.6126,
+      "depth": 0.2167
+    },
+    {
+      "domain": "landform (Q271669)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5301,
+      "depth": 0.2556
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "part (Q13196193)",
+      "coverage": 0.6202,
+      "depth": 0.2056
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.5057,
+      "depth": 0.2667
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5697,
+      "depth": 0.2167
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "part (Q13196193)",
+      "coverage": 0.58,
+      "depth": 0.2056
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5551,
+      "depth": 0.2167
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5252,
+      "depth": 0.2056
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5024,
+      "depth": 0.2167
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "object (Q488383)",
+      "coverage": 0.5046,
+      "depth": 0.2056
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5041,
+      "depth": 0.2056
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.5084,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.503,
+      "depth": 0.1556
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "object (Q488383)",
+      "coverage": 0.5947,
+      "depth": 0.1056
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5795,
+      "depth": 0.1056
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "pid": "P6364",
+  "property_label": "official color",
+  "tau": 0.5,
+  "n_candidates": 412,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "color (Q1075)",
+    "coverage": 0.7027,
+    "depth": 0.4556
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "color (Q1075)",
+      "coverage": 0.7027,
+      "depth": 0.4556
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "color (Q1075)",
+      "coverage": 0.7416,
+      "depth": 0.4222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "color (Q1075)",
+      "coverage": 0.8844,
+      "depth": 0.3222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "color (Q1075)",
+      "coverage": 0.9462,
+      "depth": 0.2556
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "color (Q1075)",
+      "coverage": 0.7152,
+      "depth": 0.3556
+    },
+    {
+      "domain": "sports club (Q847017)",
+      "range": "color (Q1075)",
+      "coverage": 0.603,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "primary color (Q166902)",
+      "coverage": 0.5249,
+      "depth": 0.3778
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7451,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports organization (Q4438121)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7568,
+      "depth": 0.1333
+    },
+    {
+      "domain": "sports club (Q847017)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6443,
+      "depth": 0.1667
+    },
+    {
+      "domain": "association football club (Q476028)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5124,
+      "depth": 0.2
+    }
+  ]
+}

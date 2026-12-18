@@ -1,0 +1,33 @@
+{
+  "pid": "P12446",
+  "property_label": "ISCED field",
+  "tau": 0.5,
+  "n_candidates": 2384,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "curriculum (Q207137)",
+    "range": "ISCED Detailed Field (Q113594515)",
+    "coverage": 0.5,
+    "depth": 0.875
+  },
+  "skyline": [
+    {
+      "domain": "curriculum (Q207137)",
+      "range": "ISCED Detailed Field (Q113594515)",
+      "coverage": 0.5,
+      "depth": 0.875
+    },
+    {
+      "domain": "continuing education (Q828748)",
+      "range": "ISCED Detailed Field (Q113594515)",
+      "coverage": 0.5,
+      "depth": 0.875
+    },
+    {
+      "domain": "primary school (Q9842)",
+      "range": "ISCED Narrow Field (Q113586460)",
+      "coverage": 0.5,
+      "depth": 0.875
+    }
+  ]
+}

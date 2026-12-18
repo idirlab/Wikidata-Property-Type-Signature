@@ -1,0 +1,2217 @@
+{
+  "pid": "P122",
+  "property_label": "basic form of government",
+  "tau": 0.5,
+  "n_candidates": 700,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "being (Q24229398)",
+    "range": "form of state (Q183039)",
+    "coverage": 0.8442,
+    "depth": 0.4111
+  },
+  "skyline": [
+    {
+      "domain": "being (Q24229398)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.8442,
+      "depth": 0.4111
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.84,
+      "depth": 0.4111
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7182,
+      "depth": 0.4778
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7165,
+      "depth": 0.4778
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7445,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7445,
+      "depth": 0.4444
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7402,
+      "depth": 0.4444
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7402,
+      "depth": 0.4444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.8495,
+      "depth": 0.3778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.8453,
+      "depth": 0.3778
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.72,
+      "depth": 0.4444
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7175,
+      "depth": 0.4444
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "political system (Q28108)",
+      "coverage": 0.8566,
+      "depth": 0.3556
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8492,
+      "depth": 0.3556
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7296,
+      "depth": 0.4222
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7253,
+      "depth": 0.4222
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.8499,
+      "depth": 0.3444
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.8456,
+      "depth": 0.3444
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7239,
+      "depth": 0.4111
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7207,
+      "depth": 0.4111
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7197,
+      "depth": 0.4111
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7179,
+      "depth": 0.4111
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7179,
+      "depth": 0.4111
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7566,
+      "depth": 0.3889
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7566,
+      "depth": 0.3889
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7161,
+      "depth": 0.4111
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7495,
+      "depth": 0.3889
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7495,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "political system (Q28108)",
+      "coverage": 0.8627,
+      "depth": 0.3222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8559,
+      "depth": 0.3222
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7314,
+      "depth": 0.3889
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7498,
+      "depth": 0.3778
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7296,
+      "depth": 0.3889
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7264,
+      "depth": 0.3889
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7456,
+      "depth": 0.3778
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7449,
+      "depth": 0.3778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7438,
+      "depth": 0.3778
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7406,
+      "depth": 0.3778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7395,
+      "depth": 0.3778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.8524,
+      "depth": 0.3111
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8694,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.8481,
+      "depth": 0.3111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.8428,
+      "depth": 0.3111
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "class (Q16889133)",
+      "coverage": 0.862,
+      "depth": 0.3
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.8396,
+      "depth": 0.3111
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7229,
+      "depth": 0.3778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7211,
+      "depth": 0.3778
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7207,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.72,
+      "depth": 0.3778
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7189,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7186,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7182,
+      "depth": 0.3778
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.737,
+      "depth": 0.3667
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7168,
+      "depth": 0.3778
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7328,
+      "depth": 0.3667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "political system (Q28108)",
+      "coverage": 0.863,
+      "depth": 0.2889
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8563,
+      "depth": 0.2889
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7353,
+      "depth": 0.3556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.8687,
+      "depth": 0.2778
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7321,
+      "depth": 0.3556
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7509,
+      "depth": 0.3444
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7296,
+      "depth": 0.3556
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7292,
+      "depth": 0.3556
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7679,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7679,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.8641,
+      "depth": 0.2778
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7278,
+      "depth": 0.3556
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7466,
+      "depth": 0.3444
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7452,
+      "depth": 0.3444
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "type (Q21146257)",
+      "coverage": 0.725,
+      "depth": 0.3556
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7619,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7619,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8772,
+      "depth": 0.2667
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.741,
+      "depth": 0.3444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8698,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7278,
+      "depth": 0.3444
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7257,
+      "depth": 0.3444
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7619,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7221,
+      "depth": 0.3444
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7204,
+      "depth": 0.3444
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7388,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7569,
+      "depth": 0.3222
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7374,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7559,
+      "depth": 0.3222
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7548,
+      "depth": 0.3222
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7339,
+      "depth": 0.3333
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7498,
+      "depth": 0.3222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "political system (Q28108)",
+      "coverage": 0.8655,
+      "depth": 0.2556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7488,
+      "depth": 0.3222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8588,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7594,
+      "depth": 0.3111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "political system (Q28108)",
+      "coverage": 0.8563,
+      "depth": 0.2556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7569,
+      "depth": 0.3111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7551,
+      "depth": 0.3111
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7353,
+      "depth": 0.3222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7527,
+      "depth": 0.3111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8499,
+      "depth": 0.2556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7328,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7324,
+      "depth": 0.3222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7314,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7307,
+      "depth": 0.3222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7289,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7285,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7268,
+      "depth": 0.3222
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8779,
+      "depth": 0.2333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8705,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "political system (Q28108)",
+      "coverage": 0.8825,
+      "depth": 0.2222
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7449,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7253,
+      "depth": 0.3111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "political system (Q28108)",
+      "coverage": 0.763,
+      "depth": 0.2889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.7232,
+      "depth": 0.3111
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.7225,
+      "depth": 0.3111
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7399,
+      "depth": 0.3
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7395,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.8747,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7576,
+      "depth": 0.2889
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.737,
+      "depth": 0.3
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7367,
+      "depth": 0.3
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7559,
+      "depth": 0.2889
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7356,
+      "depth": 0.3
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7328,
+      "depth": 0.3
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7324,
+      "depth": 0.3
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7509,
+      "depth": 0.2889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "system (Q58778)",
+      "coverage": 0.8776,
+      "depth": 0.2111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7402,
+      "depth": 0.2889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "type (Q21146257)",
+      "coverage": 0.736,
+      "depth": 0.2889
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.5216,
+      "depth": 0.4111
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7346,
+      "depth": 0.2889
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7732,
+      "depth": 0.2667
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.5199,
+      "depth": 0.4111
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7307,
+      "depth": 0.2889
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7683,
+      "depth": 0.2667
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7676,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7672,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8808,
+      "depth": 0.2
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7622,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7612,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.873,
+      "depth": 0.2
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.5021,
+      "depth": 0.4111
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.5004,
+      "depth": 0.4111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7722,
+      "depth": 0.2556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8691,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8872,
+      "depth": 0.1889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7697,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7658,
+      "depth": 0.2556
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "object (Q488383)",
+      "coverage": 0.8822,
+      "depth": 0.1889
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8616,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7445,
+      "depth": 0.2667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7633,
+      "depth": 0.2556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7413,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.741,
+      "depth": 0.2667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7402,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7388,
+      "depth": 0.2667
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.874,
+      "depth": 0.1889
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "class (Q16889133)",
+      "coverage": 0.737,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7367,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7346,
+      "depth": 0.2667
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.753,
+      "depth": 0.2556
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "object (Q488383)",
+      "coverage": 0.747,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8978,
+      "depth": 0.1667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "system (Q58778)",
+      "coverage": 0.8783,
+      "depth": 0.1778
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7417,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7381,
+      "depth": 0.2556
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.5234,
+      "depth": 0.3778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.775,
+      "depth": 0.2333
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.5216,
+      "depth": 0.3778
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.5213,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "political system (Q28108)",
+      "coverage": 0.7349,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8893,
+      "depth": 0.1667
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.5195,
+      "depth": 0.3778
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7335,
+      "depth": 0.2556
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7693,
+      "depth": 0.2333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "class (Q16889133)",
+      "coverage": 0.769,
+      "depth": 0.2333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7676,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7857,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7857,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7637,
+      "depth": 0.2333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7615,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.7807,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "object (Q488383)",
+      "coverage": 0.7807,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.896,
+      "depth": 0.1556
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "system (Q58778)",
+      "coverage": 0.7402,
+      "depth": 0.2444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.8903,
+      "depth": 0.1556
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7736,
+      "depth": 0.2222
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7736,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7498,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8822,
+      "depth": 0.1556
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "political system (Q28108)",
+      "coverage": 0.5312,
+      "depth": 0.3556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7449,
+      "depth": 0.2333
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7431,
+      "depth": 0.2333
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5259,
+      "depth": 0.3556
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7388,
+      "depth": 0.2333
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7548,
+      "depth": 0.2222
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7534,
+      "depth": 0.2222
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "object (Q488383)",
+      "coverage": 0.7488,
+      "depth": 0.2222
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9031,
+      "depth": 0.1333
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "object (Q488383)",
+      "coverage": 0.7473,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7857,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "system (Q58778)",
+      "coverage": 0.8811,
+      "depth": 0.1444
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "political system (Q28108)",
+      "coverage": 0.5114,
+      "depth": 0.3556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7828,
+      "depth": 0.2
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7427,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.78,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7771,
+      "depth": 0.2
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5046,
+      "depth": 0.3556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "system (Q58778)",
+      "coverage": 0.8694,
+      "depth": 0.1444
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "system (Q58778)",
+      "coverage": 0.7449,
+      "depth": 0.2111
+    },
+    {
+      "domain": "political entity (Q16562419)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7612,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "system (Q58778)",
+      "coverage": 0.7417,
+      "depth": 0.2111
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "system (Q58778)",
+      "coverage": 0.7413,
+      "depth": 0.2111
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8967,
+      "depth": 0.1222
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "system (Q58778)",
+      "coverage": 0.7392,
+      "depth": 0.2111
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "object (Q488383)",
+      "coverage": 0.8911,
+      "depth": 0.1222
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "political system (Q28108)",
+      "coverage": 0.5334,
+      "depth": 0.3222
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.747,
+      "depth": 0.2
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8829,
+      "depth": 0.1222
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "political system (Q28108)",
+      "coverage": 0.5309,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7438,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.8982,
+      "depth": 0.1111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.742,
+      "depth": 0.2
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5277,
+      "depth": 0.3222
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7608,
+      "depth": 0.1889
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5256,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7392,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9127,
+      "depth": 0.1
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7569,
+      "depth": 0.1889
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7952,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7952,
+      "depth": 0.1667
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "object (Q488383)",
+      "coverage": 0.7548,
+      "depth": 0.1889
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.753,
+      "depth": 0.1889
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7527,
+      "depth": 0.1889
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "system (Q58778)",
+      "coverage": 0.7697,
+      "depth": 0.1778
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "object (Q488383)",
+      "coverage": 0.7502,
+      "depth": 0.1889
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7488,
+      "depth": 0.1889
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "object (Q488383)",
+      "coverage": 0.747,
+      "depth": 0.1889
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "object (Q488383)",
+      "coverage": 0.7466,
+      "depth": 0.1889
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7445,
+      "depth": 0.1889
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7417,
+      "depth": 0.1889
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7413,
+      "depth": 0.1889
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "form of state (Q183039)",
+      "coverage": 0.5238,
+      "depth": 0.3111
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "form of government (Q1307214)",
+      "coverage": 0.522,
+      "depth": 0.3111
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7913,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "system (Q58778)",
+      "coverage": 0.7502,
+      "depth": 0.1778
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5348,
+      "depth": 0.3
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "object (Q488383)",
+      "coverage": 0.7864,
+      "depth": 0.1556
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.786,
+      "depth": 0.1556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.785,
+      "depth": 0.1556
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5319,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8996,
+      "depth": 0.0889
+    },
+    {
+      "domain": "polity (Q1063239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.763,
+      "depth": 0.1667
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "system (Q58778)",
+      "coverage": 0.7434,
+      "depth": 0.1778
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "object (Q488383)",
+      "coverage": 0.7811,
+      "depth": 0.1556
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7615,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.78,
+      "depth": 0.1556
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7793,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.8939,
+      "depth": 0.0889
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.774,
+      "depth": 0.1556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7729,
+      "depth": 0.1556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8864,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8857,
+      "depth": 0.0889
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5145,
+      "depth": 0.3
+    },
+    {
+      "domain": "former geographical object (Q96088545)",
+      "range": "political system (Q28108)",
+      "coverage": 0.5337,
+      "depth": 0.2889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "system (Q58778)",
+      "coverage": 0.786,
+      "depth": 0.1444
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.8808,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.7832,
+      "depth": 0.1444
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5096,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7619,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7583,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7583,
+      "depth": 0.1556
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9134,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8733,
+      "depth": 0.0889
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7559,
+      "depth": 0.1556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.7555,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "object (Q488383)",
+      "coverage": 0.7516,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.7512,
+      "depth": 0.1556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7502,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "object (Q488383)",
+      "coverage": 0.7491,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7459,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7456,
+      "depth": 0.1556
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7434,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.917,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9116,
+      "depth": 0.0556
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7931,
+      "depth": 0.1222
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5376,
+      "depth": 0.2667
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "entity (Q35120)",
+      "coverage": 0.769,
+      "depth": 0.1333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.7881,
+      "depth": 0.1222
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7878,
+      "depth": 0.1222
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5344,
+      "depth": 0.2667
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5341,
+      "depth": 0.2667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "system (Q58778)",
+      "coverage": 0.7473,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9028,
+      "depth": 0.0556
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7853,
+      "depth": 0.1222
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7654,
+      "depth": 0.1333
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5316,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "system (Q58778)",
+      "coverage": 0.7441,
+      "depth": 0.1444
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "object (Q488383)",
+      "coverage": 0.7825,
+      "depth": 0.1222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7807,
+      "depth": 0.1222
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7612,
+      "depth": 0.1333
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "object (Q488383)",
+      "coverage": 0.7803,
+      "depth": 0.1222
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7608,
+      "depth": 0.1333
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7754,
+      "depth": 0.1222
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7732,
+      "depth": 0.1222
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "political system (Q28108)",
+      "coverage": 0.5341,
+      "depth": 0.2556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7669,
+      "depth": 0.1222
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8009,
+      "depth": 0.1
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "type (Q21146257)",
+      "coverage": 0.528,
+      "depth": 0.2556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.7608,
+      "depth": 0.1222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9163,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7605,
+      "depth": 0.1222
+    },
+    {
+      "domain": "group or class of people (Q134601875)",
+      "range": "entity (Q35120)",
+      "coverage": 0.796,
+      "depth": 0.1
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7945,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7551,
+      "depth": 0.1222
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "object (Q488383)",
+      "coverage": 0.7534,
+      "depth": 0.1222
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7477,
+      "depth": 0.1222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9028,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8048,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.802,
+      "depth": 0.0889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.7991,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.7963,
+      "depth": 0.0889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7921,
+      "depth": 0.0889
+    },
+    {
+      "domain": "former geographical object (Q96088545)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.538,
+      "depth": 0.2333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7711,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7892,
+      "depth": 0.0889
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7669,
+      "depth": 0.1
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7669,
+      "depth": 0.1
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7644,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.934,
+      "depth": 0.0
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7644,
+      "depth": 0.0889
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8027,
+      "depth": 0.0667
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7612,
+      "depth": 0.0889
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7981,
+      "depth": 0.0667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.7576,
+      "depth": 0.0889
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7949,
+      "depth": 0.0667
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "object (Q488383)",
+      "coverage": 0.7541,
+      "depth": 0.0889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.752,
+      "depth": 0.0889
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7484,
+      "depth": 0.0889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7768,
+      "depth": 0.0667
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.5383,
+      "depth": 0.2
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "entity (Q35120)",
+      "coverage": 0.769,
+      "depth": 0.0667
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5344,
+      "depth": 0.2
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5472,
+      "depth": 0.1889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8155,
+      "depth": 0.0333
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "object (Q488383)",
+      "coverage": 0.5426,
+      "depth": 0.1889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8126,
+      "depth": 0.0333
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5373,
+      "depth": 0.1889
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5241,
+      "depth": 0.1889
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "object (Q488383)",
+      "coverage": 0.5213,
+      "depth": 0.1889
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5145,
+      "depth": 0.1889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7736,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7697,
+      "depth": 0.0333
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.55,
+      "depth": 0.1556
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5468,
+      "depth": 0.1556
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "object (Q488383)",
+      "coverage": 0.5454,
+      "depth": 0.1556
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "object (Q488383)",
+      "coverage": 0.5422,
+      "depth": 0.1556
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5397,
+      "depth": 0.1556
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5369,
+      "depth": 0.1556
+    },
+    {
+      "domain": "historical administrative division (Q19832712)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5518,
+      "depth": 0.1333
+    },
+    {
+      "domain": "former geographical object (Q96088545)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5504,
+      "depth": 0.1222
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "entity (Q35120)",
+      "coverage": 0.528,
+      "depth": 0.1333
+    },
+    {
+      "domain": "former geographical object (Q96088545)",
+      "range": "object (Q488383)",
+      "coverage": 0.5458,
+      "depth": 0.1222
+    },
+    {
+      "domain": "historical region (Q1620908)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5546,
+      "depth": 0.1
+    },
+    {
+      "domain": "former administrative territorial entity (Q19953632)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5515,
+      "depth": 0.1
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5507,
+      "depth": 0.0889
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "object (Q488383)",
+      "coverage": 0.5461,
+      "depth": 0.0889
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5401,
+      "depth": 0.0889
+    },
+    {
+      "domain": "former geographical object (Q96088545)",
+      "range": "entity (Q35120)",
+      "coverage": 0.555,
+      "depth": 0.0667
+    },
+    {
+      "domain": "former entity (Q15893266)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5554,
+      "depth": 0.0333
+    }
+  ]
+}

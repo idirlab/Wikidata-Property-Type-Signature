@@ -1,0 +1,51 @@
+{
+  "pid": "P4271",
+  "property_label": "rating",
+  "tau": 0.5,
+  "n_candidates": 2088,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sailboat class (Q106179098)",
+    "range": "integer (Q12503)",
+    "coverage": 0.8228,
+    "depth": 0.5667
+  },
+  "skyline": [
+    {
+      "domain": "sailboat class (Q106179098)",
+      "range": "integer (Q12503)",
+      "coverage": 0.8228,
+      "depth": 0.5667
+    },
+    {
+      "domain": "intangible good (Q194980)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9029,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9199,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sailboat class (Q106179098)",
+      "range": "composite number (Q50707)",
+      "coverage": 0.7985,
+      "depth": 0.3444
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9078,
+      "depth": 0.2667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9078,
+      "depth": 0.2667
+    }
+  ]
+}

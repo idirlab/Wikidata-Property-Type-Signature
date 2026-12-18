@@ -1,0 +1,39 @@
+{
+  "pid": "P5804",
+  "property_label": "has program committee member",
+  "tau": 0.5,
+  "n_candidates": 1914,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "meeting (Q2761147)",
+    "range": "human (Q5)",
+    "coverage": 0.9954,
+    "depth": 0.5571
+  },
+  "skyline": [
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "human (Q5)",
+      "coverage": 0.9954,
+      "depth": 0.5571
+    },
+    {
+      "domain": "scientific event (Q52260246)",
+      "range": "human (Q5)",
+      "coverage": 0.978,
+      "depth": 0.5571
+    },
+    {
+      "domain": "recurring event edition (Q27968055)",
+      "range": "human (Q5)",
+      "coverage": 0.9757,
+      "depth": 0.5571
+    },
+    {
+      "domain": "academic conference (Q2020153)",
+      "range": "human (Q5)",
+      "coverage": 0.5778,
+      "depth": 0.6286
+    }
+  ]
+}

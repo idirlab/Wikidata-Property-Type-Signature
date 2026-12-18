@@ -1,0 +1,33 @@
+{
+  "pid": "P9237",
+  "property_label": "reissue of",
+  "tau": 0.5,
+  "n_candidates": 169,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "album (Q482994)",
+    "range": "album (Q482994)",
+    "coverage": 0.7907,
+    "depth": 0.5903
+  },
+  "skyline": [
+    {
+      "domain": "album (Q482994)",
+      "range": "album (Q482994)",
+      "coverage": 0.7907,
+      "depth": 0.5903
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "work of art (Q838948)",
+      "coverage": 0.9585,
+      "depth": 0.3542
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work of art (Q838948)",
+      "coverage": 0.9537,
+      "depth": 0.2292
+    }
+  ]
+}

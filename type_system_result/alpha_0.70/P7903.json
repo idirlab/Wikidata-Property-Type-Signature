@@ -1,0 +1,87 @@
+{
+  "pid": "P7903",
+  "property_label": "gained territory from",
+  "tau": 0.5,
+  "n_candidates": 2023,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "military tactics (Q207645)",
+    "range": "group of humans (Q16334295)",
+    "coverage": 0.7,
+    "depth": 0.8125
+  },
+  "skyline": [
+    {
+      "domain": "military tactics (Q207645)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7,
+      "depth": 0.8125
+    },
+    {
+      "domain": "human settlement (Q486972)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.8,
+      "depth": 0.5347
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.5,
+      "depth": 0.5347
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "historical region (Q1620908)",
+      "coverage": 0.5,
+      "depth": 0.5208
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.5,
+      "depth": 0.4792
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.5,
+      "depth": 0.4792
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.5,
+      "depth": 0.4236
+    },
+    {
+      "domain": "human settlement (Q486972)",
+      "range": "historical region (Q1620908)",
+      "coverage": 0.5,
+      "depth": 0.4097
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "former administrative territorial entity (Q19953632)",
+      "coverage": 0.5,
+      "depth": 0.4097
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "former administrative territorial entity (Q19953632)",
+      "coverage": 0.5,
+      "depth": 0.3542
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "former administrative territorial entity (Q19953632)",
+      "coverage": 0.5,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "former administrative territorial entity (Q19953632)",
+      "coverage": 0.5,
+      "depth": 0.2986
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pid": "P8625",
+  "property_label": "bibliography",
+  "tau": 0.5,
+  "n_candidates": 572,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal person (Q3778211)",
+    "range": "bibliography (Q1631107)",
+    "coverage": 0.6167,
+    "depth": 0.5125
+  },
+  "skyline": [
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "bibliography (Q1631107)",
+      "coverage": 0.6167,
+      "depth": 0.5125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "bibliography (Q1631107)",
+      "coverage": 0.8,
+      "depth": 0.3458
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "means (Q12774177)",
+      "coverage": 0.5,
+      "depth": 0.475
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.5,
+      "depth": 0.35
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5,
+      "depth": 0.1625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5,
+      "depth": 0.1625
+    }
+  ]
+}

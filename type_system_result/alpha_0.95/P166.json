@@ -1,0 +1,45 @@
+{
+  "pid": "P166",
+  "property_label": "award received",
+  "tau": 0.5,
+  "n_candidates": 693,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "award (Q618779)",
+    "coverage": 0.9472,
+    "depth": 0.2812
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "award (Q618779)",
+      "coverage": 0.9472,
+      "depth": 0.2812
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "role (Q4897819)",
+      "coverage": 0.5397,
+      "depth": 0.3438
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6304,
+      "depth": 0.2812
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6964,
+      "depth": 0.2188
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.5925,
+      "depth": 0.2188
+    }
+  ]
+}

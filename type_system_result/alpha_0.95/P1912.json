@@ -1,0 +1,51 @@
+{
+  "pid": "P1912",
+  "property_label": "gene deletion association with",
+  "tau": 0.5,
+  "n_candidates": 540,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "gene (Q7187)",
+    "range": "class (Q16889133)",
+    "coverage": 1.0,
+    "depth": 0.7143
+  },
+  "skyline": [
+    {
+      "domain": "gene (Q7187)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.7143
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7692,
+      "depth": 0.8571
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.7692,
+      "depth": 0.8571
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "condition (Q813912)",
+      "coverage": 0.8462,
+      "depth": 0.7857
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5385,
+      "depth": 0.9286
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "type (Q21146257)",
+      "coverage": 0.6154,
+      "depth": 0.7857
+    }
+  ]
+}

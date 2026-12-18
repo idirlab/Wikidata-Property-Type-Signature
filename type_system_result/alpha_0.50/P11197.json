@@ -1,0 +1,33 @@
+{
+  "pid": "P11197",
+  "property_label": "build system",
+  "tau": 0.5,
+  "n_candidates": 2320,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "computer program (Q40056)",
+    "range": "build system (Q114900460)",
+    "coverage": 0.5455,
+    "depth": 0.5903
+  },
+  "skyline": [
+    {
+      "domain": "computer program (Q40056)",
+      "range": "build system (Q114900460)",
+      "coverage": 0.5455,
+      "depth": 0.5903
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "build system (Q114900460)",
+      "coverage": 0.5195,
+      "depth": 0.5903
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "information (Q11028)",
+      "coverage": 0.5974,
+      "depth": 0.2917
+    }
+  ]
+}

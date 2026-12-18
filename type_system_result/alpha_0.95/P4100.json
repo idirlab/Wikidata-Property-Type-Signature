@@ -1,0 +1,33 @@
+{
+  "pid": "P4100",
+  "property_label": "parliamentary group",
+  "tau": 0.5,
+  "n_candidates": 825,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "parliamentary group (Q14565252)",
+    "coverage": 0.8679,
+    "depth": 0.575
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "parliamentary group (Q14565252)",
+      "coverage": 0.8679,
+      "depth": 0.575
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "parliamentary group (Q848197)",
+      "coverage": 0.9217,
+      "depth": 0.5125
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "political organization (Q7210356)",
+      "coverage": 0.9811,
+      "depth": 0.45
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pid": "P1011",
+  "property_label": "excluding",
+  "tau": 0.5,
+  "n_candidates": 30,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "Sufi terminology (Q12189625)",
+    "range": "Islamic term (Q23384401)",
+    "coverage": 0.6182,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "Sufi terminology (Q12189625)",
+      "range": "Islamic term (Q23384401)",
+      "coverage": 0.6182,
+      "depth": 0.4167
+    },
+    {
+      "domain": "Sufi terminology (Q12189625)",
+      "range": "concept (Q151885)",
+      "coverage": 0.6545,
+      "depth": 0.2917
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Islamic term (Q23384401)",
+      "coverage": 0.6545,
+      "depth": 0.2833
+    },
+    {
+      "domain": "Sufi terminology (Q12189625)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6909,
+      "depth": 0.2292
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "concept (Q151885)",
+      "coverage": 0.6909,
+      "depth": 0.1583
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8,
+      "depth": 0.0958
+    }
+  ]
+}

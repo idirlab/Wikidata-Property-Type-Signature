@@ -1,0 +1,81 @@
+{
+  "pid": "P483",
+  "property_label": "recorded at studio or venue",
+  "tau": 0.5,
+  "n_candidates": 653,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work of art (Q838948)",
+    "range": "recording studio (Q746369)",
+    "coverage": 0.6423,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "work of art (Q838948)",
+      "range": "recording studio (Q746369)",
+      "coverage": 0.6423,
+      "depth": 0.3
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "building (Q41176)",
+      "coverage": 0.6387,
+      "depth": 0.3
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "building (Q41176)",
+      "coverage": 0.6234,
+      "depth": 0.2667
+    },
+    {
+      "domain": "album (Q482994)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5025,
+      "depth": 0.3
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "creative work (Q17537576)",
+      "coverage": 0.5022,
+      "depth": 0.3
+    },
+    {
+      "domain": "release group (Q108346082)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5004,
+      "depth": 0.2667
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.554,
+      "depth": 0.2333
+    },
+    {
+      "domain": "album (Q482994)",
+      "range": "system (Q58778)",
+      "coverage": 0.5005,
+      "depth": 0.2333
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.5388,
+      "depth": 0.2
+    },
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5103,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5011,
+      "depth": 0.0667
+    }
+  ]
+}

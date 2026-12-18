@@ -1,0 +1,33 @@
+{
+  "pid": "P8030",
+  "property_label": "military size designation",
+  "tau": 0.5,
+  "n_candidates": 252,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "military unit (Q176799)",
+    "range": "military unit size class (Q21506450)",
+    "coverage": 0.7616,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "military unit (Q176799)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.7616,
+      "depth": 0.5625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.9909,
+      "depth": 0.3625
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "military unit size class (Q21506450)",
+      "coverage": 0.9901,
+      "depth": 0.3625
+    }
+  ]
+}

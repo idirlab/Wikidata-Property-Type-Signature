@@ -1,0 +1,45 @@
+{
+  "pid": "P1002",
+  "property_label": "engine configuration",
+  "tau": 0.5,
+  "n_candidates": 96,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "engine configuration (Q2576663)",
+    "coverage": 0.9358,
+    "depth": 0.303
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9358,
+      "depth": 0.303
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.8938,
+      "depth": 0.303
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.7076,
+      "depth": 0.3485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9243,
+      "depth": 0.2576
+    },
+    {
+      "domain": "engine model (Q15057021)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.6147,
+      "depth": 0.303
+    }
+  ]
+}

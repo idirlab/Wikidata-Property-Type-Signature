@@ -1,0 +1,63 @@
+{
+  "pid": "P5248",
+  "property_label": "medical evacuation to",
+  "tau": 0.5,
+  "n_candidates": 3065,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "disaster (Q3839081)",
+    "range": "hospital (Q16917)",
+    "coverage": 0.8115,
+    "depth": 0.5347
+  },
+  "skyline": [
+    {
+      "domain": "disaster (Q3839081)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.8115,
+      "depth": 0.5347
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5574,
+      "depth": 0.5903
+    },
+    {
+      "domain": "attack (Q1174599)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5246,
+      "depth": 0.5903
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "medical facility (Q4260475)",
+      "coverage": 0.5164,
+      "depth": 0.5347
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "building (Q41176)",
+      "coverage": 0.5082,
+      "depth": 0.5347
+    },
+    {
+      "domain": "death (Q4)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5,
+      "depth": 0.4722
+    },
+    {
+      "domain": "type (Q21146257)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5082,
+      "depth": 0.4097
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "hospital (Q16917)",
+      "coverage": 0.5328,
+      "depth": 0.3681
+    }
+  ]
+}

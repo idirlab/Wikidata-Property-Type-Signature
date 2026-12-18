@@ -1,0 +1,147 @@
+{
+  "pid": "P533",
+  "property_label": "target",
+  "tau": 0.5,
+  "n_candidates": 201,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.5405,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5405,
+      "depth": 0.3667
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5318,
+      "depth": 0.3
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5134,
+      "depth": 0.3
+    },
+    {
+      "domain": "social issue (Q1920219)",
+      "range": "object (Q488383)",
+      "coverage": 0.5335,
+      "depth": 0.2667
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5311,
+      "depth": 0.2667
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5087,
+      "depth": 0.2667
+    },
+    {
+      "domain": "state (Q3505845)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.502,
+      "depth": 0.2667
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5438,
+      "depth": 0.2333
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5361,
+      "depth": 0.2333
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "object (Q488383)",
+      "coverage": 0.5278,
+      "depth": 0.2333
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5696,
+      "depth": 0.2
+    },
+    {
+      "domain": "violence (Q124490)",
+      "range": "object (Q488383)",
+      "coverage": 0.5562,
+      "depth": 0.2
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5023,
+      "depth": 0.2
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "entity (Q35120)",
+      "coverage": 0.573,
+      "depth": 0.1667
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5492,
+      "depth": 0.1333
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5378,
+      "depth": 0.1333
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.5127,
+      "depth": 0.1333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "object (Q488383)",
+      "coverage": 0.5673,
+      "depth": 0.1
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5147,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5033,
+      "depth": 0.1
+    },
+    {
+      "domain": "result (Q2995644)",
+      "range": "object (Q488383)",
+      "coverage": 0.5044,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5137,
+      "depth": 0.0333
+    }
+  ]
+}

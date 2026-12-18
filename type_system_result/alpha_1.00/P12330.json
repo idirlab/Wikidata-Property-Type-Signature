@@ -1,0 +1,39 @@
+{
+  "pid": "P12330",
+  "property_label": "Philippine middle name",
+  "tau": 0.5,
+  "n_candidates": 792,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "family name (Q101352)",
+    "coverage": 0.9857,
+    "depth": 0.5636
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "family name (Q101352)",
+      "coverage": 0.9857,
+      "depth": 0.5636
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9976,
+      "depth": 0.5182
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 1.0,
+      "depth": 0.2909
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 1.0,
+      "depth": 0.2455
+    }
+  ]
+}

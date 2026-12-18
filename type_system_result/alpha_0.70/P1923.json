@@ -1,0 +1,27 @@
+{
+  "pid": "P1923",
+  "property_label": "participating team",
+  "tau": 0.5,
+  "n_candidates": 1313,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sporting event (Q16510064)",
+    "range": "sports team (Q12973014)",
+    "coverage": 0.7826,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.7826,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sports match (Q118496986)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.5731,
+      "depth": 0.3
+    }
+  ]
+}

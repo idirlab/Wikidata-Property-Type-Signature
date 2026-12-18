@@ -1,0 +1,63 @@
+{
+  "pid": "P4379",
+  "property_label": "youth wing",
+  "tau": 0.5,
+  "n_candidates": 624,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "youth organization (Q1572070)",
+    "coverage": 0.7219,
+    "depth": 0.4556
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "youth organization (Q1572070)",
+      "coverage": 0.7219,
+      "depth": 0.4556
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7781,
+      "depth": 0.4
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "youth organization (Q1572070)",
+      "coverage": 0.9082,
+      "depth": 0.3222
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9796,
+      "depth": 0.2667
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "juvenile political organization (Q2493450)",
+      "coverage": 0.5816,
+      "depth": 0.4444
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "youth organization (Q1572070)",
+      "coverage": 0.6582,
+      "depth": 0.3889
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "political organization (Q7210356)",
+      "coverage": 0.6173,
+      "depth": 0.3889
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7117,
+      "depth": 0.3333
+    }
+  ]
+}

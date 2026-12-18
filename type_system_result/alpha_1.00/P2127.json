@@ -1,0 +1,45 @@
+{
+  "pid": "P2127",
+  "property_label": "International Nuclear Event Scale",
+  "tau": 0.5,
+  "n_candidates": 2074,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "incident (Q12890393)",
+    "range": "level of INES scale (Q21012976)",
+    "coverage": 0.8824,
+    "depth": 0.5714
+  },
+  "skyline": [
+    {
+      "domain": "incident (Q12890393)",
+      "range": "level of INES scale (Q21012976)",
+      "coverage": 0.8824,
+      "depth": 0.5714
+    },
+    {
+      "domain": "nuclear accident (Q1620824)",
+      "range": "level of INES scale (Q21012976)",
+      "coverage": 0.7647,
+      "depth": 0.6429
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "level of INES scale (Q21012976)",
+      "coverage": 1.0,
+      "depth": 0.3571
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "level of INES scale (Q21012976)",
+      "coverage": 0.8235,
+      "depth": 0.4286
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "level of INES scale (Q21012976)",
+      "coverage": 0.8235,
+      "depth": 0.3571
+    }
+  ]
+}

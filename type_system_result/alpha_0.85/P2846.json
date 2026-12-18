@@ -1,0 +1,39 @@
+{
+  "pid": "P2846",
+  "property_label": "disabled accessibility",
+  "tau": 0.5,
+  "n_candidates": 136,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "quality (Q1207505)",
+    "coverage": 0.7481,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7481,
+      "depth": 0.4667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.7431,
+      "depth": 0.3833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "quality (Q1207505)",
+      "coverage": 0.5069,
+      "depth": 0.5083
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8824,
+      "depth": 0.1833
+    }
+  ]
+}

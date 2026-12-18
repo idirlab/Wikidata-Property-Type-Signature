@@ -1,0 +1,27 @@
+{
+  "pid": "P1026",
+  "property_label": "academic thesis",
+  "tau": 0.5,
+  "n_candidates": 1386,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "thesis (Q1266946)",
+    "coverage": 0.9968,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "thesis (Q1266946)",
+      "coverage": 0.9968,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "doctoral thesis (Q187685)",
+      "coverage": 0.8189,
+      "depth": 0.3
+    }
+  ]
+}

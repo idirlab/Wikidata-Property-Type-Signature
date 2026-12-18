@@ -1,0 +1,1437 @@
+{
+  "pid": "P1050",
+  "property_label": "medical condition",
+  "tau": 0.5,
+  "n_candidates": 531,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "mammal (Q7377)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.7355,
+    "depth": 0.5938
+  },
+  "skyline": [
+    {
+      "domain": "mammal (Q7377)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7355,
+      "depth": 0.5938
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8296,
+      "depth": 0.4938
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.651,
+      "depth": 0.5938
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8297,
+      "depth": 0.4437
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8672,
+      "depth": 0.3937
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6582,
+      "depth": 0.5437
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6541,
+      "depth": 0.5437
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8308,
+      "depth": 0.3937
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "entity (Q35120)",
+      "coverage": 0.869,
+      "depth": 0.3438
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7354,
+      "depth": 0.4375
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6583,
+      "depth": 0.4938
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "property (Q937228)",
+      "coverage": 0.6975,
+      "depth": 0.4437
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8293,
+      "depth": 0.3375
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7368,
+      "depth": 0.4062
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7363,
+      "depth": 0.4062
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.736,
+      "depth": 0.4062
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7357,
+      "depth": 0.4062
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6584,
+      "depth": 0.4437
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8311,
+      "depth": 0.3063
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8311,
+      "depth": 0.3063
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8306,
+      "depth": 0.3063
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8297,
+      "depth": 0.3063
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7372,
+      "depth": 0.375
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7366,
+      "depth": 0.375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6508,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8294,
+      "depth": 0.2875
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8322,
+      "depth": 0.275
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8315,
+      "depth": 0.275
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7389,
+      "depth": 0.3438
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7375,
+      "depth": 0.3438
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.737,
+      "depth": 0.3438
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6524,
+      "depth": 0.4062
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6522,
+      "depth": 0.4062
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.652,
+      "depth": 0.4062
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6512,
+      "depth": 0.4062
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8673,
+      "depth": 0.2375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8669,
+      "depth": 0.2375
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6585,
+      "depth": 0.3937
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6584,
+      "depth": 0.3875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8312,
+      "depth": 0.2562
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8312,
+      "depth": 0.2562
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "condition (Q813912)",
+      "coverage": 0.658,
+      "depth": 0.3875
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8307,
+      "depth": 0.2562
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8297,
+      "depth": 0.2562
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6538,
+      "depth": 0.3875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8346,
+      "depth": 0.2437
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8329,
+      "depth": 0.2437
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8318,
+      "depth": 0.2437
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7391,
+      "depth": 0.3125
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6533,
+      "depth": 0.375
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6526,
+      "depth": 0.375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8305,
+      "depth": 0.2375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7726,
+      "depth": 0.2812
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8688,
+      "depth": 0.2062
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8688,
+      "depth": 0.2062
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8683,
+      "depth": 0.2062
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8673,
+      "depth": 0.2062
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6597,
+      "depth": 0.3563
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6594,
+      "depth": 0.3563
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6592,
+      "depth": 0.3563
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8322,
+      "depth": 0.225
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8315,
+      "depth": 0.225
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6583,
+      "depth": 0.3563
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7961,
+      "depth": 0.25
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6555,
+      "depth": 0.3563
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6553,
+      "depth": 0.3563
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.655,
+      "depth": 0.3563
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6542,
+      "depth": 0.3563
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8691,
+      "depth": 0.1875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8687,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7441,
+      "depth": 0.2812
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8348,
+      "depth": 0.2125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8329,
+      "depth": 0.2125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6551,
+      "depth": 0.3438
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8694,
+      "depth": 0.1812
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6536,
+      "depth": 0.3438
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6528,
+      "depth": 0.3438
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8323,
+      "depth": 0.2062
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8323,
+      "depth": 0.2062
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8317,
+      "depth": 0.2062
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6584,
+      "depth": 0.3375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "state (Q3505845)",
+      "coverage": 0.658,
+      "depth": 0.3375
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8308,
+      "depth": 0.2062
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.904,
+      "depth": 0.15
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8699,
+      "depth": 0.175
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8691,
+      "depth": 0.175
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8347,
+      "depth": 0.1938
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6606,
+      "depth": 0.325
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6598,
+      "depth": 0.325
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8329,
+      "depth": 0.1938
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8318,
+      "depth": 0.1938
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6563,
+      "depth": 0.325
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6556,
+      "depth": 0.325
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8402,
+      "depth": 0.1812
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "property (Q937228)",
+      "coverage": 0.6976,
+      "depth": 0.2875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8706,
+      "depth": 0.1562
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8706,
+      "depth": 0.1562
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "property (Q937228)",
+      "coverage": 0.6972,
+      "depth": 0.2875
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8701,
+      "depth": 0.1562
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8691,
+      "depth": 0.1562
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6553,
+      "depth": 0.3125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6537,
+      "depth": 0.3125
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8333,
+      "depth": 0.175
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6597,
+      "depth": 0.3063
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6595,
+      "depth": 0.3063
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8326,
+      "depth": 0.175
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6592,
+      "depth": 0.3063
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6584,
+      "depth": 0.3063
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8724,
+      "depth": 0.1437
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8706,
+      "depth": 0.1437
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8695,
+      "depth": 0.1437
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6624,
+      "depth": 0.2938
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8349,
+      "depth": 0.1625
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6609,
+      "depth": 0.2938
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "condition (Q813912)",
+      "coverage": 0.66,
+      "depth": 0.2938
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q5127848)",
+      "coverage": 0.833,
+      "depth": 0.1625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6581,
+      "depth": 0.2938
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6744,
+      "depth": 0.2812
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6566,
+      "depth": 0.2938
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6558,
+      "depth": 0.2938
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8695,
+      "depth": 0.1313
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6586,
+      "depth": 0.2875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6582,
+      "depth": 0.2875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "property (Q937228)",
+      "coverage": 0.6989,
+      "depth": 0.2562
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "property (Q937228)",
+      "coverage": 0.6987,
+      "depth": 0.2562
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8718,
+      "depth": 0.125
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "property (Q937228)",
+      "coverage": 0.6985,
+      "depth": 0.2562
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q5127848)",
+      "coverage": 0.9041,
+      "depth": 0.1
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.871,
+      "depth": 0.125
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "property (Q937228)",
+      "coverage": 0.6976,
+      "depth": 0.2562
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.7018,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6602,
+      "depth": 0.2812
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8358,
+      "depth": 0.1437
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.834,
+      "depth": 0.1437
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6606,
+      "depth": 0.275
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6598,
+      "depth": 0.275
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8329,
+      "depth": 0.1437
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8726,
+      "depth": 0.1125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8706,
+      "depth": 0.1125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9073,
+      "depth": 0.0813
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8403,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9456,
+      "depth": 0.05
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6626,
+      "depth": 0.2625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6609,
+      "depth": 0.2625
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6583,
+      "depth": 0.2625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6567,
+      "depth": 0.2625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8743,
+      "depth": 0.0938
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6599,
+      "depth": 0.2562
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6597,
+      "depth": 0.2562
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6594,
+      "depth": 0.2562
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "property (Q937228)",
+      "coverage": 0.6999,
+      "depth": 0.225
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6585,
+      "depth": 0.2562
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8724,
+      "depth": 0.0938
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "property (Q937228)",
+      "coverage": 0.6991,
+      "depth": 0.225
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8713,
+      "depth": 0.0938
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "condition (Q813912)",
+      "coverage": 0.682,
+      "depth": 0.2313
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8783,
+      "depth": 0.0813
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.836,
+      "depth": 0.1125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6625,
+      "depth": 0.2437
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6776,
+      "depth": 0.2313
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6609,
+      "depth": 0.2437
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8341,
+      "depth": 0.1125
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "state (Q3505845)",
+      "coverage": 0.66,
+      "depth": 0.2437
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8709,
+      "depth": 0.0813
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "condition (Q813912)",
+      "coverage": 0.71,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6675,
+      "depth": 0.2313
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6587,
+      "depth": 0.2375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9058,
+      "depth": 0.05
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6582,
+      "depth": 0.2375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.7051,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.6633,
+      "depth": 0.2313
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6608,
+      "depth": 0.225
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.7017,
+      "depth": 0.1938
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8745,
+      "depth": 0.0625
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.66,
+      "depth": 0.225
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "property (Q937228)",
+      "coverage": 0.7002,
+      "depth": 0.1938
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8725,
+      "depth": 0.0625
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "property (Q937228)",
+      "coverage": 0.6993,
+      "depth": 0.1938
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9095,
+      "depth": 0.0312
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8414,
+      "depth": 0.0813
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9483,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5102,
+      "depth": 0.3312
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6626,
+      "depth": 0.2125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "state (Q3505845)",
+      "coverage": 0.661,
+      "depth": 0.2125
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6599,
+      "depth": 0.2062
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6597,
+      "depth": 0.2062
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6595,
+      "depth": 0.2062
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6586,
+      "depth": 0.2062
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8802,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6821,
+      "depth": 0.1812
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6627,
+      "depth": 0.1938
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5223,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6611,
+      "depth": 0.1938
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "property (Q937228)",
+      "coverage": 0.7019,
+      "depth": 0.1625
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6602,
+      "depth": 0.1938
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "property (Q937228)",
+      "coverage": 0.7002,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "state (Q3505845)",
+      "coverage": 0.7102,
+      "depth": 0.15
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "state (Q3505845)",
+      "coverage": 0.6676,
+      "depth": 0.1812
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.7214,
+      "depth": 0.1313
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6609,
+      "depth": 0.175
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6601,
+      "depth": 0.175
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.7518,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "biological process (Q2996394)",
+      "coverage": 0.5113,
+      "depth": 0.2812
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.7069,
+      "depth": 0.1313
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6628,
+      "depth": 0.1625
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6612,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6823,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "biological process (Q2996394)",
+      "coverage": 0.5237,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6627,
+      "depth": 0.1437
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6612,
+      "depth": 0.1437
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6603,
+      "depth": 0.1437
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.7108,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6678,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5139,
+      "depth": 0.2313
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "physical process (Q17320256)",
+      "coverage": 0.5114,
+      "depth": 0.2313
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6629,
+      "depth": 0.1125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6612,
+      "depth": 0.1125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.527,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6823,
+      "depth": 0.0813
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical process (Q17320256)",
+      "coverage": 0.5238,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.7109,
+      "depth": 0.05
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.6678,
+      "depth": 0.0813
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.5011,
+      "depth": 0.1938
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "process (Q3249551)",
+      "coverage": 0.5159,
+      "depth": 0.1812
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "process (Q3249551)",
+      "coverage": 0.5015,
+      "depth": 0.1812
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5005,
+      "depth": 0.175
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "process (Q3249551)",
+      "coverage": 0.5286,
+      "depth": 0.15
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.5011,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.5188,
+      "depth": 0.1313
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5016,
+      "depth": 0.1437
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5004,
+      "depth": 0.1437
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.5042,
+      "depth": 0.1313
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.5319,
+      "depth": 0.1
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5016,
+      "depth": 0.1125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5193,
+      "depth": 0.0813
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5047,
+      "depth": 0.0813
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5325,
+      "depth": 0.05
+    }
+  ]
+}

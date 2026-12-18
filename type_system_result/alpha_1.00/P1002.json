@@ -1,0 +1,207 @@
+{
+  "pid": "P1002",
+  "property_label": "engine configuration",
+  "tau": 0.5,
+  "n_candidates": 96,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "engine configuration (Q2576663)",
+    "coverage": 0.9358,
+    "depth": 0.303
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9358,
+      "depth": 0.303
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.8938,
+      "depth": 0.303
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.7076,
+      "depth": 0.3485
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9243,
+      "depth": 0.2576
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.719,
+      "depth": 0.303
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.712,
+      "depth": 0.303
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9307,
+      "depth": 0.2121
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9186,
+      "depth": 0.2121
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.939,
+      "depth": 0.1919
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.9612,
+      "depth": 0.1667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8964,
+      "depth": 0.1919
+    },
+    {
+      "domain": "engine model (Q15057021)",
+      "range": "engine configuration (Q2576663)",
+      "coverage": 0.6147,
+      "depth": 0.303
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7095,
+      "depth": 0.2374
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9269,
+      "depth": 0.1465
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9402,
+      "depth": 0.1364
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.897,
+      "depth": 0.1364
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7209,
+      "depth": 0.1919
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7139,
+      "depth": 0.1919
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9332,
+      "depth": 0.101
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9212,
+      "depth": 0.101
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7101,
+      "depth": 0.1818
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9282,
+      "depth": 0.0909
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9644,
+      "depth": 0.0556
+    },
+    {
+      "domain": "engine model (Q15057021)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6167,
+      "depth": 0.1919
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7216,
+      "depth": 0.1364
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7146,
+      "depth": 0.1364
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9339,
+      "depth": 0.0455
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9218,
+      "depth": 0.0455
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9657,
+      "depth": 0.0
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7146,
+      "depth": 0.101
+    },
+    {
+      "domain": "engine model (Q15057021)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6173,
+      "depth": 0.1364
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7152,
+      "depth": 0.0455
+    }
+  ]
+}

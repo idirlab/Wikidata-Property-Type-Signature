@@ -1,0 +1,261 @@
+{
+  "pid": "P8745",
+  "property_label": "check-in time",
+  "tau": 0.5,
+  "n_candidates": 1540,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "lodging (Q5056668)",
+    "range": "time interval (Q186081)",
+    "coverage": 0.9985,
+    "depth": 0.5208
+  },
+  "skyline": [
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9985,
+      "depth": 0.5208
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9991,
+      "depth": 0.4653
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9991,
+      "depth": 0.4653
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9972,
+      "depth": 0.4653
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9982,
+      "depth": 0.4583
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9994,
+      "depth": 0.4097
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9993,
+      "depth": 0.4097
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9973,
+      "depth": 0.4097
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9988,
+      "depth": 0.4028
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9988,
+      "depth": 0.4028
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9969,
+      "depth": 0.4028
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9984,
+      "depth": 0.3958
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9987,
+      "depth": 0.3542
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9991,
+      "depth": 0.3472
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.999,
+      "depth": 0.3472
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.997,
+      "depth": 0.3472
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.999,
+      "depth": 0.3403
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.999,
+      "depth": 0.3403
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.997,
+      "depth": 0.3403
+    },
+    {
+      "domain": "lodging (Q5056668)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9987,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.9999,
+      "depth": 0.3056
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9994,
+      "depth": 0.2986
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9984,
+      "depth": 0.2917
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9993,
+      "depth": 0.2847
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9991,
+      "depth": 0.2847
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9972,
+      "depth": 0.2847
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9993,
+      "depth": 0.2778
+    },
+    {
+      "domain": "accommodation facility (Q48835818)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9993,
+      "depth": 0.2778
+    },
+    {
+      "domain": "hotel (Q27686)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9973,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9997,
+      "depth": 0.2431
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9991,
+      "depth": 0.2361
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9985,
+      "depth": 0.2292
+    },
+    {
+      "domain": "fixed construction (Q811430)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.2222
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9994,
+      "depth": 0.2222
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9975,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9994,
+      "depth": 0.1806
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9993,
+      "depth": 0.1736
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9988,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9996,
+      "depth": 0.1181
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0556
+    }
+  ]
+}

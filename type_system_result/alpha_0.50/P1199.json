@@ -1,0 +1,27 @@
+{
+  "pid": "P1199",
+  "property_label": "mode of inheritance",
+  "tau": 0.5,
+  "n_candidates": 540,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class of disease (Q112193867)",
+    "range": "mode of inheritance (Q1348351)",
+    "coverage": 0.89,
+    "depth": 0.7411
+  },
+  "skyline": [
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "mode of inheritance (Q1348351)",
+      "coverage": 0.89,
+      "depth": 0.7411
+    },
+    {
+      "domain": "disease (Q12136)",
+      "range": "mode of inheritance (Q1348351)",
+      "coverage": 0.67,
+      "depth": 0.8036
+    }
+  ]
+}

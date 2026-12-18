@@ -1,0 +1,33 @@
+{
+  "pid": "P6532",
+  "property_label": "has phenotype",
+  "tau": 0.5,
+  "n_candidates": 156,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class of disease (Q112193867)",
+    "range": "health problem (Q2057971)",
+    "coverage": 0.5158,
+    "depth": 0.4701
+  },
+  "skyline": [
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5158,
+      "depth": 0.4701
+    },
+    {
+      "domain": "class of disease (Q112193867)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7211,
+      "depth": 0.359
+    },
+    {
+      "domain": "rare disease (Q929833)",
+      "range": "property (Q937228)",
+      "coverage": 0.5105,
+      "depth": 0.3803
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "pid": "P5166",
+  "property_label": "established from medical condition",
+  "tau": 0.5,
+  "n_candidates": 162,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cell line (Q21014462)",
+    "range": "class (Q16889133)",
+    "coverage": 0.9576,
+    "depth": 0.4935
+  },
+  "skyline": [
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9576,
+      "depth": 0.4935
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.7623,
+      "depth": 0.5844
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5338,
+      "depth": 0.6299
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5404,
+      "depth": 0.5844
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5405,
+      "depth": 0.539
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "physiological condition (Q7189713)",
+      "coverage": 0.5405,
+      "depth": 0.539
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5338,
+      "depth": 0.539
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "process (Q3249551)",
+      "coverage": 0.5338,
+      "depth": 0.4935
+    },
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "property (Q937228)",
+      "coverage": 0.5474,
+      "depth": 0.4481
+    }
+  ]
+}

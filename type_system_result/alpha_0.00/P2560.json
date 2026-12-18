@@ -1,0 +1,69 @@
+{
+  "pid": "P2560",
+  "property_label": "GPU",
+  "tau": 0.5,
+  "n_candidates": 233,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "product model (Q10929058)",
+    "range": "work (Q386724)",
+    "coverage": 0.5271,
+    "depth": 0.3208
+  },
+  "skyline": [
+    {
+      "domain": "product model (Q10929058)",
+      "range": "work (Q386724)",
+      "coverage": 0.5271,
+      "depth": 0.3208
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5214,
+      "depth": 0.2583
+    },
+    {
+      "domain": "computer (Q68)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5128,
+      "depth": 0.225
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.547,
+      "depth": 0.1958
+    },
+    {
+      "domain": "computing platform (Q241317)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5356,
+      "depth": 0.1625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5214,
+      "depth": 0.1625
+    },
+    {
+      "domain": "machine (Q11019)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5385,
+      "depth": 0.1292
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5043,
+      "depth": 0.1292
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5157,
+      "depth": 0.0958
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P4884",
+  "property_label": "court",
+  "tau": 0.5,
+  "n_candidates": 3400,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal case (Q2334719)",
+    "range": "supreme court (Q190752)",
+    "coverage": 0.8622,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "supreme court (Q190752)",
+      "coverage": 0.8622,
+      "depth": 0.3667
+    },
+    {
+      "domain": "legal case (Q2334719)",
+      "range": "court (Q41487)",
+      "coverage": 0.9729,
+      "depth": 0.3
+    },
+    {
+      "domain": "court decision (Q327000)",
+      "range": "supreme court (Q190752)",
+      "coverage": 0.7528,
+      "depth": 0.3667
+    }
+  ]
+}

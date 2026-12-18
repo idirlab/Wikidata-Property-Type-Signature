@@ -1,0 +1,27 @@
+{
+  "pid": "P831",
+  "property_label": "parent club",
+  "tau": 0.5,
+  "n_candidates": 1452,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports team (Q12973014)",
+    "range": "sports club (Q847017)",
+    "coverage": 0.9231,
+    "depth": 0.4792
+  },
+  "skyline": [
+    {
+      "domain": "sports team (Q12973014)",
+      "range": "sports club (Q847017)",
+      "coverage": 0.9231,
+      "depth": 0.4792
+    },
+    {
+      "domain": "college sports team (Q18558301)",
+      "range": "university and college sports club (Q2367225)",
+      "coverage": 0.7538,
+      "depth": 0.575
+    }
+  ]
+}

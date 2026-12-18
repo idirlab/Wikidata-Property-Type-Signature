@@ -1,0 +1,111 @@
+{
+  "pid": "P3075",
+  "property_label": "official religion",
+  "tau": 0.5,
+  "n_candidates": 1443,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "administrative territorial entity (Q56061)",
+    "range": "religion or world view (Q71966963)",
+    "coverage": 0.7732,
+    "depth": 0.4333
+  },
+  "skyline": [
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "religion or world view (Q71966963)",
+      "coverage": 0.7732,
+      "depth": 0.4333
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "religion or world view (Q71966963)",
+      "coverage": 0.6264,
+      "depth": 0.4333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "world view (Q49447)",
+      "coverage": 0.5071,
+      "depth": 0.4
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6994,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "world view (Q49447)",
+      "coverage": 0.5086,
+      "depth": 0.3333
+    },
+    {
+      "domain": "historical country (Q3024240)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5581,
+      "depth": 0.2833
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5204,
+      "depth": 0.25
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.511,
+      "depth": 0.2167
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "concept (Q151885)",
+      "coverage": 0.5024,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5228,
+      "depth": 0.1833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5063,
+      "depth": 0.1833
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5078,
+      "depth": 0.15
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5078,
+      "depth": 0.15
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "concept (Q151885)",
+      "coverage": 0.5039,
+      "depth": 0.1333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5283,
+      "depth": 0.1167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.522,
+      "depth": 0.0833
+    }
+  ]
+}

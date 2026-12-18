@@ -1,0 +1,57 @@
+{
+  "pid": "P6191",
+  "property_label": "language style",
+  "tau": 0.5,
+  "n_candidates": 15,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "genre (Q483394)",
+    "coverage": 0.52,
+    "depth": 0.2222
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "genre (Q483394)",
+      "coverage": 0.52,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.56,
+      "depth": 0.1556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.88,
+      "depth": 0.0556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.68,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.52,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.52,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6,
+      "depth": 0.0556
+    }
+  ]
+}

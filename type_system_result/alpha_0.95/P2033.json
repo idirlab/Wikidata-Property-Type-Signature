@@ -1,0 +1,39 @@
+{
+  "pid": "P2033",
+  "property_label": "category for pictures taken with this camera",
+  "tau": 0.5,
+  "n_candidates": 1586,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "product model (Q10929058)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9691,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "product model (Q10929058)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9691,
+      "depth": 0.4375
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8646,
+      "depth": 0.5
+    },
+    {
+      "domain": "digital camera model (Q20741022)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5747,
+      "depth": 0.5625
+    },
+    {
+      "domain": "camera model (Q20888659)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6226,
+      "depth": 0.5
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "pid": "P2095",
+  "property_label": "co-driver",
+  "tau": 0.5,
+  "n_candidates": 1089,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "human (Q5)",
+    "coverage": 0.9275,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "human (Q5)",
+      "coverage": 0.9275,
+      "depth": 0.4
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "Animalia (Q729)",
+      "coverage": 0.942,
+      "depth": 0.3333
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "individual (Q795052)",
+      "coverage": 0.942,
+      "depth": 0.3333
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "Animalia (Q729)",
+      "coverage": 0.942,
+      "depth": 0.3333
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "individual (Q795052)",
+      "coverage": 0.942,
+      "depth": 0.3333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "human (Q5)",
+      "coverage": 0.971,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "Animalia (Q729)",
+      "coverage": 0.9855,
+      "depth": 0.2667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "individual (Q795052)",
+      "coverage": 0.9855,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+{
+  "pid": "P4608",
+  "property_label": "scenographer",
+  "tau": 0.5,
+  "n_candidates": 1650,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.982,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.982,
+      "depth": 0.4
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "human (Q5)",
+      "coverage": 0.9819,
+      "depth": 0.4
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9844,
+      "depth": 0.3667
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "human (Q5)",
+      "coverage": 0.9843,
+      "depth": 0.3667
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9822,
+      "depth": 0.3667
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9846,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.983,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "human (Q5)",
+      "coverage": 0.9829,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9942,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "human (Q5)",
+      "coverage": 0.9941,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9857,
+      "depth": 0.3
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "human (Q5)",
+      "coverage": 0.9856,
+      "depth": 0.3
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9842,
+      "depth": 0.3
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "human (Q5)",
+      "coverage": 0.9841,
+      "depth": 0.3
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9832,
+      "depth": 0.3
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9826,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9808,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "human (Q5)",
+      "coverage": 0.9807,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9801,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "human (Q5)",
+      "coverage": 0.98,
+      "depth": 0.3
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.876,
+      "depth": 0.3667
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "human (Q5)",
+      "coverage": 0.8759,
+      "depth": 0.3667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9978,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "human (Q5)",
+      "coverage": 0.9977,
+      "depth": 0.2667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9944,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9859,
+      "depth": 0.2667
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.985,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9844,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9834,
+      "depth": 0.2667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9834,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "human (Q5)",
+      "coverage": 0.9833,
+      "depth": 0.2667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "human (Q5)",
+      "coverage": 0.9833,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.983,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "human (Q5)",
+      "coverage": 0.9829,
+      "depth": 0.2667
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.981,
+      "depth": 0.2667
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9803,
+      "depth": 0.2667
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.884,
+      "depth": 0.3333
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "human (Q5)",
+      "coverage": 0.8839,
+      "depth": 0.3333
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8762,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8759,
+      "depth": 0.3333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "human (Q5)",
+      "coverage": 0.8758,
+      "depth": 0.3333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8749,
+      "depth": 0.3333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "human (Q5)",
+      "coverage": 0.8748,
+      "depth": 0.3333
+    },
+    {
+      "domain": "performing arts production (Q43099500)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8742,
+      "depth": 0.3333
+    },
+    {
+      "domain": "performing arts production (Q43099500)",
+      "range": "human (Q5)",
+      "coverage": 0.8741,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.998,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.998,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "human (Q5)",
+      "coverage": 0.9979,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9955,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human (Q5)",
+      "coverage": 0.9954,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9954,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "human (Q5)",
+      "coverage": 0.9953,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.992,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human (Q5)",
+      "coverage": 0.9919,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9836,
+      "depth": 0.2333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9836,
+      "depth": 0.2333
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9836,
+      "depth": 0.2333
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9832,
+      "depth": 0.2333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "object (Q488383)",
+      "coverage": 0.9826,
+      "depth": 0.2333
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8842,
+      "depth": 0.3
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8761,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8761,
+      "depth": 0.3
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "human (Q5)",
+      "coverage": 0.876,
+      "depth": 0.3
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8751,
+      "depth": 0.3
+    },
+    {
+      "domain": "performing arts production (Q43099500)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8744,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9992,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human (Q5)",
+      "coverage": 0.9991,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9982,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9957,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9956,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9948,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9922,
+      "depth": 0.2
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9863,
+      "depth": 0.2
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "object (Q488383)",
+      "coverage": 0.985,
+      "depth": 0.2
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9848,
+      "depth": 0.2
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9814,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9807,
+      "depth": 0.2
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8763,
+      "depth": 0.2667
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8763,
+      "depth": 0.2667
+    },
+    {
+      "domain": "theatrical production (Q7777570)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7238,
+      "depth": 0.3667
+    },
+    {
+      "domain": "theatrical production (Q7777570)",
+      "range": "human (Q5)",
+      "coverage": 0.7237,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9994,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9984,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.984,
+      "depth": 0.1667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.984,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "object (Q488383)",
+      "coverage": 0.9836,
+      "depth": 0.1667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9836,
+      "depth": 0.1667
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8843,
+      "depth": 0.2333
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8762,
+      "depth": 0.2333
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8752,
+      "depth": 0.2333
+    },
+    {
+      "domain": "performing arts production (Q43099500)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8745,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9986,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9961,
+      "depth": 0.1333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.996,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9948,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9926,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9863,
+      "depth": 0.1333
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "object (Q488383)",
+      "coverage": 0.9848,
+      "depth": 0.1333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.9814,
+      "depth": 0.1333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.9807,
+      "depth": 0.1333
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8764,
+      "depth": 0.2
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "object (Q488383)",
+      "coverage": 0.8763,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9998,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9984,
+      "depth": 0.1
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.984,
+      "depth": 0.1
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.984,
+      "depth": 0.1
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.9836,
+      "depth": 0.1
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "object (Q488383)",
+      "coverage": 0.8843,
+      "depth": 0.1667
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.8762,
+      "depth": 0.1667
+    },
+    {
+      "domain": "version, edition or translation (Q3331189)",
+      "range": "object (Q488383)",
+      "coverage": 0.8752,
+      "depth": 0.1667
+    },
+    {
+      "domain": "performing arts production (Q43099500)",
+      "range": "object (Q488383)",
+      "coverage": 0.8745,
+      "depth": 0.1667
+    },
+    {
+      "domain": "theatrical production (Q7777570)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.7239,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9986,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9961,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.996,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9926,
+      "depth": 0.0667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "object (Q488383)",
+      "coverage": 0.8764,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9998,
+      "depth": 0.0333
+    },
+    {
+      "domain": "theatrical production (Q7777570)",
+      "range": "object (Q488383)",
+      "coverage": 0.7239,
+      "depth": 0.2
+    }
+  ]
+}

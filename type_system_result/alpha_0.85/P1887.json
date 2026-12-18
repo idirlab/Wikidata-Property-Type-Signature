@@ -1,0 +1,39 @@
+{
+  "pid": "P1887",
+  "property_label": "vice-county",
+  "tau": 0.5,
+  "n_candidates": 800,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "physical object (Q223557)",
+    "range": "vice-county (Q7925010)",
+    "coverage": 0.9574,
+    "depth": 0.5238
+  },
+  "skyline": [
+    {
+      "domain": "physical object (Q223557)",
+      "range": "vice-county (Q7925010)",
+      "coverage": 0.9574,
+      "depth": 0.5238
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "vice-county (Q7925010)",
+      "coverage": 0.8723,
+      "depth": 0.5238
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "vice-county (Q7925010)",
+      "coverage": 0.766,
+      "depth": 0.5238
+    },
+    {
+      "domain": "nature reserve (Q179049)",
+      "range": "vice-county (Q7925010)",
+      "coverage": 0.5745,
+      "depth": 0.6349
+    }
+  ]
+}

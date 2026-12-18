@@ -1,0 +1,69 @@
+{
+  "pid": "P1885",
+  "property_label": "cathedral",
+  "tau": 0.5,
+  "n_candidates": 3148,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "ecclesiastical district (Q1492823)",
+    "range": "cathedral (Q2977)",
+    "coverage": 0.9838,
+    "depth": 0.6111
+  },
+  "skyline": [
+    {
+      "domain": "ecclesiastical district (Q1492823)",
+      "range": "cathedral (Q2977)",
+      "coverage": 0.9838,
+      "depth": 0.6111
+    },
+    {
+      "domain": "religious administrative territorial entity (Q20926517)",
+      "range": "cathedral (Q2977)",
+      "coverage": 0.9824,
+      "depth": 0.6111
+    },
+    {
+      "domain": "diocese (Q665487)",
+      "range": "cathedral (Q2977)",
+      "coverage": 0.8704,
+      "depth": 0.6667
+    },
+    {
+      "domain": "Christian organization (Q94670589)",
+      "range": "cathedral (Q2977)",
+      "coverage": 0.8916,
+      "depth": 0.6111
+    },
+    {
+      "domain": "diocese of the Catholic Church (Q3146899)",
+      "range": "cathedral (Q2977)",
+      "coverage": 0.7686,
+      "depth": 0.6111
+    },
+    {
+      "domain": "diocese of the Catholic Church (Q3146899)",
+      "range": "Catholic church building (Q1088552)",
+      "coverage": 0.5142,
+      "depth": 0.6111
+    },
+    {
+      "domain": "ecclesiastical district (Q1492823)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5188,
+      "depth": 0.4444
+    },
+    {
+      "domain": "religious administrative territorial entity (Q20926517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5183,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Christian organization (Q94670589)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.5034,
+      "depth": 0.4444
+    }
+  ]
+}

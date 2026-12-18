@@ -1,0 +1,2373 @@
+{
+  "pid": "P4745",
+  "property_label": "is proceedings from",
+  "tau": 0.5,
+  "n_candidates": 3700,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "communications media (Q340169)",
+    "range": "economic activity (Q8187769)",
+    "coverage": 0.9109,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "communications media (Q340169)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9109,
+      "depth": 0.75
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.908,
+      "depth": 0.75
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.8883,
+      "depth": 0.75
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.886,
+      "depth": 0.75
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9893,
+      "depth": 0.625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9885,
+      "depth": 0.625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.988,
+      "depth": 0.625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9107,
+      "depth": 0.6875
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.985,
+      "depth": 0.625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9842,
+      "depth": 0.625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9837,
+      "depth": 0.625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "publication (Q732577)",
+      "coverage": 0.8893,
+      "depth": 0.6875
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.8885,
+      "depth": 0.6875
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9399,
+      "depth": 0.625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9394,
+      "depth": 0.625
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.937,
+      "depth": 0.625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9365,
+      "depth": 0.625
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9972,
+      "depth": 0.5625
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9971,
+      "depth": 0.5625
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9184,
+      "depth": 0.625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9179,
+      "depth": 0.625
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9176,
+      "depth": 0.625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9176,
+      "depth": 0.625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9175,
+      "depth": 0.625
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9161,
+      "depth": 0.625
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9928,
+      "depth": 0.5625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9156,
+      "depth": 0.625
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9153,
+      "depth": 0.625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9153,
+      "depth": 0.625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9152,
+      "depth": 0.625
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9891,
+      "depth": 0.5625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9883,
+      "depth": 0.5625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9113,
+      "depth": 0.625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9113,
+      "depth": 0.625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9879,
+      "depth": 0.5625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9092,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.8986,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.8957,
+      "depth": 0.625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "work (Q386724)",
+      "coverage": 0.8896,
+      "depth": 0.625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8896,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.8879,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.8856,
+      "depth": 0.625
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9586,
+      "depth": 0.5625
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9583,
+      "depth": 0.5625
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9544,
+      "depth": 0.5625
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9541,
+      "depth": 0.5625
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9397,
+      "depth": 0.5625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9393,
+      "depth": 0.5625
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9264,
+      "depth": 0.5625
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9241,
+      "depth": 0.5625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.998,
+      "depth": 0.5
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9971,
+      "depth": 0.5
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9969,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9195,
+      "depth": 0.5625
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.996,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9189,
+      "depth": 0.5625
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9186,
+      "depth": 0.5625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9186,
+      "depth": 0.5625
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9186,
+      "depth": 0.5625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9183,
+      "depth": 0.5625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9181,
+      "depth": 0.5625
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9178,
+      "depth": 0.5625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9178,
+      "depth": 0.5625
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9176,
+      "depth": 0.5625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9936,
+      "depth": 0.5
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9917,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9897,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9897,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9888,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9888,
+      "depth": 0.5
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9887,
+      "depth": 0.5
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9885,
+      "depth": 0.5
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9115,
+      "depth": 0.5625
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "property (Q937228)",
+      "coverage": 0.9115,
+      "depth": 0.5625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9883,
+      "depth": 0.5
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9883,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9873,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9863,
+      "depth": 0.5
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9859,
+      "depth": 0.5
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9845,
+      "depth": 0.5
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9844,
+      "depth": 0.5
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.8989,
+      "depth": 0.5625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "event (Q1656682)",
+      "coverage": 0.8985,
+      "depth": 0.5625
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.896,
+      "depth": 0.5625
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.8888,
+      "depth": 0.5625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "publication (Q732577)",
+      "coverage": 0.8887,
+      "depth": 0.5625
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.8885,
+      "depth": 0.5625
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.8882,
+      "depth": 0.5625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.888,
+      "depth": 0.5625
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.8865,
+      "depth": 0.5625
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.8862,
+      "depth": 0.5625
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.8859,
+      "depth": 0.5625
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9584,
+      "depth": 0.5
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9581,
+      "depth": 0.5
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9403,
+      "depth": 0.5
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9403,
+      "depth": 0.5
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9397,
+      "depth": 0.5
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9397,
+      "depth": 0.5
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9385,
+      "depth": 0.5
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9379,
+      "depth": 0.5
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9275,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.927,
+      "depth": 0.5
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9265,
+      "depth": 0.5
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9256,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9247,
+      "depth": 0.5
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9233,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9979,
+      "depth": 0.4375
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9977,
+      "depth": 0.4375
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9977,
+      "depth": 0.4375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9975,
+      "depth": 0.4375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9975,
+      "depth": 0.4375
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9202,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "work (Q386724)",
+      "coverage": 0.9199,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9196,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "work (Q386724)",
+      "coverage": 0.9193,
+      "depth": 0.5
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "work (Q386724)",
+      "coverage": 0.919,
+      "depth": 0.5
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9959,
+      "depth": 0.4375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9189,
+      "depth": 0.5
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "work (Q386724)",
+      "coverage": 0.9187,
+      "depth": 0.5
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9187,
+      "depth": 0.5
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "work (Q386724)",
+      "coverage": 0.9184,
+      "depth": 0.5
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9184,
+      "depth": 0.5
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9183,
+      "depth": 0.5
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9951,
+      "depth": 0.4375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9181,
+      "depth": 0.5
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9929,
+      "depth": 0.4375
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9929,
+      "depth": 0.4375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.916,
+      "depth": 0.5
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9158,
+      "depth": 0.5
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9899,
+      "depth": 0.4375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "property (Q937228)",
+      "coverage": 0.9899,
+      "depth": 0.4375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "product (Q2424752)",
+      "coverage": 0.989,
+      "depth": 0.4375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "property (Q937228)",
+      "coverage": 0.989,
+      "depth": 0.4375
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9117,
+      "depth": 0.5
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "object (Q488383)",
+      "coverage": 0.9117,
+      "depth": 0.5
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9885,
+      "depth": 0.4375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "property (Q937228)",
+      "coverage": 0.9885,
+      "depth": 0.4375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9885,
+      "depth": 0.4375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9883,
+      "depth": 0.4375
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9113,
+      "depth": 0.5
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9109,
+      "depth": 0.5
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8989,
+      "depth": 0.5
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8989,
+      "depth": 0.5
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "event (Q1656682)",
+      "coverage": 0.8988,
+      "depth": 0.5
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8971,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "publication (Q732577)",
+      "coverage": 0.8897,
+      "depth": 0.5
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "publication (Q732577)",
+      "coverage": 0.8894,
+      "depth": 0.5
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "publication (Q732577)",
+      "coverage": 0.889,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.889,
+      "depth": 0.5
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "work (Q386724)",
+      "coverage": 0.8888,
+      "depth": 0.5
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8888,
+      "depth": 0.5
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.8887,
+      "depth": 0.5
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.8883,
+      "depth": 0.5
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9589,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9589,
+      "depth": 0.4375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9586,
+      "depth": 0.4375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9586,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9566,
+      "depth": 0.4375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9563,
+      "depth": 0.4375
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9405,
+      "depth": 0.4375
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "property (Q937228)",
+      "coverage": 0.9405,
+      "depth": 0.4375
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9399,
+      "depth": 0.4375
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "property (Q937228)",
+      "coverage": 0.9399,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9281,
+      "depth": 0.4375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "work (Q386724)",
+      "coverage": 0.9279,
+      "depth": 0.4375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9278,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9271,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9265,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9258,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9985,
+      "depth": 0.375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9985,
+      "depth": 0.375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9982,
+      "depth": 0.375
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9979,
+      "depth": 0.375
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "property (Q937228)",
+      "coverage": 0.9979,
+      "depth": 0.375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9977,
+      "depth": 0.375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "property (Q937228)",
+      "coverage": 0.9977,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9974,
+      "depth": 0.375
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9972,
+      "depth": 0.375
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9972,
+      "depth": 0.375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9201,
+      "depth": 0.4375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9196,
+      "depth": 0.4375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9965,
+      "depth": 0.375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9195,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9963,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9963,
+      "depth": 0.375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9192,
+      "depth": 0.4375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9192,
+      "depth": 0.4375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "publication (Q732577)",
+      "coverage": 0.919,
+      "depth": 0.4375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.919,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9959,
+      "depth": 0.375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9187,
+      "depth": 0.4375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9184,
+      "depth": 0.4375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9183,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9939,
+      "depth": 0.375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9937,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9929,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9922,
+      "depth": 0.375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9903,
+      "depth": 0.375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9897,
+      "depth": 0.375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9894,
+      "depth": 0.375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "object (Q488383)",
+      "coverage": 0.9894,
+      "depth": 0.375
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9894,
+      "depth": 0.375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.989,
+      "depth": 0.375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "relation (Q930933)",
+      "coverage": 0.989,
+      "depth": 0.375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9888,
+      "depth": 0.375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9888,
+      "depth": 0.375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9888,
+      "depth": 0.375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9887,
+      "depth": 0.375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "object (Q488383)",
+      "coverage": 0.9887,
+      "depth": 0.375
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9885,
+      "depth": 0.375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9883,
+      "depth": 0.375
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9877,
+      "depth": 0.375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9865,
+      "depth": 0.375
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9863,
+      "depth": 0.375
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8992,
+      "depth": 0.4375
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "relation (Q930933)",
+      "coverage": 0.8992,
+      "depth": 0.4375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8991,
+      "depth": 0.4375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "property (Q937228)",
+      "coverage": 0.8991,
+      "depth": 0.4375
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8974,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "work (Q386724)",
+      "coverage": 0.8902,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.89,
+      "depth": 0.4375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "work (Q386724)",
+      "coverage": 0.8899,
+      "depth": 0.4375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8897,
+      "depth": 0.4375
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "work (Q386724)",
+      "coverage": 0.8891,
+      "depth": 0.4375
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8891,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "product (Q2424752)",
+      "coverage": 0.959,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "property (Q937228)",
+      "coverage": 0.959,
+      "depth": 0.375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9589,
+      "depth": 0.375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9587,
+      "depth": 0.375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "property (Q937228)",
+      "coverage": 0.9587,
+      "depth": 0.375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9548,
+      "depth": 0.375
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9406,
+      "depth": 0.375
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "object (Q488383)",
+      "coverage": 0.9406,
+      "depth": 0.375
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9403,
+      "depth": 0.375
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.94,
+      "depth": 0.375
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "object (Q488383)",
+      "coverage": 0.94,
+      "depth": 0.375
+    },
+    {
+      "domain": "academic work (Q10383930)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9399,
+      "depth": 0.375
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9397,
+      "depth": 0.375
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9393,
+      "depth": 0.375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9288,
+      "depth": 0.375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.9285,
+      "depth": 0.375
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9281,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9279,
+      "depth": 0.375
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9276,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.927,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9268,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.9259,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.9236,
+      "depth": 0.375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9986,
+      "depth": 0.3125
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.9986,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "event (Q1656682)",
+      "coverage": 0.998,
+      "depth": 0.3125
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.998,
+      "depth": 0.3125
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "object (Q488383)",
+      "coverage": 0.998,
+      "depth": 0.3125
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "object (Q488383)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9979,
+      "depth": 0.3125
+    },
+    {
+      "domain": "document (Q49848)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9977,
+      "depth": 0.3125
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9975,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9972,
+      "depth": 0.3125
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9969,
+      "depth": 0.3125
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "work (Q386724)",
+      "coverage": 0.9196,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9965,
+      "depth": 0.3125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "property (Q937228)",
+      "coverage": 0.9965,
+      "depth": 0.3125
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "work (Q386724)",
+      "coverage": 0.9195,
+      "depth": 0.375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9195,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9963,
+      "depth": 0.3125
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9193,
+      "depth": 0.375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9891,
+      "depth": 0.3125
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "property (Q937228)",
+      "coverage": 0.9891,
+      "depth": 0.3125
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "product (Q2424752)",
+      "coverage": 0.989,
+      "depth": 0.3125
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "property (Q937228)",
+      "coverage": 0.989,
+      "depth": 0.3125
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8994,
+      "depth": 0.375
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "property (Q937228)",
+      "coverage": 0.8994,
+      "depth": 0.375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8992,
+      "depth": 0.375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "object (Q488383)",
+      "coverage": 0.8992,
+      "depth": 0.375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.8989,
+      "depth": 0.375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8985,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8903,
+      "depth": 0.375
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.89,
+      "depth": 0.375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.889,
+      "depth": 0.375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.8867,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9592,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "object (Q488383)",
+      "coverage": 0.9592,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9589,
+      "depth": 0.3125
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9589,
+      "depth": 0.3125
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "object (Q488383)",
+      "coverage": 0.9589,
+      "depth": 0.3125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "event (Q1656682)",
+      "coverage": 0.9587,
+      "depth": 0.3125
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9586,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group of works (Q17489659)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9584,
+      "depth": 0.3125
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9581,
+      "depth": 0.3125
+    },
+    {
+      "domain": "scientific work (Q11826511)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.5592,
+      "depth": 0.625
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.559,
+      "depth": 0.625
+    },
+    {
+      "domain": "text (Q234460)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.5589,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.5538,
+      "depth": 0.625
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9287,
+      "depth": 0.3125
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9282,
+      "depth": 0.3125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9271,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "publication (Q732577)",
+      "coverage": 0.9268,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.9261,
+      "depth": 0.3125
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9991,
+      "depth": 0.25
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9991,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9986,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9986,
+      "depth": 0.25
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9985,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9982,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.25
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "product (Q2424752)",
+      "coverage": 0.998,
+      "depth": 0.25
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "property (Q937228)",
+      "coverage": 0.998,
+      "depth": 0.25
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.998,
+      "depth": 0.25
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "product (Q2424752)",
+      "coverage": 0.998,
+      "depth": 0.25
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "property (Q937228)",
+      "coverage": 0.998,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9979,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9979,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9971,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9968,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9968,
+      "depth": 0.25
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9198,
+      "depth": 0.3125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9966,
+      "depth": 0.25
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.9966,
+      "depth": 0.25
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9196,
+      "depth": 0.3125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9963,
+      "depth": 0.25
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9957,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9942,
+      "depth": 0.25
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9893,
+      "depth": 0.25
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "object (Q488383)",
+      "coverage": 0.9893,
+      "depth": 0.25
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9891,
+      "depth": 0.25
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9891,
+      "depth": 0.25
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.989,
+      "depth": 0.25
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9888,
+      "depth": 0.25
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9885,
+      "depth": 0.25
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9883,
+      "depth": 0.25
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8995,
+      "depth": 0.3125
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "object (Q488383)",
+      "coverage": 0.8995,
+      "depth": 0.3125
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.8992,
+      "depth": 0.3125
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8988,
+      "depth": 0.3125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "publication (Q732577)",
+      "coverage": 0.8899,
+      "depth": 0.3125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "version, edition or translation (Q3331189)",
+      "coverage": 0.8891,
+      "depth": 0.3125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9592,
+      "depth": 0.25
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9592,
+      "depth": 0.25
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9567,
+      "depth": 0.25
+    },
+    {
+      "domain": "publication (Q732577)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.5601,
+      "depth": 0.5625
+    },
+    {
+      "domain": "edited volume (Q1711593)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.554,
+      "depth": 0.5625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.929,
+      "depth": 0.25
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9276,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work (Q386724)",
+      "coverage": 0.9273,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9273,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9988,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.9988,
+      "depth": 0.1875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9982,
+      "depth": 0.1875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.1875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9982,
+      "depth": 0.1875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9982,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "product (Q2424752)",
+      "coverage": 0.998,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.998,
+      "depth": 0.1875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9979,
+      "depth": 0.1875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9979,
+      "depth": 0.1875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9971,
+      "depth": 0.1875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9971,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9969,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.9969,
+      "depth": 0.1875
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "work (Q386724)",
+      "coverage": 0.8903,
+      "depth": 0.25
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8902,
+      "depth": 0.25
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "product (Q2424752)",
+      "coverage": 0.9594,
+      "depth": 0.1875
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "property (Q937228)",
+      "coverage": 0.9594,
+      "depth": 0.1875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.56,
+      "depth": 0.5
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.559,
+      "depth": 0.5
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.559,
+      "depth": 0.5
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9275,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9994,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9994,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9986,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9983,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9983,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9983,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9979,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9972,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9972,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9972,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9968,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9963,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8905,
+      "depth": 0.1875
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9595,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9595,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9592,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9587,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.5601,
+      "depth": 0.375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.554,
+      "depth": 0.375
+    }
+  ]
+}

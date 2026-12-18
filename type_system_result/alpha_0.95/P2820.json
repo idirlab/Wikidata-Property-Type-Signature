@@ -1,0 +1,81 @@
+{
+  "pid": "P2820",
+  "property_label": "set cardinality",
+  "tau": 0.5,
+  "n_candidates": 99,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "set (Q36161)",
+    "range": "cardinal number (Q163875)",
+    "coverage": 0.5,
+    "depth": 0.5347
+  },
+  "skyline": [
+    {
+      "domain": "set (Q36161)",
+      "range": "cardinal number (Q163875)",
+      "coverage": 0.5,
+      "depth": 0.5347
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "cardinal number (Q163875)",
+      "coverage": 0.575,
+      "depth": 0.3681
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "cardinal number (Q163875)",
+      "coverage": 0.6375,
+      "depth": 0.3125
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "number (Q11563)",
+      "coverage": 0.625,
+      "depth": 0.2431
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "quantity (Q309314)",
+      "coverage": 0.625,
+      "depth": 0.2431
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "number (Q11563)",
+      "coverage": 0.6875,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "quantity (Q309314)",
+      "coverage": 0.6875,
+      "depth": 0.1875
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6625,
+      "depth": 0.1806
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.6625,
+      "depth": 0.1806
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.725,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.725,
+      "depth": 0.125
+    }
+  ]
+}

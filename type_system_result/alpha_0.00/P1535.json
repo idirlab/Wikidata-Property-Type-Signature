@@ -1,0 +1,45 @@
+{
+  "pid": "P1535",
+  "property_label": "used by",
+  "tau": 0.5,
+  "n_candidates": 11,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5675,
+    "depth": 0.0938
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5675,
+      "depth": 0.0938
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.5283,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5008,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5554,
+      "depth": 0.0333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5493,
+      "depth": 0.0312
+    }
+  ]
+}

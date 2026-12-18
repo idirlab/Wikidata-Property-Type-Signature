@@ -1,0 +1,177 @@
+{
+  "pid": "P7500",
+  "property_label": "comorbidity",
+  "tau": 0.5,
+  "n_candidates": 209,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "disease (Q12136)",
+    "range": "class (Q16889133)",
+    "coverage": 0.5616,
+    "depth": 0.4833
+  },
+  "skyline": [
+    {
+      "domain": "disease (Q12136)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5616,
+      "depth": 0.4833
+    },
+    {
+      "domain": "health problem (Q2057971)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5753,
+      "depth": 0.4278
+    },
+    {
+      "domain": "mental disorder (Q12135)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5068,
+      "depth": 0.4389
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8493,
+      "depth": 0.2611
+    },
+    {
+      "domain": "disease (Q12136)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6027,
+      "depth": 0.3833
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5342,
+      "depth": 0.4167
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5342,
+      "depth": 0.4111
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6301,
+      "depth": 0.3611
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6986,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8767,
+      "depth": 0.2056
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.5616,
+      "depth": 0.3611
+    },
+    {
+      "domain": "health problem (Q2057971)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6164,
+      "depth": 0.3278
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6575,
+      "depth": 0.3056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5479,
+      "depth": 0.3556
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.5342,
+      "depth": 0.3611
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9041,
+      "depth": 0.1611
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "manner of death (Q2438541)",
+      "coverage": 0.5753,
+      "depth": 0.3056
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7397,
+      "depth": 0.2167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.5479,
+      "depth": 0.3056
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9315,
+      "depth": 0.1056
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "property (Q937228)",
+      "coverage": 0.6849,
+      "depth": 0.2111
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "property (Q937228)",
+      "coverage": 0.5753,
+      "depth": 0.2667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6438,
+      "depth": 0.2111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.7123,
+      "depth": 0.1556
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.589,
+      "depth": 0.2111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.6712,
+      "depth": 0.1556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6027,
+      "depth": 0.1556
+    }
+  ]
+}

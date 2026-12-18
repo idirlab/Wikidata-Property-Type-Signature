@@ -1,0 +1,27 @@
+{
+  "pid": "P7482",
+  "property_label": "source of file",
+  "tau": 0.5,
+  "n_candidates": 76,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "painting (Q3305213)",
+    "range": "Wikimedia type of file source (Q72610003)",
+    "coverage": 0.5,
+    "depth": 0.5875
+  },
+  "skyline": [
+    {
+      "domain": "painting (Q3305213)",
+      "range": "Wikimedia type of file source (Q72610003)",
+      "coverage": 0.5,
+      "depth": 0.5875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Wikimedia type of file source (Q72610003)",
+      "coverage": 0.75,
+      "depth": 0.1875
+    }
+  ]
+}

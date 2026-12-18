@@ -1,0 +1,33 @@
+{
+  "pid": "P2876",
+  "property_label": "type of unit for this property",
+  "tau": 0.5,
+  "n_candidates": 266,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organizational subdivision (Q9261468)",
+    "range": "military unit type class (Q23905069)",
+    "coverage": 1.0,
+    "depth": 0.7778
+  },
+  "skyline": [
+    {
+      "domain": "organizational subdivision (Q9261468)",
+      "range": "military unit type class (Q23905069)",
+      "coverage": 1.0,
+      "depth": 0.7778
+    },
+    {
+      "domain": "police unit (Q28648855)",
+      "range": "military unit type class (Q23905069)",
+      "coverage": 0.5,
+      "depth": 0.8333
+    },
+    {
+      "domain": "military unit (Q176799)",
+      "range": "military unit type class (Q23905069)",
+      "coverage": 0.5,
+      "depth": 0.7778
+    }
+  ]
+}

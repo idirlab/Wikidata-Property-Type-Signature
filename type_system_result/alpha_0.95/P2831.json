@@ -1,0 +1,39 @@
+{
+  "pid": "P2831",
+  "property_label": "totem",
+  "tau": 0.5,
+  "n_candidates": 160,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "clan (Q211503)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.8352,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "clan (Q211503)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8352,
+      "depth": 0.45
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8807,
+      "depth": 0.4167
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8864,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9432,
+      "depth": 0.25
+    }
+  ]
+}

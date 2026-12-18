@@ -1,0 +1,27 @@
+{
+  "pid": "P5110",
+  "property_label": "has grammatical person",
+  "tau": 0.5,
+  "n_candidates": 44,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "modern language (Q1288568)",
+    "range": "person (Q690940)",
+    "coverage": 0.556,
+    "depth": 0.7273
+  },
+  "skyline": [
+    {
+      "domain": "modern language (Q1288568)",
+      "range": "person (Q690940)",
+      "coverage": 0.556,
+      "depth": 0.7273
+    },
+    {
+      "domain": "natural language (Q33742)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5172,
+      "depth": 0.3523
+    }
+  ]
+}

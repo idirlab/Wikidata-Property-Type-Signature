@@ -1,0 +1,75 @@
+{
+  "pid": "P8004",
+  "property_label": "ordered by",
+  "tau": 0.5,
+  "n_candidates": 615,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "human (Q5)",
+    "coverage": 0.54,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "human (Q5)",
+      "coverage": 0.54,
+      "depth": 0.5
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "human (Q5)",
+      "coverage": 0.56,
+      "depth": 0.4
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.52,
+      "depth": 0.4167
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "human (Q5)",
+      "coverage": 0.54,
+      "depth": 0.4
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "human (Q5)",
+      "coverage": 0.5,
+      "depth": 0.4
+    },
+    {
+      "domain": "contributing factor (Q18603648)",
+      "range": "object (Q488383)",
+      "coverage": 0.52,
+      "depth": 0.2833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.56,
+      "depth": 0.2167
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.52,
+      "depth": 0.2167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.56,
+      "depth": 0.0833
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "object (Q488383)",
+      "coverage": 0.52,
+      "depth": 0.0833
+    }
+  ]
+}

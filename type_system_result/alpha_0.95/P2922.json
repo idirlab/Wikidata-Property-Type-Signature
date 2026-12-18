@@ -1,0 +1,81 @@
+{
+  "pid": "P2922",
+  "property_label": "month of the year",
+  "tau": 0.5,
+  "n_candidates": 3526,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "occurrence (Q1190554)",
+    "range": "calendar month (Q47018901)",
+    "coverage": 0.9612,
+    "depth": 0.3239
+  },
+  "skyline": [
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9612,
+      "depth": 0.3239
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.8713,
+      "depth": 0.3693
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9665,
+      "depth": 0.233
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.544,
+      "depth": 0.4602
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.775,
+      "depth": 0.2784
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6513,
+      "depth": 0.3239
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.7614,
+      "depth": 0.233
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.5753,
+      "depth": 0.3693
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6729,
+      "depth": 0.2784
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.5278,
+      "depth": 0.3239
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.585,
+      "depth": 0.233
+    }
+  ]
+}

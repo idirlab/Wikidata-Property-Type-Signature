@@ -1,0 +1,33 @@
+{
+  "pid": "P411",
+  "property_label": "canonization status",
+  "tau": 0.5,
+  "n_candidates": 299,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "property (Q937228)",
+    "coverage": 0.9505,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "property (Q937228)",
+      "coverage": 0.9505,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "canonization status (Q15978876)",
+      "coverage": 0.5654,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "title (Q216353)",
+      "coverage": 0.503,
+      "depth": 0.1
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "pid": "P6855",
+  "property_label": "emergency services",
+  "tau": 0.5,
+  "n_candidates": 871,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "health care structure (Q30139652)",
+    "range": "accessibility (Q555097)",
+    "coverage": 0.6875,
+    "depth": 0.4444
+  },
+  "skyline": [
+    {
+      "domain": "health care structure (Q30139652)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6875,
+      "depth": 0.4444
+    },
+    {
+      "domain": "health care structure (Q30139652)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8907,
+      "depth": 0.3111
+    },
+    {
+      "domain": "health care structure (Q30139652)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6901,
+      "depth": 0.4111
+    },
+    {
+      "domain": "health care structure (Q30139652)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8913,
+      "depth": 0.2778
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6177,
+      "depth": 0.4444
+    },
+    {
+      "domain": "medical facility (Q4260475)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6164,
+      "depth": 0.4444
+    },
+    {
+      "domain": "hospital (Q16917)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.611,
+      "depth": 0.4444
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8189,
+      "depth": 0.3111
+    },
+    {
+      "domain": "medical facility (Q4260475)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8176,
+      "depth": 0.3111
+    },
+    {
+      "domain": "medical organization (Q4287745)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6854,
+      "depth": 0.3889
+    },
+    {
+      "domain": "hospital (Q16917)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7934,
+      "depth": 0.3111
+    },
+    {
+      "domain": "medical organization (Q4287745)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8699,
+      "depth": 0.2556
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6204,
+      "depth": 0.4111
+    },
+    {
+      "domain": "medical facility (Q4260475)",
+      "range": "condition (Q813912)",
+      "coverage": 0.619,
+      "depth": 0.4111
+    },
+    {
+      "domain": "hospital (Q16917)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6117,
+      "depth": 0.4111
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8196,
+      "depth": 0.2778
+    },
+    {
+      "domain": "medical facility (Q4260475)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8182,
+      "depth": 0.2778
+    },
+    {
+      "domain": "medical organization (Q4287745)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6861,
+      "depth": 0.3556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6935,
+      "depth": 0.3333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6915,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8974,
+      "depth": 0.2
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8766,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6962,
+      "depth": 0.3
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6922,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8994,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8779,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6935,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8974,
+      "depth": 0.1444
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6962,
+      "depth": 0.2444
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8994,
+      "depth": 0.1111
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6123,
+      "depth": 0.2778
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8028,
+      "depth": 0.1444
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6144,
+      "depth": 0.2444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "accessibility (Q555097)",
+      "coverage": 0.6948,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8987,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6975,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9007,
+      "depth": 0.0
+    }
+  ]
+}

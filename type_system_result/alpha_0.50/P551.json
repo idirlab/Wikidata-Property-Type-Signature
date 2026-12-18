@@ -1,0 +1,33 @@
+{
+  "pid": "P551",
+  "property_label": "residence",
+  "tau": 0.5,
+  "n_candidates": 2046,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.5532,
+    "depth": 0.4208
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5532,
+      "depth": 0.4208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.5859,
+      "depth": 0.3542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "city or town (Q7930989)",
+      "coverage": 0.5143,
+      "depth": 0.3208
+    }
+  ]
+}

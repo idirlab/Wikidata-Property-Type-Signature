@@ -1,0 +1,423 @@
+{
+  "pid": "P3497",
+  "property_label": "teams classification by time",
+  "tau": 0.5,
+  "n_candidates": 5785,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sporting event (Q16510064)",
+    "range": "cycling team (Q1785271)",
+    "coverage": 0.993,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.993,
+      "depth": 0.45
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.994,
+      "depth": 0.4167
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.9932,
+      "depth": 0.4167
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.994,
+      "depth": 0.4
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9933,
+      "depth": 0.3833
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.8068,
+      "depth": 0.4833
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.995,
+      "depth": 0.3667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.9943,
+      "depth": 0.3667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9934,
+      "depth": 0.35
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8069,
+      "depth": 0.45
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9943,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.8077,
+      "depth": 0.4333
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9933,
+      "depth": 0.3167
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9945,
+      "depth": 0.3
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8077,
+      "depth": 0.4
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "object (Q488383)",
+      "coverage": 0.994,
+      "depth": 0.2833
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9933,
+      "depth": 0.2833
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.535,
+      "depth": 0.55
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9943,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "work (Q386724)",
+      "coverage": 0.8238,
+      "depth": 0.35
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5357,
+      "depth": 0.5167
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "object (Q488383)",
+      "coverage": 0.9951,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9944,
+      "depth": 0.2333
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.5351,
+      "depth": 0.4833
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8069,
+      "depth": 0.3167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.9989,
+      "depth": 0.2
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "work (Q386724)",
+      "coverage": 0.8247,
+      "depth": 0.3
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5351,
+      "depth": 0.45
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8069,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9999,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.9991,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8077,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9992,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "cycling team season (Q53534649)",
+      "coverage": 0.8121,
+      "depth": 0.2333
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8078,
+      "depth": 0.2333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.5099,
+      "depth": 0.4
+    },
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "object (Q488383)",
+      "coverage": 0.5357,
+      "depth": 0.3833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9993,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "means (Q12774177)",
+      "coverage": 0.8122,
+      "depth": 0.2
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.5101,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9992,
+      "depth": 0.0667
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.5074,
+      "depth": 0.35
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.5052,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9999,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9992,
+      "depth": 0.0333
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.5076,
+      "depth": 0.3167
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.5055,
+      "depth": 0.3167
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5102,
+      "depth": 0.3
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "cycling team (Q1785271)",
+      "coverage": 0.5099,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.8292,
+      "depth": 0.1
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5102,
+      "depth": 0.2667
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.5101,
+      "depth": 0.2667
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5078,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8122,
+      "depth": 0.0667
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5056,
+      "depth": 0.25
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "object (Q488383)",
+      "coverage": 0.5103,
+      "depth": 0.2333
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5102,
+      "depth": 0.2333
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5077,
+      "depth": 0.2167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "observable entity (Q30241068)",
+      "coverage": 0.8122,
+      "depth": 0.0333
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5055,
+      "depth": 0.2167
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5102,
+      "depth": 0.2
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "object (Q488383)",
+      "coverage": 0.5078,
+      "depth": 0.1833
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5078,
+      "depth": 0.1833
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "object (Q488383)",
+      "coverage": 0.5056,
+      "depth": 0.1833
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5056,
+      "depth": 0.1833
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5102,
+      "depth": 0.1667
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "object (Q488383)",
+      "coverage": 0.5103,
+      "depth": 0.1333
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5102,
+      "depth": 0.1333
+    }
+  ]
+}

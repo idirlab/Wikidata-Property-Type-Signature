@@ -1,0 +1,81 @@
+{
+  "pid": "P427",
+  "property_label": "taxonomic type",
+  "tau": 0.5,
+  "n_candidates": 25,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.8422,
+    "depth": 0.3818
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8422,
+      "depth": 0.3818
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8423,
+      "depth": 0.2455
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9997,
+      "depth": 0.1818
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8425,
+      "depth": 0.2318
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8424,
+      "depth": 0.2
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9998,
+      "depth": 0.1364
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8425,
+      "depth": 0.1864
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9998,
+      "depth": 0.0455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8426,
+      "depth": 0.0955
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8426,
+      "depth": 0.05
+    }
+  ]
+}

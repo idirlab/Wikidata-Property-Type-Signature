@@ -1,0 +1,111 @@
+{
+  "pid": "P9926",
+  "property_label": "populates category",
+  "tau": 0.5,
+  "n_candidates": 3538,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "MediaWiki non-main namespace page (Q118555179)",
+    "range": "MediaWiki non-main namespace page (Q118555179)",
+    "coverage": 0.9812,
+    "depth": 0.875
+  },
+  "skyline": [
+    {
+      "domain": "MediaWiki non-main namespace page (Q118555179)",
+      "range": "MediaWiki non-main namespace page (Q118555179)",
+      "coverage": 0.9812,
+      "depth": 0.875
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "MediaWiki non-main namespace page (Q118555179)",
+      "coverage": 0.9998,
+      "depth": 0.6875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "MediaWiki non-main namespace page (Q118555179)",
+      "coverage": 0.9946,
+      "depth": 0.625
+    },
+    {
+      "domain": "content (Q1260632)",
+      "range": "MediaWiki non-main namespace page (Q118555179)",
+      "coverage": 0.9902,
+      "depth": 0.625
+    },
+    {
+      "domain": "MediaWiki non-main namespace page (Q118555179)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9809,
+      "depth": 0.625
+    },
+    {
+      "domain": "MediaWiki non-main namespace page (Q118555179)",
+      "range": "Wikimedia internal item (Q17442446)",
+      "coverage": 0.9812,
+      "depth": 0.5625
+    },
+    {
+      "domain": "Wikimedia internal item (Q17442446)",
+      "range": "MediaWiki non-main namespace page (Q118555179)",
+      "coverage": 0.9812,
+      "depth": 0.5625
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9995,
+      "depth": 0.4375
+    },
+    {
+      "domain": "software resource (Q110832782)",
+      "range": "Wikimedia internal item (Q17442446)",
+      "coverage": 0.9998,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9944,
+      "depth": 0.375
+    },
+    {
+      "domain": "content (Q1260632)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.99,
+      "depth": 0.375
+    },
+    {
+      "domain": "Wikimedia template (Q11266439)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9777,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "Wikimedia internal item (Q17442446)",
+      "coverage": 0.9946,
+      "depth": 0.3125
+    },
+    {
+      "domain": "content (Q1260632)",
+      "range": "Wikimedia internal item (Q17442446)",
+      "coverage": 0.9902,
+      "depth": 0.3125
+    },
+    {
+      "domain": "Wikimedia internal item (Q17442446)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9809,
+      "depth": 0.3125
+    },
+    {
+      "domain": "Wikimedia internal item (Q17442446)",
+      "range": "Wikimedia internal item (Q17442446)",
+      "coverage": 0.9812,
+      "depth": 0.25
+    }
+  ]
+}

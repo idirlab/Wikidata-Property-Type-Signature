@@ -1,0 +1,39 @@
+{
+  "pid": "P6095",
+  "property_label": "INEP IGC discrete grade",
+  "tau": 0.5,
+  "n_candidates": 688,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "higher education institution (Q38723)",
+    "range": "index (Q25472932)",
+    "coverage": 1.0,
+    "depth": 0.8286
+  },
+  "skyline": [
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "index (Q25472932)",
+      "coverage": 1.0,
+      "depth": 0.8286
+    },
+    {
+      "domain": "private educational institution (Q23002042)",
+      "range": "index (Q25472932)",
+      "coverage": 0.6667,
+      "depth": 0.8286
+    },
+    {
+      "domain": "academic institution (Q4671277)",
+      "range": "index (Q25472932)",
+      "coverage": 0.6667,
+      "depth": 0.8286
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "index (Q25472932)",
+      "coverage": 0.6667,
+      "depth": 0.4714
+    }
+  ]
+}

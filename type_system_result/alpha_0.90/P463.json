@@ -1,0 +1,81 @@
+{
+  "pid": "P463",
+  "property_label": "member of",
+  "tau": 0.5,
+  "n_candidates": 699,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal person (Q3778211)",
+    "range": "organization (Q43229)",
+    "coverage": 0.8641,
+    "depth": 0.2875
+  },
+  "skyline": [
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "organization (Q43229)",
+      "coverage": 0.8641,
+      "depth": 0.2875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9636,
+      "depth": 0.1313
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7066,
+      "depth": 0.2875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5432,
+      "depth": 0.3896
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5044,
+      "depth": 0.3875
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.5544,
+      "depth": 0.3208
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5927,
+      "depth": 0.2562
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5321,
+      "depth": 0.2875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5457,
+      "depth": 0.2646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "nonprofit organization (Q163740)",
+      "coverage": 0.6062,
+      "depth": 0.1646
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5966,
+      "depth": 0.1313
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P1789",
+  "property_label": "chief operating officer",
+  "tau": 0.5,
+  "n_candidates": 726,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "human (Q5)",
+    "coverage": 0.9058,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "human (Q5)",
+      "coverage": 0.9058,
+      "depth": 0.3
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "human (Q5)",
+      "coverage": 0.6812,
+      "depth": 0.4333
+    }
+  ]
+}

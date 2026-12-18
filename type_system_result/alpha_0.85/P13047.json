@@ -1,0 +1,69 @@
+{
+  "pid": "P13047",
+  "property_label": "leased to",
+  "tau": 0.5,
+  "n_candidates": 945,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9429,
+    "depth": 0.3875
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9429,
+      "depth": 0.3875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9143,
+      "depth": 0.325
+    },
+    {
+      "domain": "railway company (Q249556)",
+      "range": "railway company (Q249556)",
+      "coverage": 0.6286,
+      "depth": 0.4792
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5429,
+      "depth": 0.3875
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5143,
+      "depth": 0.3875
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5143,
+      "depth": 0.3875
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.6,
+      "depth": 0.2208
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "object (Q488383)",
+      "coverage": 0.5429,
+      "depth": 0.2208
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "object (Q488383)",
+      "coverage": 0.5429,
+      "depth": 0.2208
+    }
+  ]
+}

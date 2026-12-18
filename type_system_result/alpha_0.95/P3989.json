@@ -1,0 +1,39 @@
+{
+  "pid": "P3989",
+  "property_label": "members have occupation",
+  "tau": 0.5,
+  "n_candidates": 300,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "group of humans (Q16334295)",
+    "range": "occupation (Q12737077)",
+    "coverage": 0.8914,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "occupation (Q12737077)",
+      "coverage": 0.8914,
+      "depth": 0.3667
+    },
+    {
+      "domain": "group of humans (Q16334295)",
+      "range": "profession (Q28640)",
+      "coverage": 0.7731,
+      "depth": 0.4
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "occupation (Q12737077)",
+      "coverage": 0.8316,
+      "depth": 0.3
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "profession (Q28640)",
+      "coverage": 0.7246,
+      "depth": 0.3333
+    }
+  ]
+}

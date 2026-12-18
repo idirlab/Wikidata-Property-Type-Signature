@@ -1,0 +1,81 @@
+{
+  "pid": "P7047",
+  "property_label": "enemy",
+  "tau": 0.5,
+  "n_candidates": 158,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "fictional humanoid (Q28020127)",
+    "range": "fictional creature (Q2593744)",
+    "coverage": 0.5102,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "fictional humanoid (Q28020127)",
+      "range": "fictional creature (Q2593744)",
+      "coverage": 0.5102,
+      "depth": 0.3
+    },
+    {
+      "domain": "fictional creature (Q2593744)",
+      "range": "fictional humanoid (Q28020127)",
+      "coverage": 0.5095,
+      "depth": 0.3
+    },
+    {
+      "domain": "fictional organism (Q30017383)",
+      "range": "fictional organism (Q30017383)",
+      "coverage": 0.5682,
+      "depth": 0.2667
+    },
+    {
+      "domain": "fictional person (Q97498056)",
+      "range": "character (Q95074)",
+      "coverage": 0.5437,
+      "depth": 0.2667
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "fictional person (Q97498056)",
+      "coverage": 0.5381,
+      "depth": 0.2667
+    },
+    {
+      "domain": "fictional mammal (Q27277631)",
+      "range": "character (Q95074)",
+      "coverage": 0.5262,
+      "depth": 0.2333
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "fictional mammal (Q27277631)",
+      "coverage": 0.5237,
+      "depth": 0.2333
+    },
+    {
+      "domain": "fictional human (Q15632617)",
+      "range": "fictional entity (Q14897293)",
+      "coverage": 0.5228,
+      "depth": 0.2
+    },
+    {
+      "domain": "fictional entity (Q14897293)",
+      "range": "fictional human (Q15632617)",
+      "coverage": 0.5197,
+      "depth": 0.2
+    },
+    {
+      "domain": "literary character (Q3658341)",
+      "range": "fictional entity (Q14897293)",
+      "coverage": 0.5121,
+      "depth": 0.2
+    },
+    {
+      "domain": "fictional entity (Q14897293)",
+      "range": "literary character (Q3658341)",
+      "coverage": 0.5104,
+      "depth": 0.2
+    }
+  ]
+}

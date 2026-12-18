@@ -1,0 +1,33 @@
+{
+  "pid": "P6118",
+  "property_label": "season ends",
+  "tau": 0.5,
+  "n_candidates": 6478,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "recurring sporting event (Q18608583)",
+    "range": "calendar month (Q47018901)",
+    "coverage": 0.8882,
+    "depth": 0.4921
+  },
+  "skyline": [
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.8882,
+      "depth": 0.4921
+    },
+    {
+      "domain": "sports league (Q623109)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.5757,
+      "depth": 0.4921
+    },
+    {
+      "domain": "tournament (Q500834)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.523,
+      "depth": 0.4921
+    }
+  ]
+}

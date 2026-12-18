@@ -1,0 +1,33 @@
+{
+  "pid": "P9803",
+  "property_label": "UEFA stadium category",
+  "tau": 0.5,
+  "n_candidates": 354,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports venue (Q1076486)",
+    "range": "UEFA stadium category (Q108162830)",
+    "coverage": 1.0,
+    "depth": 0.65
+  },
+  "skyline": [
+    {
+      "domain": "sports venue (Q1076486)",
+      "range": "UEFA stadium category (Q108162830)",
+      "coverage": 1.0,
+      "depth": 0.65
+    },
+    {
+      "domain": "stadium (Q483110)",
+      "range": "UEFA stadium category (Q108162830)",
+      "coverage": 0.9,
+      "depth": 0.7
+    },
+    {
+      "domain": "association football venue (Q1154710)",
+      "range": "UEFA stadium category (Q108162830)",
+      "coverage": 0.6353,
+      "depth": 0.7
+    }
+  ]
+}

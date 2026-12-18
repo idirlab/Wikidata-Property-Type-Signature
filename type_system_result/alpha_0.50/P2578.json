@@ -1,0 +1,27 @@
+{
+  "pid": "P2578",
+  "property_label": "is the study of",
+  "tau": 0.5,
+  "n_candidates": 19,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "field of study (Q1047113)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5534,
+    "depth": 0.1333
+  },
+  "skyline": [
+    {
+      "domain": "field of study (Q1047113)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5534,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5061,
+      "depth": 0.0667
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "pid": "P159",
+  "property_label": "headquarters location",
+  "tau": 0.5,
+  "n_candidates": 1438,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "administrative territorial entity of a single country (Q12076836)",
+    "coverage": 0.7652,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.7652,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "municipality (Q15284)",
+      "coverage": 0.6977,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "administrative territorial entity of a specific level (Q1799794)",
+      "coverage": 0.6782,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "corporation (Q167037)",
+      "coverage": 0.6012,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.6006,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "fourth-level administrative division (Q14757767)",
+      "coverage": 0.5162,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "local administrative unit in the NUTS system (Q163359)",
+      "coverage": 0.5028,
+      "depth": 0.3
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "local government (Q6501447)",
+      "coverage": 0.5325,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "human settlement (Q486972)",
+      "coverage": 0.5331,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "local administrative unit in the NUTS system (Q163359)",
+      "coverage": 0.5037,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "local administrative unit in the NUTS system (Q163359)",
+      "coverage": 0.503,
+      "depth": 0.2333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "city or town (Q7930989)",
+      "coverage": 0.5013,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "city or town (Q7930989)",
+      "coverage": 0.5045,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "city or town (Q7930989)",
+      "coverage": 0.5025,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "section of populated place (Q48907157)",
+      "coverage": 0.5024,
+      "depth": 0.1333
+    }
+  ]
+}

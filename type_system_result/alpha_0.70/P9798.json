@@ -1,0 +1,27 @@
+{
+  "pid": "P9798",
+  "property_label": "Classification of the Functions of Government",
+  "tau": 0.5,
+  "n_candidates": 462,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "government agency (Q327333)",
+    "range": "Classification of the Functions of Government (Q5128413)",
+    "coverage": 0.9772,
+    "depth": 0.7778
+  },
+  "skyline": [
+    {
+      "domain": "government agency (Q327333)",
+      "range": "Classification of the Functions of Government (Q5128413)",
+      "coverage": 0.9772,
+      "depth": 0.7778
+    },
+    {
+      "domain": "Swedish government agency (Q68295960)",
+      "range": "Classification of the Functions of Government (Q5128413)",
+      "coverage": 0.5685,
+      "depth": 0.8333
+    }
+  ]
+}

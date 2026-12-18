@@ -1,0 +1,33 @@
+{
+  "pid": "P3259",
+  "property_label": "intangible cultural heritage status",
+  "tau": 0.5,
+  "n_candidates": 6,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "process (Q3249551)",
+    "coverage": 0.5344,
+    "depth": 0.1875
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "process (Q3249551)",
+      "coverage": 0.5344,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.513,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.5567,
+      "depth": 0.0625
+    }
+  ]
+}

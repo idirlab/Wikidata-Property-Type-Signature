@@ -1,0 +1,51 @@
+{
+  "pid": "P1576",
+  "property_label": "lifestyle",
+  "tau": 0.5,
+  "n_candidates": 134,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "abstract entity (Q7048977)",
+    "coverage": 0.8044,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8044,
+      "depth": 0.25
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.5638,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8779,
+      "depth": 0.05
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "pattern (Q2083958)",
+      "coverage": 0.6106,
+      "depth": 0.15
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "behavior (Q9332)",
+      "coverage": 0.514,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.5018,
+      "depth": 0.05
+    }
+  ]
+}

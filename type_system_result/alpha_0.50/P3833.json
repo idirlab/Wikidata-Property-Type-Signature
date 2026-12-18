@@ -1,0 +1,27 @@
+{
+  "pid": "P3833",
+  "property_label": "diaspora",
+  "tau": 0.5,
+  "n_candidates": 550,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "ethnic group (Q41710)",
+    "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+    "coverage": 0.6311,
+    "depth": 0.3583
+  },
+  "skyline": [
+    {
+      "domain": "ethnic group (Q41710)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.6311,
+      "depth": 0.3583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "diaspora or migration by origin country/region/continent (Q117430963)",
+      "coverage": 0.5469,
+      "depth": 0.1583
+    }
+  ]
+}

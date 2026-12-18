@@ -1,0 +1,33 @@
+{
+  "pid": "P6365",
+  "property_label": "member category",
+  "tau": 0.5,
+  "n_candidates": 1464,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9791,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9791,
+      "depth": 0.2
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.593,
+      "depth": 0.3333
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5048,
+      "depth": 0.2667
+    }
+  ]
+}

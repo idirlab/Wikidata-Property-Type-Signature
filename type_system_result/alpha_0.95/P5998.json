@@ -1,0 +1,51 @@
+{
+  "pid": "P5998",
+  "property_label": "distributary",
+  "tau": 0.5,
+  "n_candidates": 1722,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "watercourse (Q355304)",
+    "range": "watercourse (Q355304)",
+    "coverage": 0.9283,
+    "depth": 0.5714
+  },
+  "skyline": [
+    {
+      "domain": "watercourse (Q355304)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.9283,
+      "depth": 0.5714
+    },
+    {
+      "domain": "river (Q4022)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.5777,
+      "depth": 0.6429
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.6135,
+      "depth": 0.5714
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.502,
+      "depth": 0.5
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.506,
+      "depth": 0.4286
+    },
+    {
+      "domain": "land waters (Q863944)",
+      "range": "infrastructure (Q121359)",
+      "coverage": 0.502,
+      "depth": 0.4286
+    }
+  ]
+}

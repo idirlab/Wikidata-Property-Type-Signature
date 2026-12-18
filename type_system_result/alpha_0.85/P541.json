@@ -1,0 +1,51 @@
+{
+  "pid": "P541",
+  "property_label": "office contested",
+  "tau": 0.5,
+  "n_candidates": 544,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cognitive process (Q781413)",
+    "range": "position (Q4164871)",
+    "coverage": 0.9482,
+    "depth": 0.5222
+  },
+  "skyline": [
+    {
+      "domain": "cognitive process (Q781413)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9482,
+      "depth": 0.5222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9484,
+      "depth": 0.4889
+    },
+    {
+      "domain": "data (Q42848)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9483,
+      "depth": 0.4889
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "position (Q4164871)",
+      "coverage": 0.9489,
+      "depth": 0.4556
+    },
+    {
+      "domain": "public election (Q40231)",
+      "range": "position (Q4164871)",
+      "coverage": 0.7775,
+      "depth": 0.5222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "position (Q4164871)",
+      "coverage": 0.5708,
+      "depth": 0.4222
+    }
+  ]
+}

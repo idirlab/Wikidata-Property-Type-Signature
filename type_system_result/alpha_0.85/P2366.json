@@ -1,0 +1,27 @@
+{
+  "pid": "P2366",
+  "property_label": "agnomen",
+  "tau": 0.5,
+  "n_candidates": 1056,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "agnomen (Q2596516)",
+    "coverage": 1.0,
+    "depth": 0.7
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "agnomen (Q2596516)",
+      "coverage": 1.0,
+      "depth": 0.7
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9831,
+      "depth": 0.6444
+    }
+  ]
+}

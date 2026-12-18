@@ -1,0 +1,33 @@
+{
+  "pid": "P1582",
+  "property_label": "natural product of taxon",
+  "tau": 0.5,
+  "n_candidates": 18,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.7109,
+    "depth": 0.1818
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.7109,
+      "depth": 0.1818
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.5015,
+      "depth": 0.2131
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.5039,
+      "depth": 0.1989
+    }
+  ]
+}

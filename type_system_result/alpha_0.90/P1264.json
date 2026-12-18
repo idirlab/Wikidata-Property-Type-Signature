@@ -1,0 +1,75 @@
+{
+  "pid": "P1264",
+  "property_label": "valid in period",
+  "tau": 0.5,
+  "n_candidates": 120,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "time interval (Q186081)",
+    "coverage": 0.6794,
+    "depth": 0.1875
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.6794,
+      "depth": 0.1875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5115,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5992,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8588,
+      "depth": 0.0625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5916,
+      "depth": 0.2208
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.5458,
+      "depth": 0.225
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7557,
+      "depth": 0.0958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6336,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.6908,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.6107,
+      "depth": 0.1583
+    }
+  ]
+}

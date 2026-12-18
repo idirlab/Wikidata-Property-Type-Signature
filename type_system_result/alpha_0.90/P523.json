@@ -1,0 +1,39 @@
+{
+  "pid": "P523",
+  "property_label": "temporal range start",
+  "tau": 0.5,
+  "n_candidates": 260,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "chronostratigraphic unit (Q4005689)",
+    "coverage": 0.8388,
+    "depth": 0.6875
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "chronostratigraphic unit (Q4005689)",
+      "coverage": 0.8388,
+      "depth": 0.6875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "chronostratigraphic unit (Q4005689)",
+      "coverage": 0.9955,
+      "depth": 0.4375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "geochronological unit (Q4005761)",
+      "coverage": 0.8388,
+      "depth": 0.5
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geochronological unit (Q4005761)",
+      "coverage": 0.9955,
+      "depth": 0.25
+    }
+  ]
+}

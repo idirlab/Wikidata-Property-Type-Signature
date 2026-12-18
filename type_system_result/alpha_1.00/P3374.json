@@ -1,0 +1,231 @@
+{
+  "pid": "P3374",
+  "property_label": "endianness",
+  "tau": 0.5,
+  "n_candidates": 711,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "state (Q3505845)",
+    "coverage": 0.9469,
+    "depth": 0.5893
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9469,
+      "depth": 0.5893
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9381,
+      "depth": 0.5893
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9469,
+      "depth": 0.5268
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9381,
+      "depth": 0.5268
+    },
+    {
+      "domain": "file format (Q235557)",
+      "range": "state (Q3505845)",
+      "coverage": 0.8673,
+      "depth": 0.5268
+    },
+    {
+      "domain": "file format (Q235557)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.8584,
+      "depth": 0.5268
+    },
+    {
+      "domain": "technical standard (Q317623)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9292,
+      "depth": 0.4643
+    },
+    {
+      "domain": "technical standard (Q317623)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9204,
+      "depth": 0.4643
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9469,
+      "depth": 0.4464
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9735,
+      "depth": 0.4018
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9646,
+      "depth": 0.4018
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9558,
+      "depth": 0.4018
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9469,
+      "depth": 0.4018
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9469,
+      "depth": 0.3839
+    },
+    {
+      "domain": "information system (Q121182)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9027,
+      "depth": 0.4018
+    },
+    {
+      "domain": "information system (Q121182)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.8938,
+      "depth": 0.4018
+    },
+    {
+      "domain": "code (Q188889)",
+      "range": "state (Q3505845)",
+      "coverage": 0.885,
+      "depth": 0.4018
+    },
+    {
+      "domain": "code (Q188889)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.8761,
+      "depth": 0.4018
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9469,
+      "depth": 0.3393
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9381,
+      "depth": 0.3393
+    },
+    {
+      "domain": "file format (Q235557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8673,
+      "depth": 0.3839
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9292,
+      "depth": 0.3393
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9204,
+      "depth": 0.3393
+    },
+    {
+      "domain": "sign (Q3695082)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9115,
+      "depth": 0.3393
+    },
+    {
+      "domain": "sign (Q3695082)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9027,
+      "depth": 0.3393
+    },
+    {
+      "domain": "technical standard (Q317623)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9292,
+      "depth": 0.3214
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "state (Q3505845)",
+      "coverage": 0.9735,
+      "depth": 0.2768
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9646,
+      "depth": 0.2768
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9735,
+      "depth": 0.2589
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9558,
+      "depth": 0.2589
+    },
+    {
+      "domain": "information system (Q121182)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9027,
+      "depth": 0.2589
+    },
+    {
+      "domain": "code (Q188889)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.885,
+      "depth": 0.2589
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9469,
+      "depth": 0.1964
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9292,
+      "depth": 0.1964
+    },
+    {
+      "domain": "sign (Q3695082)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9115,
+      "depth": 0.1964
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9735,
+      "depth": 0.1339
+    }
+  ]
+}

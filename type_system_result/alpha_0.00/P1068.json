@@ -1,0 +1,123 @@
+{
+  "pid": "P1068",
+  "property_label": "instruction set",
+  "tau": 0.5,
+  "n_candidates": 492,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "instruction set architecture (Q272683)",
+    "coverage": 0.5354,
+    "depth": 0.3542
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "instruction set architecture (Q272683)",
+      "coverage": 0.5354,
+      "depth": 0.3542
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5219,
+      "depth": 0.3542
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5067,
+      "depth": 0.3542
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "set (Q36161)",
+      "coverage": 0.5455,
+      "depth": 0.3208
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "set (Q36161)",
+      "coverage": 0.5303,
+      "depth": 0.3208
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "instruction set architecture (Q272683)",
+      "coverage": 0.5387,
+      "depth": 0.2917
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5421,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5286,
+      "depth": 0.2875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5269,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5135,
+      "depth": 0.2875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "property (Q937228)",
+      "coverage": 0.5404,
+      "depth": 0.2542
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "instruction set architecture (Q272683)",
+      "coverage": 0.5909,
+      "depth": 0.2292
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "property (Q937228)",
+      "coverage": 0.5253,
+      "depth": 0.2542
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "written work (Q47461344)",
+      "coverage": 0.5236,
+      "depth": 0.2292
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.5488,
+      "depth": 0.1958
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5505,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5303,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.5471,
+      "depth": 0.1292
+    }
+  ]
+}

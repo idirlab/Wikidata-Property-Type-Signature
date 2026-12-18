@@ -1,0 +1,2529 @@
+{
+  "pid": "P1192",
+  "property_label": "connecting service",
+  "tau": 0.5,
+  "n_candidates": 1174,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "intentional human activity (Q451967)",
+    "coverage": 0.6836,
+    "depth": 0.6111
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6836,
+      "depth": 0.6111
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6835,
+      "depth": 0.6111
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6699,
+      "depth": 0.6111
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6159,
+      "depth": 0.6111
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6159,
+      "depth": 0.6111
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6153,
+      "depth": 0.6111
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6883,
+      "depth": 0.5556
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6882,
+      "depth": 0.5556
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6841,
+      "depth": 0.5556
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6837,
+      "depth": 0.5556
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6835,
+      "depth": 0.5556
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6834,
+      "depth": 0.5556
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6753,
+      "depth": 0.5556
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6752,
+      "depth": 0.5556
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.67,
+      "depth": 0.5556
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6697,
+      "depth": 0.5556
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9377,
+      "depth": 0.3889
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9375,
+      "depth": 0.3889
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6629,
+      "depth": 0.5556
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6343,
+      "depth": 0.5556
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6342,
+      "depth": 0.5556
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6225,
+      "depth": 0.5556
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.616,
+      "depth": 0.5556
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.616,
+      "depth": 0.5556
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6159,
+      "depth": 0.5556
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6159,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.5249,
+      "depth": 0.6111
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6154,
+      "depth": 0.5556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6888,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6888,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6887,
+      "depth": 0.5
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6887,
+      "depth": 0.5
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6885,
+      "depth": 0.5
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6885,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6884,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6881,
+      "depth": 0.5
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.688,
+      "depth": 0.5
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6839,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6835,
+      "depth": 0.5
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6834,
+      "depth": 0.5
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6833,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6774,
+      "depth": 0.5
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6773,
+      "depth": 0.5
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6755,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6752,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "property (Q937228)",
+      "coverage": 0.9433,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "property (Q937228)",
+      "coverage": 0.9431,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6698,
+      "depth": 0.5
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6696,
+      "depth": 0.5
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9382,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9382,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9381,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9381,
+      "depth": 0.3333
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9379,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9379,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9378,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.663,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.637,
+      "depth": 0.5
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6368,
+      "depth": 0.5
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6347,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6343,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9969,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9967,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6226,
+      "depth": 0.5
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.5
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.5
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.5
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6161,
+      "depth": 0.5
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6161,
+      "depth": 0.5
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.5249,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.5247,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.5182,
+      "depth": 0.5556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6887,
+      "depth": 0.4444
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6887,
+      "depth": 0.4444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6886,
+      "depth": 0.4444
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6886,
+      "depth": 0.4444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6885,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6885,
+      "depth": 0.4444
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6883,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6883,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6882,
+      "depth": 0.4444
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6881,
+      "depth": 0.4444
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6879,
+      "depth": 0.4444
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6873,
+      "depth": 0.4444
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6871,
+      "depth": 0.4444
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6842,
+      "depth": 0.4444
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6839,
+      "depth": 0.4444
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6836,
+      "depth": 0.4444
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6835,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6834,
+      "depth": 0.4444
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9545,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "object (Q488383)",
+      "coverage": 0.9544,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.4444
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.4444
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.4444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6775,
+      "depth": 0.4444
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9471,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9469,
+      "depth": 0.2778
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9464,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9462,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6712,
+      "depth": 0.4444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.9438,
+      "depth": 0.2778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "property (Q937228)",
+      "coverage": 0.9438,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.9437,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "property (Q937228)",
+      "coverage": 0.9437,
+      "depth": 0.2778
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "property (Q937228)",
+      "coverage": 0.9435,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "property (Q937228)",
+      "coverage": 0.9435,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "property (Q937228)",
+      "coverage": 0.9434,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6699,
+      "depth": 0.4444
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6697,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9381,
+      "depth": 0.2778
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9381,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6375,
+      "depth": 0.4444
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6375,
+      "depth": 0.4444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6374,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6374,
+      "depth": 0.4444
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6372,
+      "depth": 0.4444
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6372,
+      "depth": 0.4444
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6371,
+      "depth": 0.4444
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9986,
+      "depth": 0.2222
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9984,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9978,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9977,
+      "depth": 0.2222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9974,
+      "depth": 0.2222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9973,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9973,
+      "depth": 0.2222
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9971,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9971,
+      "depth": 0.2222
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.997,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.4444
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6161,
+      "depth": 0.4444
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.5248,
+      "depth": 0.5
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.5247,
+      "depth": 0.5
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.5182,
+      "depth": 0.5
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "property (Q937228)",
+      "coverage": 0.6929,
+      "depth": 0.3889
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "property (Q937228)",
+      "coverage": 0.6928,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.689,
+      "depth": 0.3889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6888,
+      "depth": 0.3889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.6888,
+      "depth": 0.3889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6885,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.3889
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.3889
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6885,
+      "depth": 0.3889
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.3889
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.3889
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6883,
+      "depth": 0.3889
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6882,
+      "depth": 0.3889
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6882,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6882,
+      "depth": 0.3889
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6882,
+      "depth": 0.3889
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6879,
+      "depth": 0.3889
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6876,
+      "depth": 0.3889
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6875,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6873,
+      "depth": 0.3889
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6871,
+      "depth": 0.3889
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.687,
+      "depth": 0.3889
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6841,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.684,
+      "depth": 0.3889
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6837,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9552,
+      "depth": 0.2222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.2222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.2222
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "object (Q488383)",
+      "coverage": 0.9548,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "object (Q488383)",
+      "coverage": 0.9548,
+      "depth": 0.2222
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "object (Q488383)",
+      "coverage": 0.9548,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.3889
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "property (Q937228)",
+      "coverage": 0.6768,
+      "depth": 0.3889
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6756,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9477,
+      "depth": 0.2222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9477,
+      "depth": 0.2222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9476,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9476,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9476,
+      "depth": 0.2222
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9474,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9474,
+      "depth": 0.2222
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9473,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.947,
+      "depth": 0.2222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.947,
+      "depth": 0.2222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9469,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9469,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9469,
+      "depth": 0.2222
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9467,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9467,
+      "depth": 0.2222
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9466,
+      "depth": 0.2222
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6739,
+      "depth": 0.3889
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6734,
+      "depth": 0.3889
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "relation (Q930933)",
+      "coverage": 0.6713,
+      "depth": 0.3889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "property (Q937228)",
+      "coverage": 0.9438,
+      "depth": 0.2222
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "property (Q937228)",
+      "coverage": 0.9437,
+      "depth": 0.2222
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "change (Q1150070)",
+      "coverage": 0.67,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9384,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9382,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9382,
+      "depth": 0.2222
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7464,
+      "depth": 0.3333
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7463,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7303,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6374,
+      "depth": 0.3889
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6374,
+      "depth": 0.3889
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.1667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.1667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9992,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9991,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9991,
+      "depth": 0.1667
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9989,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9989,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9988,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6348,
+      "depth": 0.3889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9977,
+      "depth": 0.1667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9973,
+      "depth": 0.1667
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5259,
+      "depth": 0.4444
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6163,
+      "depth": 0.3889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6162,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "change (Q1150070)",
+      "coverage": 0.5249,
+      "depth": 0.4444
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.5247,
+      "depth": 0.4444
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "object (Q488383)",
+      "coverage": 0.7041,
+      "depth": 0.3333
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "object (Q488383)",
+      "coverage": 0.7039,
+      "depth": 0.3333
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6967,
+      "depth": 0.3333
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6965,
+      "depth": 0.3333
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6959,
+      "depth": 0.3333
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6957,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "property (Q937228)",
+      "coverage": 0.6935,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "property (Q937228)",
+      "coverage": 0.6929,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6923,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6921,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6918,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6916,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "intentional human activity (Q451967)",
+      "coverage": 0.689,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6888,
+      "depth": 0.3333
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6888,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6888,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6887,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6887,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6886,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6886,
+      "depth": 0.3333
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6885,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6885,
+      "depth": 0.3333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6884,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6883,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6882,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6882,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "object (Q488383)",
+      "coverage": 0.6879,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6877,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6876,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6871,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6842,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.684,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.1667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6806,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6798,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6778,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6776,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "property (Q937228)",
+      "coverage": 0.6769,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9477,
+      "depth": 0.1667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9476,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9469,
+      "depth": 0.1667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9469,
+      "depth": 0.1667
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6741,
+      "depth": 0.3333
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6735,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.944,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.9438,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.9438,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9384,
+      "depth": 0.1667
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7481,
+      "depth": 0.2778
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7479,
+      "depth": 0.2778
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7471,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7464,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7319,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7304,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6376,
+      "depth": 0.3333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6375,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6374,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9995,
+      "depth": 0.1111
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9992,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9979,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9978,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9977,
+      "depth": 0.1111
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "property (Q937228)",
+      "coverage": 0.5296,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operating control point (Q97987466)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5291,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5288,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.5283,
+      "depth": 0.3889
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5259,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6163,
+      "depth": 0.3333
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "change (Q1150070)",
+      "coverage": 0.5249,
+      "depth": 0.3889
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "object (Q488383)",
+      "coverage": 0.7048,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "object (Q488383)",
+      "coverage": 0.7041,
+      "depth": 0.2778
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6974,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6967,
+      "depth": 0.2778
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6966,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6959,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6929,
+      "depth": 0.2778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6928,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6928,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6928,
+      "depth": 0.2778
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6925,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6925,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6925,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.2778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.2778
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.692,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.692,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.692,
+      "depth": 0.2778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.6888,
+      "depth": 0.2778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6888,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.2778
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6887,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6887,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6887,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6885,
+      "depth": 0.2778
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6885,
+      "depth": 0.2778
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6885,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6884,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "object (Q488383)",
+      "coverage": 0.6881,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "relation (Q930933)",
+      "coverage": 0.688,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6842,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9553,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9552,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9551,
+      "depth": 0.1111
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6808,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.68,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.6779,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9479,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9477,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9477,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9472,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.947,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.947,
+      "depth": 0.1111
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5831,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.944,
+      "depth": 0.1111
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7488,
+      "depth": 0.2222
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7481,
+      "depth": 0.2222
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7321,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.6376,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9998,
+      "depth": 0.0556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.0556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.998,
+      "depth": 0.0556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "object (Q488383)",
+      "coverage": 0.5408,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5334,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5326,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating control point (Q97987466)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5308,
+      "depth": 0.3333
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "property (Q937228)",
+      "coverage": 0.5296,
+      "depth": 0.3333
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5291,
+      "depth": 0.3333
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5288,
+      "depth": 0.3333
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.5283,
+      "depth": 0.3333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "property (Q937228)",
+      "coverage": 0.6936,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6928,
+      "depth": 0.2222
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6928,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.2222
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "change (Q1150070)",
+      "coverage": 0.689,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6888,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "change (Q1150070)",
+      "coverage": 0.6888,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "transport service (Q2806437)",
+      "coverage": 0.6888,
+      "depth": 0.2222
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6883,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6878,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6842,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9554,
+      "depth": 0.0556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5848,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9479,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9472,
+      "depth": 0.0556
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5831,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7472,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9998,
+      "depth": 0.0
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "object (Q488383)",
+      "coverage": 0.5408,
+      "depth": 0.2778
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.5334,
+      "depth": 0.2778
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5326,
+      "depth": 0.2778
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5308,
+      "depth": 0.2778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.7049,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6975,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.6967,
+      "depth": 0.1667
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5135,
+      "depth": 0.2778
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5134,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "product (Q2424752)",
+      "coverage": 0.693,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6929,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6928,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6925,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "change (Q1150070)",
+      "coverage": 0.689,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.689,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6888,
+      "depth": 0.1667
+    },
+    {
+      "domain": "railway facility (Q800279)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5848,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7489,
+      "depth": 0.1111
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5142,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5141,
+      "depth": 0.2222
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5138,
+      "depth": 0.2222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5138,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5138,
+      "depth": 0.2222
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5136,
+      "depth": 0.2222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5136,
+      "depth": 0.2222
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5135,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "product (Q2424752)",
+      "coverage": 0.6931,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.6926,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.689,
+      "depth": 0.1111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5141,
+      "depth": 0.1667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5138,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5143,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5142,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5142,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5143,
+      "depth": 0.0556
+    }
+  ]
+}

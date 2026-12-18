@@ -1,0 +1,711 @@
+{
+  "pid": "P4743",
+  "property_label": "animal breed",
+  "tau": 0.5,
+  "n_candidates": 700,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "mammal (Q7377)",
+    "range": "organisms known by a particular common name (Q55983715)",
+    "coverage": 0.9552,
+    "depth": 0.5104
+  },
+  "skyline": [
+    {
+      "domain": "mammal (Q7377)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9552,
+      "depth": 0.5104
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9551,
+      "depth": 0.5104
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "group of horses (Q23020653)",
+      "coverage": 0.9486,
+      "depth": 0.5
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9553,
+      "depth": 0.4792
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9552,
+      "depth": 0.4792
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9554,
+      "depth": 0.4688
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "type of horse (Q3546102)",
+      "coverage": 0.9565,
+      "depth": 0.4583
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "horse breed (Q1160573)",
+      "coverage": 0.9485,
+      "depth": 0.4583
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9555,
+      "depth": 0.4375
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9738,
+      "depth": 0.4167
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9722,
+      "depth": 0.4167
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9644,
+      "depth": 0.4167
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9565,
+      "depth": 0.4167
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9548,
+      "depth": 0.4167
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9487,
+      "depth": 0.4167
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "group of horses (Q23020653)",
+      "coverage": 0.9493,
+      "depth": 0.4062
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9746,
+      "depth": 0.3854
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9729,
+      "depth": 0.3854
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9651,
+      "depth": 0.3854
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9745,
+      "depth": 0.375
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9726,
+      "depth": 0.375
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9572,
+      "depth": 0.3854
+    },
+    {
+      "domain": "milk yielding animal (Q110878538)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9548,
+      "depth": 0.3854
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9645,
+      "depth": 0.375
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9566,
+      "depth": 0.375
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.955,
+      "depth": 0.375
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9488,
+      "depth": 0.375
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "type of horse (Q3546102)",
+      "coverage": 0.9571,
+      "depth": 0.3646
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "horse breed (Q1160573)",
+      "coverage": 0.9491,
+      "depth": 0.3646
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9753,
+      "depth": 0.3438
+    },
+    {
+      "domain": "mammal (Q110551885)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9747,
+      "depth": 0.3438
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9733,
+      "depth": 0.3438
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9573,
+      "depth": 0.3542
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9652,
+      "depth": 0.3438
+    },
+    {
+      "domain": "mammal (Q7377)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9573,
+      "depth": 0.3438
+    },
+    {
+      "domain": "milk yielding animal (Q110878538)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.955,
+      "depth": 0.3438
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9779,
+      "depth": 0.3229
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9777,
+      "depth": 0.3229
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of horses (Q23020653)",
+      "coverage": 0.9493,
+      "depth": 0.3438
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9757,
+      "depth": 0.3229
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9679,
+      "depth": 0.3229
+    },
+    {
+      "domain": "captive animal (Q57812559)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9755,
+      "depth": 0.3125
+    },
+    {
+      "domain": "Vertebrata (Q25241)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9573,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.978,
+      "depth": 0.2917
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9767,
+      "depth": 0.2917
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.973,
+      "depth": 0.2917
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type of horse (Q3546102)",
+      "coverage": 0.9571,
+      "depth": 0.3021
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9789,
+      "depth": 0.2812
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "horse breed (Q1160573)",
+      "coverage": 0.9492,
+      "depth": 0.3021
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9761,
+      "depth": 0.2812
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9568,
+      "depth": 0.2917
+    },
+    {
+      "domain": "horse (Q726)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9567,
+      "depth": 0.2917
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9679,
+      "depth": 0.2812
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9781,
+      "depth": 0.2604
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9781,
+      "depth": 0.2604
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9779,
+      "depth": 0.2604
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9778,
+      "depth": 0.2604
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9774,
+      "depth": 0.2604
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of horses (Q23020653)",
+      "coverage": 0.9493,
+      "depth": 0.2812
+    },
+    {
+      "domain": "mammal (Q110551885)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9769,
+      "depth": 0.2604
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9758,
+      "depth": 0.2604
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9758,
+      "depth": 0.2604
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9736,
+      "depth": 0.2604
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.968,
+      "depth": 0.2604
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9679,
+      "depth": 0.2604
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.979,
+      "depth": 0.25
+    },
+    {
+      "domain": "domesticated mammal (Q57814795)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9768,
+      "depth": 0.25
+    },
+    {
+      "domain": "milk yielding animal (Q110878538)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9568,
+      "depth": 0.2604
+    },
+    {
+      "domain": "captive animal (Q57812559)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9777,
+      "depth": 0.2292
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of horses (Q23020653)",
+      "coverage": 0.9496,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type of horse (Q3546102)",
+      "coverage": 0.9571,
+      "depth": 0.2396
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9791,
+      "depth": 0.2188
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9791,
+      "depth": 0.2188
+    },
+    {
+      "domain": "domesticated animal (Q622852)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9776,
+      "depth": 0.2188
+    },
+    {
+      "domain": "mammal (Q110551885)",
+      "range": "entity (Q35120)",
+      "coverage": 0.977,
+      "depth": 0.2188
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "horse breed (Q1160573)",
+      "coverage": 0.9492,
+      "depth": 0.2396
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9762,
+      "depth": 0.2188
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9762,
+      "depth": 0.2188
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9681,
+      "depth": 0.2188
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group (Q16887380)",
+      "coverage": 0.968,
+      "depth": 0.2188
+    },
+    {
+      "domain": "milk yielding animal (Q110878538)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9569,
+      "depth": 0.2188
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9811,
+      "depth": 0.1979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9786,
+      "depth": 0.1979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9783,
+      "depth": 0.1979
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9766,
+      "depth": 0.1979
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9762,
+      "depth": 0.1979
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type of horse (Q3546102)",
+      "coverage": 0.9574,
+      "depth": 0.2083
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9684,
+      "depth": 0.1979
+    },
+    {
+      "domain": "captive animal (Q57812559)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9778,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "horse breed (Q1160573)",
+      "coverage": 0.9495,
+      "depth": 0.2083
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.9923,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "breed (Q38829)",
+      "coverage": 0.9913,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9891,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of living things (Q16334298)",
+      "coverage": 0.9813,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9813,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9767,
+      "depth": 0.1667
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9813,
+      "depth": 0.1562
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.98,
+      "depth": 0.1562
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9766,
+      "depth": 0.1562
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9685,
+      "depth": 0.1562
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9957,
+      "depth": 0.125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9814,
+      "depth": 0.1354
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9813,
+      "depth": 0.1354
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9768,
+      "depth": 0.1354
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9768,
+      "depth": 0.1354
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9897,
+      "depth": 0.125
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9816,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9813,
+      "depth": 0.125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9817,
+      "depth": 0.0938
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9817,
+      "depth": 0.0938
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9823,
+      "depth": 0.0729
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9772,
+      "depth": 0.0729
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9982,
+      "depth": 0.0417
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9907,
+      "depth": 0.0417
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9826,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9988,
+      "depth": 0.0
+    }
+  ]
+}

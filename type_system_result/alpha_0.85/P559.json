@@ -1,0 +1,57 @@
+{
+  "pid": "P559",
+  "property_label": "terminus",
+  "tau": 0.5,
+  "n_candidates": 6400,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "transport route (Q1297806)",
+    "range": "architectural structure (Q811979)",
+    "coverage": 0.8188,
+    "depth": 0.3606
+  },
+  "skyline": [
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.8188,
+      "depth": 0.3606
+    },
+    {
+      "domain": "transport route (Q1297806)",
+      "range": "transport infrastructure (Q376799)",
+      "coverage": 0.8192,
+      "depth": 0.3273
+    },
+    {
+      "domain": "road (Q34442)",
+      "range": "road (Q34442)",
+      "coverage": 0.5157,
+      "depth": 0.3939
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.7364,
+      "depth": 0.2697
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.7248,
+      "depth": 0.2697
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "transport infrastructure (Q376799)",
+      "coverage": 0.7367,
+      "depth": 0.2364
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "transport infrastructure (Q376799)",
+      "coverage": 0.7197,
+      "depth": 0.2364
+    }
+  ]
+}

@@ -1,0 +1,411 @@
+{
+  "pid": "P8627",
+  "property_label": "closing time",
+  "tau": 0.5,
+  "n_candidates": 833,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "set (Q36161)",
+    "coverage": 0.9268,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "set (Q36161)",
+      "coverage": 0.9268,
+      "depth": 0.4375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9228,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9228,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "set (Q36161)",
+      "coverage": 0.8415,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.9878,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "set (Q36161)",
+      "coverage": 0.9106,
+      "depth": 0.375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.9553,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "set (Q36161)",
+      "coverage": 0.9268,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "set (Q36161)",
+      "coverage": 0.8455,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9919,
+      "depth": 0.25
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8374,
+      "depth": 0.375
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.8374,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9837,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9837,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9065,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9065,
+      "depth": 0.3125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9065,
+      "depth": 0.3125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9512,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9512,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9268,
+      "depth": 0.25
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8496,
+      "depth": 0.3125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.8496,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9228,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9228,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8415,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.8415,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9878,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.9878,
+      "depth": 0.1875
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.8252,
+      "depth": 0.3125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6626,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9675,
+      "depth": 0.1875
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.8902,
+      "depth": 0.25
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6341,
+      "depth": 0.4375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.935,
+      "depth": 0.1875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.935,
+      "depth": 0.1875
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8415,
+      "depth": 0.25
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.8374,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9878,
+      "depth": 0.125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9106,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9065,
+      "depth": 0.1875
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.8293,
+      "depth": 0.25
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6667,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.9715,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9553,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "hour (Q25235)",
+      "coverage": 0.7195,
+      "depth": 0.3125
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5488,
+      "depth": 0.4375
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5488,
+      "depth": 0.4375
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8537,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9268,
+      "depth": 0.125
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8496,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6951,
+      "depth": 0.3125
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8455,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9959,
+      "depth": 0.0625
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9187,
+      "depth": 0.125
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "hour (Q25235)",
+      "coverage": 0.6098,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9919,
+      "depth": 0.0625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9634,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "hour (Q25235)",
+      "coverage": 0.7236,
+      "depth": 0.25
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5528,
+      "depth": 0.375
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5528,
+      "depth": 0.375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.935,
+      "depth": 0.0625
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8577,
+      "depth": 0.125
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.5447,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8496,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 1.0,
+      "depth": 0.0
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.5488,
+      "depth": 0.3125
+    }
+  ]
+}

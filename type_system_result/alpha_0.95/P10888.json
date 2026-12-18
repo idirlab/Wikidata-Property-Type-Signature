@@ -1,0 +1,27 @@
+{
+  "pid": "P10888",
+  "property_label": "contains the statistical territorial entity",
+  "tau": 0.5,
+  "n_candidates": 3472,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "municipality of Catalonia (Q33146843)",
+    "range": "single entity of population (Q3055118)",
+    "coverage": 0.8277,
+    "depth": 0.8125
+  },
+  "skyline": [
+    {
+      "domain": "municipality of Catalonia (Q33146843)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.8277,
+      "depth": 0.8125
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.8948,
+      "depth": 0.75
+    }
+  ]
+}

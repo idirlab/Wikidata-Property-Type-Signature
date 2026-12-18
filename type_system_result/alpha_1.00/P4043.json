@@ -1,0 +1,867 @@
+{
+  "pid": "P4043",
+  "property_label": "emulates",
+  "tau": 0.5,
+  "n_candidates": 1139,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "class (Q16889133)",
+    "coverage": 0.8445,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8445,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "work (Q386724)",
+      "coverage": 0.9175,
+      "depth": 0.4444
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7409,
+      "depth": 0.5556
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "work (Q386724)",
+      "coverage": 0.904,
+      "depth": 0.4444
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "work (Q386724)",
+      "coverage": 0.9021,
+      "depth": 0.4444
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8445,
+      "depth": 0.4444
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9251,
+      "depth": 0.3889
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8369,
+      "depth": 0.4444
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9232,
+      "depth": 0.3889
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8349,
+      "depth": 0.4444
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9098,
+      "depth": 0.3889
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.7351,
+      "depth": 0.5
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9079,
+      "depth": 0.3889
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8138,
+      "depth": 0.4444
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8061,
+      "depth": 0.4444
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8042,
+      "depth": 0.4444
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8868,
+      "depth": 0.3889
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8752,
+      "depth": 0.3889
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8733,
+      "depth": 0.3889
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9482,
+      "depth": 0.3333
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "object (Q488383)",
+      "coverage": 0.9309,
+      "depth": 0.3333
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "goods (Q28877)",
+      "coverage": 0.7524,
+      "depth": 0.4444
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9232,
+      "depth": 0.3333
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "object (Q488383)",
+      "coverage": 0.9155,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "work (Q386724)",
+      "coverage": 0.9155,
+      "depth": 0.3333
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "design (Q12826253)",
+      "coverage": 0.7409,
+      "depth": 0.4444
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "object (Q488383)",
+      "coverage": 0.9136,
+      "depth": 0.3333
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9117,
+      "depth": 0.3333
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9098,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "work (Q386724)",
+      "coverage": 0.9098,
+      "depth": 0.3333
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "electronic device model (Q62008942)",
+      "coverage": 0.5585,
+      "depth": 0.5556
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8868,
+      "depth": 0.3333
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.5393,
+      "depth": 0.5556
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8714,
+      "depth": 0.3333
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8695,
+      "depth": 0.3333
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9482,
+      "depth": 0.2778
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "work (Q386724)",
+      "coverage": 0.5912,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8464,
+      "depth": 0.3333
+    },
+    {
+      "domain": "computer program (Q40056)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9309,
+      "depth": 0.2778
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.7562,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8426,
+      "depth": 0.3333
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "entity (Q35120)",
+      "coverage": 0.929,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8407,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9232,
+      "depth": 0.2778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "work (Q386724)",
+      "coverage": 0.9175,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9155,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7409,
+      "depth": 0.3889
+    },
+    {
+      "domain": "emulator (Q202871)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.739,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.739,
+      "depth": 0.3889
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.737,
+      "depth": 0.3889
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5605,
+      "depth": 0.5
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5566,
+      "depth": 0.5
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8119,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "group (Q16887380)",
+      "coverage": 0.81,
+      "depth": 0.3333
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "goods (Q28877)",
+      "coverage": 0.547,
+      "depth": 0.5
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8887,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "product (Q2424752)",
+      "coverage": 0.881,
+      "depth": 0.2778
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5931,
+      "depth": 0.4444
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8464,
+      "depth": 0.2778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "goods (Q28877)",
+      "coverage": 0.7582,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "object (Q488383)",
+      "coverage": 0.929,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "goods (Q28877)",
+      "coverage": 0.7543,
+      "depth": 0.3333
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5797,
+      "depth": 0.4444
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9251,
+      "depth": 0.2222
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9251,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.9213,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9213,
+      "depth": 0.2222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.9194,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "design (Q12826253)",
+      "coverage": 0.7447,
+      "depth": 0.3333
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9175,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "design (Q12826253)",
+      "coverage": 0.7428,
+      "depth": 0.3333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7409,
+      "depth": 0.3333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "work (Q386724)",
+      "coverage": 0.9136,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "electronic device model (Q62008942)",
+      "coverage": 0.5624,
+      "depth": 0.4444
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8138,
+      "depth": 0.2778
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.5509,
+      "depth": 0.4444
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.5432,
+      "depth": 0.4444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8887,
+      "depth": 0.2222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8848,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8772,
+      "depth": 0.2222
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "work (Q386724)",
+      "coverage": 0.5182,
+      "depth": 0.4444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9501,
+      "depth": 0.1667
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9463,
+      "depth": 0.1667
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "object (Q488383)",
+      "coverage": 0.5988,
+      "depth": 0.3889
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5988,
+      "depth": 0.3889
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9367,
+      "depth": 0.1667
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.762,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8464,
+      "depth": 0.2222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.7582,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8445,
+      "depth": 0.2222
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9309,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9271,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9251,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9213,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9213,
+      "depth": 0.1667
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.572,
+      "depth": 0.3889
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "type (Q21146257)",
+      "coverage": 0.7428,
+      "depth": 0.2778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7428,
+      "depth": 0.2778
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7409,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.7409,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "type (Q21146257)",
+      "coverage": 0.739,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8138,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8119,
+      "depth": 0.2222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8925,
+      "depth": 0.1667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8887,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "product (Q2424752)",
+      "coverage": 0.8848,
+      "depth": 0.1667
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5221,
+      "depth": 0.3889
+    },
+    {
+      "domain": "open content (Q1293664)",
+      "range": "work (Q386724)",
+      "coverage": 0.5202,
+      "depth": 0.3889
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9501,
+      "depth": 0.1111
+    },
+    {
+      "domain": "video game console emulator (Q1196126)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6027,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8484,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "goods (Q28877)",
+      "coverage": 0.7601,
+      "depth": 0.2222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "object (Q488383)",
+      "coverage": 0.9328,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.929,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9271,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9271,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9251,
+      "depth": 0.1111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "design (Q12826253)",
+      "coverage": 0.7466,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8157,
+      "depth": 0.1667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8906,
+      "depth": 0.1111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8829,
+      "depth": 0.1111
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5317,
+      "depth": 0.3333
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "object (Q488383)",
+      "coverage": 0.5278,
+      "depth": 0.3333
+    },
+    {
+      "domain": "open content (Q1293664)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.524,
+      "depth": 0.3333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.952,
+      "depth": 0.0556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9443,
+      "depth": 0.0556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "goods and services (Q2897903)",
+      "coverage": 0.7639,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9347,
+      "depth": 0.0556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.929,
+      "depth": 0.0556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7447,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8925,
+      "depth": 0.0556
+    },
+    {
+      "domain": "open-source software (Q1130645)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5393,
+      "depth": 0.2778
+    },
+    {
+      "domain": "open content (Q1293664)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5336,
+      "depth": 0.2778
+    },
+    {
+      "domain": "open content (Q1293664)",
+      "range": "object (Q488383)",
+      "coverage": 0.5298,
+      "depth": 0.2778
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "work (Q386724)",
+      "coverage": 0.5221,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9539,
+      "depth": 0.0
+    },
+    {
+      "domain": "open content (Q1293664)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5413,
+      "depth": 0.2222
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5259,
+      "depth": 0.2222
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "product (Q2424752)",
+      "coverage": 0.501,
+      "depth": 0.2222
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5355,
+      "depth": 0.1667
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "object (Q488383)",
+      "coverage": 0.5317,
+      "depth": 0.1667
+    },
+    {
+      "domain": "information (Q11028)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5432,
+      "depth": 0.1111
+    }
+  ]
+}

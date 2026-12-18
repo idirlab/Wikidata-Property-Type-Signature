@@ -1,0 +1,33 @@
+{
+  "pid": "P7561",
+  "property_label": "category for the interior of the item",
+  "tau": 0.5,
+  "n_candidates": 2928,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9157,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9157,
+      "depth": 0.2667
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9301,
+      "depth": 0.2333
+    },
+    {
+      "domain": "church building (Q16970)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6995,
+      "depth": 0.2667
+    }
+  ]
+}

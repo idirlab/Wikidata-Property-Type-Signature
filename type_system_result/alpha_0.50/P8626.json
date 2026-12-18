@@ -1,0 +1,69 @@
+{
+  "pid": "P8626",
+  "property_label": "opening time",
+  "tau": 0.5,
+  "n_candidates": 1145,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "institution (Q178706)",
+    "range": "time interval (Q186081)",
+    "coverage": 0.5639,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "institution (Q178706)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5639,
+      "depth": 0.4375
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.556,
+      "depth": 0.4375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5226,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5049,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "part (Q13196193)",
+      "coverage": 0.501,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time of day (Q1260524)",
+      "coverage": 0.501,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.501,
+      "depth": 0.1875
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "part (Q13196193)",
+      "coverage": 0.5108,
+      "depth": 0.125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5029,
+      "depth": 0.125
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "pid": "P4195",
+  "property_label": "category for employees of the organization",
+  "tau": 0.5,
+  "n_candidates": 2623,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.9794,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9794,
+      "depth": 0.2
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8714,
+      "depth": 0.2333
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7958,
+      "depth": 0.2667
+    },
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7124,
+      "depth": 0.3
+    },
+    {
+      "domain": "academic institution (Q4671277)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5873,
+      "depth": 0.3
+    },
+    {
+      "domain": "research organization (Q136410232)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6527,
+      "depth": 0.2333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6923,
+      "depth": 0.1333
+    },
+    {
+      "domain": "university (Q3918)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.556,
+      "depth": 0.1667
+    }
+  ]
+}

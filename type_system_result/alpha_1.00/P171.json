@@ -1,0 +1,111 @@
+{
+  "pid": "P171",
+  "property_label": "parent taxon",
+  "tau": 0.5,
+  "n_candidates": 25,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.9999,
+    "depth": 0.3247
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9999,
+      "depth": 0.3247
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9999,
+      "depth": 0.289
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9999,
+      "depth": 0.2792
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9999,
+      "depth": 0.2435
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9999,
+      "depth": 0.2175
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9999,
+      "depth": 0.1883
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9999,
+      "depth": 0.1818
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9999,
+      "depth": 0.1721
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9999,
+      "depth": 0.1526
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9999,
+      "depth": 0.1429
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9999,
+      "depth": 0.1364
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9999,
+      "depth": 0.1071
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9999,
+      "depth": 0.0812
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9999,
+      "depth": 0.0455
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9999,
+      "depth": 0.0357
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9999,
+      "depth": 0.0
+    }
+  ]
+}

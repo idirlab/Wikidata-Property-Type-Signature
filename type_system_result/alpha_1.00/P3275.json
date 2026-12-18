@@ -1,0 +1,231 @@
+{
+  "pid": "P3275",
+  "property_label": "storyboard artist",
+  "tau": 0.5,
+  "n_candidates": 2409,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "human (Q5)",
+    "coverage": 0.989,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "human (Q5)",
+      "coverage": 0.989,
+      "depth": 0.4
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "human (Q5)",
+      "coverage": 0.9939,
+      "depth": 0.3667
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "human (Q5)",
+      "coverage": 0.9841,
+      "depth": 0.3667
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "human (Q5)",
+      "coverage": 0.9841,
+      "depth": 0.3667
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "human (Q5)",
+      "coverage": 0.9927,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "human (Q5)",
+      "coverage": 0.989,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "human (Q5)",
+      "coverage": 0.9853,
+      "depth": 0.3333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "human (Q5)",
+      "coverage": 0.9902,
+      "depth": 0.2667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "human (Q5)",
+      "coverage": 0.989,
+      "depth": 0.2667
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "human (Q5)",
+      "coverage": 0.8388,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human (Q5)",
+      "coverage": 0.9939,
+      "depth": 0.2333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "human (Q5)",
+      "coverage": 0.9939,
+      "depth": 0.2333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "human (Q5)",
+      "coverage": 0.989,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human (Q5)",
+      "coverage": 0.9951,
+      "depth": 0.2
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.2
+    },
+    {
+      "domain": "animated film (Q202866)",
+      "range": "human (Q5)",
+      "coverage": 0.7289,
+      "depth": 0.4
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9951,
+      "depth": 0.1667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9939,
+      "depth": 0.1667
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9853,
+      "depth": 0.1667
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9853,
+      "depth": 0.1667
+    },
+    {
+      "domain": "visual artwork (Q4502142)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9939,
+      "depth": 0.1333
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.1333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9866,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9951,
+      "depth": 0.1
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9951,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9951,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9963,
+      "depth": 0.0667
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9915,
+      "depth": 0.0667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.0667
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "entity (Q35120)",
+      "coverage": 0.84,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9963,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9963,
+      "depth": 0.0333
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9951,
+      "depth": 0.0333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9902,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9976,
+      "depth": 0.0
+    },
+    {
+      "domain": "animated film (Q202866)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7302,
+      "depth": 0.2
+    }
+  ]
+}

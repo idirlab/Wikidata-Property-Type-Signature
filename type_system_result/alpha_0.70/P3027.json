@@ -1,0 +1,81 @@
+{
+  "pid": "P3027",
+  "property_label": "open period from",
+  "tau": 0.5,
+  "n_candidates": 1156,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "facility (Q13226383)",
+    "range": "time interval (Q186081)",
+    "coverage": 0.7857,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "facility (Q13226383)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.7857,
+      "depth": 0.5
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7143,
+      "depth": 0.5
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.8571,
+      "depth": 0.3571
+    },
+    {
+      "domain": "subterranea (Q863404)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5,
+      "depth": 0.5714
+    },
+    {
+      "domain": "subterranea (Q863404)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5,
+      "depth": 0.5714
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5714,
+      "depth": 0.5
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5714,
+      "depth": 0.5
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5,
+      "depth": 0.5
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "set (Q36161)",
+      "coverage": 0.5,
+      "depth": 0.5
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5,
+      "depth": 0.3571
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "set (Q36161)",
+      "coverage": 0.5,
+      "depth": 0.3571
+    }
+  ]
+}

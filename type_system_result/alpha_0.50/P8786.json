@@ -1,0 +1,27 @@
+{
+  "pid": "P8786",
+  "property_label": "dedicated heritage entity",
+  "tau": 0.5,
+  "n_candidates": 627,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "museum (Q33506)",
+    "coverage": 0.5122,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "museum (Q33506)",
+      "coverage": 0.5122,
+      "depth": 0.3333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "museum (Q33506)",
+      "coverage": 0.5381,
+      "depth": 0.2667
+    }
+  ]
+}

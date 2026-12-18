@@ -1,0 +1,57 @@
+{
+  "pid": "P9897",
+  "property_label": "App Store age rating",
+  "tau": 0.5,
+  "n_candidates": 399,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "communications media (Q340169)",
+    "range": "Apple App Store rating category (Q110910264)",
+    "coverage": 0.9834,
+    "depth": 0.8056
+  },
+  "skyline": [
+    {
+      "domain": "communications media (Q340169)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.9834,
+      "depth": 0.8056
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.9906,
+      "depth": 0.5833
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.6296,
+      "depth": 0.6389
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.666,
+      "depth": 0.5833
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.5307,
+      "depth": 0.6389
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.6254,
+      "depth": 0.5278
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "Apple App Store rating category (Q110910264)",
+      "coverage": 0.5068,
+      "depth": 0.4722
+    }
+  ]
+}

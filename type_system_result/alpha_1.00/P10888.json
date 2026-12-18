@@ -1,0 +1,903 @@
+{
+  "pid": "P10888",
+  "property_label": "contains the statistical territorial entity",
+  "tau": 0.5,
+  "n_candidates": 3472,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "territory (Q4835091)",
+    "coverage": 0.9398,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9398,
+      "depth": 0.75
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9122,
+      "depth": 0.75
+    },
+    {
+      "domain": "municipality of Catalonia (Q33146843)",
+      "range": "administrative territorial entity of Spain (Q3183364)",
+      "coverage": 0.8301,
+      "depth": 0.8125
+    },
+    {
+      "domain": "municipality of Catalonia (Q33146843)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.8277,
+      "depth": 0.8125
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "administrative territorial entity of Spain (Q3183364)",
+      "coverage": 0.9039,
+      "depth": 0.75
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9024,
+      "depth": 0.75
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.9009,
+      "depth": 0.75
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9001,
+      "depth": 0.75
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9001,
+      "depth": 0.75
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.8994,
+      "depth": 0.75
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.8988,
+      "depth": 0.75
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.898,
+      "depth": 0.75
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "administrative territorial entity of Spain (Q3183364)",
+      "coverage": 0.8971,
+      "depth": 0.75
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.8948,
+      "depth": 0.75
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "region (Q82794)",
+      "coverage": 0.941,
+      "depth": 0.6875
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9395,
+      "depth": 0.6875
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9124,
+      "depth": 0.6875
+    },
+    {
+      "domain": "municipality of Catalonia (Q33146843)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.8301,
+      "depth": 0.75
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "administrative territorial entity of Spain (Q3183364)",
+      "coverage": 0.9045,
+      "depth": 0.6875
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9041,
+      "depth": 0.6875
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9039,
+      "depth": 0.6875
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9022,
+      "depth": 0.6875
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.9016,
+      "depth": 0.6875
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9005,
+      "depth": 0.6875
+    },
+    {
+      "domain": "third-level administrative division (Q13221722)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.8984,
+      "depth": 0.6875
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "administrative territorial entity of Spain (Q3183364)",
+      "coverage": 0.8978,
+      "depth": 0.6875
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "administrative territorial entity of Spain (Q3183364)",
+      "coverage": 0.8975,
+      "depth": 0.6875
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.8973,
+      "depth": 0.6875
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.8971,
+      "depth": 0.6875
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.8954,
+      "depth": 0.6875
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "single entity of population (Q3055118)",
+      "coverage": 0.8952,
+      "depth": 0.6875
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9709,
+      "depth": 0.625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9695,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9654,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9571,
+      "depth": 0.625
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.941,
+      "depth": 0.625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9402,
+      "depth": 0.625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9387,
+      "depth": 0.625
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9383,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9338,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.927,
+      "depth": 0.625
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9268,
+      "depth": 0.625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9234,
+      "depth": 0.625
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9987,
+      "depth": 0.5625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9098,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9086,
+      "depth": 0.625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.9081,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.9073,
+      "depth": 0.625
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9024,
+      "depth": 0.625
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9022,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9003,
+      "depth": 0.625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.8997,
+      "depth": 0.625
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.8992,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.899,
+      "depth": 0.625
+    },
+    {
+      "domain": "third-level administrative division (Q13221722)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.8982,
+      "depth": 0.625
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.8982,
+      "depth": 0.625
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9731,
+      "depth": 0.5625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "region (Q82794)",
+      "coverage": 0.9722,
+      "depth": 0.5625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9707,
+      "depth": 0.5625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "region (Q82794)",
+      "coverage": 0.9707,
+      "depth": 0.5625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9692,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "region (Q82794)",
+      "coverage": 0.9667,
+      "depth": 0.5625
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9663,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9652,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "region (Q82794)",
+      "coverage": 0.9584,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9569,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9408,
+      "depth": 0.5625
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9378,
+      "depth": 0.5625
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9361,
+      "depth": 0.5625
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9336,
+      "depth": 0.5625
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "region (Q82794)",
+      "coverage": 0.9281,
+      "depth": 0.5625
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9279,
+      "depth": 0.5625
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9266,
+      "depth": 0.5625
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9249,
+      "depth": 0.5625
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "region (Q82794)",
+      "coverage": 1.0,
+      "depth": 0.5
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9985,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9213,
+      "depth": 0.5625
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "system (Q58778)",
+      "coverage": 0.9137,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9132,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9109,
+      "depth": 0.5625
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.9084,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9041,
+      "depth": 0.5625
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9024,
+      "depth": 0.5625
+    },
+    {
+      "domain": "LAU 2 (Q11618417)",
+      "range": "system (Q58778)",
+      "coverage": 0.9007,
+      "depth": 0.5625
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9003,
+      "depth": 0.5625
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9001,
+      "depth": 0.5625
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.8992,
+      "depth": 0.5625
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.976,
+      "depth": 0.5
+    },
+    {
+      "domain": "third-level administrative division (Q13221722)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8984,
+      "depth": 0.5625
+    },
+    {
+      "domain": "third-level administrative division (Q13221722)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.8982,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "region (Q82794)",
+      "coverage": 0.9743,
+      "depth": 0.5
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.8973,
+      "depth": 0.5625
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9728,
+      "depth": 0.5
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9722,
+      "depth": 0.5
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9707,
+      "depth": 0.5
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9684,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9667,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9639,
+      "depth": 0.5
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9631,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9584,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9559,
+      "depth": 0.5
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9487,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9438,
+      "depth": 0.5
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "region (Q82794)",
+      "coverage": 0.9291,
+      "depth": 0.5
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9281,
+      "depth": 0.5
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9277,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.926,
+      "depth": 0.5
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9253,
+      "depth": 0.5
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 1.0,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9924,
+      "depth": 0.4375
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "system (Q58778)",
+      "coverage": 0.9041,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of Spain (Q3183364)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9041,
+      "depth": 0.5
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.9011,
+      "depth": 0.5
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "region (Q82794)",
+      "coverage": 0.9773,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.976,
+      "depth": 0.4375
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9758,
+      "depth": 0.4375
+    },
+    {
+      "domain": "third-level administrative division (Q13221722)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8984,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9743,
+      "depth": 0.4375
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "system (Q58778)",
+      "coverage": 0.8973,
+      "depth": 0.5
+    },
+    {
+      "domain": "municipality of Spain (Q2074737)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.8973,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9695,
+      "depth": 0.4375
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.968,
+      "depth": 0.4375
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9641,
+      "depth": 0.4375
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9633,
+      "depth": 0.4375
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9561,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "statistical territorial entity (Q15042037)",
+      "coverage": 0.9438,
+      "depth": 0.4375
+    },
+    {
+      "domain": "statistical territorial entity (Q15042037)",
+      "range": "system (Q58778)",
+      "coverage": 0.9374,
+      "depth": 0.4375
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9291,
+      "depth": 0.4375
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9264,
+      "depth": 0.4375
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "system (Q58778)",
+      "coverage": 0.9262,
+      "depth": 0.4375
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9255,
+      "depth": 0.4375
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "system (Q58778)",
+      "coverage": 0.9226,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9919,
+      "depth": 0.375
+    },
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "system (Q58778)",
+      "coverage": 0.9145,
+      "depth": 0.4375
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "system (Q58778)",
+      "coverage": 0.9014,
+      "depth": 0.4375
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9773,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "region (Q82794)",
+      "coverage": 0.9773,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.9758,
+      "depth": 0.375
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9697,
+      "depth": 0.375
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.969,
+      "depth": 0.375
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "system (Q58778)",
+      "coverage": 0.9499,
+      "depth": 0.375
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "system (Q58778)",
+      "coverage": 0.9272,
+      "depth": 0.375
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9266,
+      "depth": 0.375
+    },
+    {
+      "domain": "government organization (Q2659904)",
+      "range": "system (Q58778)",
+      "coverage": 0.9024,
+      "depth": 0.375
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.9773,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9697,
+      "depth": 0.3125
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9692,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.9692,
+      "depth": 0.25
+    }
+  ]
+}

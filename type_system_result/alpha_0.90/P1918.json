@@ -1,0 +1,33 @@
+{
+  "pid": "P1918",
+  "property_label": "altered regulation leads to",
+  "tau": 0.5,
+  "n_candidates": 540,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "gene (Q7187)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.8667,
+    "depth": 0.6696
+  },
+  "skyline": [
+    {
+      "domain": "gene (Q7187)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8667,
+      "depth": 0.6696
+    },
+    {
+      "domain": "gene (Q7187)",
+      "range": "disease (Q12136)",
+      "coverage": 0.5333,
+      "depth": 0.7321
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.6,
+      "depth": 0.3839
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P3374",
+  "property_label": "endianness",
+  "tau": 0.5,
+  "n_candidates": 711,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "file format (Q235557)",
+    "range": "endianness (Q339338)",
+    "coverage": 0.8584,
+    "depth": 0.5268
+  },
+  "skyline": [
+    {
+      "domain": "file format (Q235557)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.8584,
+      "depth": 0.5268
+    },
+    {
+      "domain": "technical standard (Q317623)",
+      "range": "endianness (Q339338)",
+      "coverage": 0.9204,
+      "depth": 0.4643
+    }
+  ]
+}

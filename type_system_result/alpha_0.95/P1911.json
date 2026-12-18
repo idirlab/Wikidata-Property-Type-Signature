@@ -1,0 +1,33 @@
+{
+  "pid": "P1911",
+  "property_label": "increased expression in",
+  "tau": 0.5,
+  "n_candidates": 306,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "physical object (Q223557)",
+    "range": "class (Q16889133)",
+    "coverage": 0.9799,
+    "depth": 0.2821
+  },
+  "skyline": [
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9799,
+      "depth": 0.2821
+    },
+    {
+      "domain": "protein (Q8054)",
+      "range": "type (Q21146257)",
+      "coverage": 0.5101,
+      "depth": 0.453
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "type (Q21146257)",
+      "coverage": 0.6107,
+      "depth": 0.3376
+    }
+  ]
+}

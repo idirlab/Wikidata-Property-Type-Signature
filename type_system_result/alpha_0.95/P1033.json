@@ -1,0 +1,57 @@
+{
+  "pid": "P1033",
+  "property_label": "GHS signal word",
+  "tau": 0.5,
+  "n_candidates": 140,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "condition (Q813912)",
+    "coverage": 0.6667,
+    "depth": 0.7143
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.7143
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.5
+    },
+    {
+      "domain": "concept (Q151885)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.3571
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "condition (Q813912)",
+      "coverage": 0.6667,
+      "depth": 0.3571
+    }
+  ]
+}

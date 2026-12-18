@@ -1,0 +1,63 @@
+{
+  "pid": "P3648",
+  "property_label": "NatureServe conservation status",
+  "tau": 0.5,
+  "n_candidates": 35,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "conservation status (Q82673)",
+    "coverage": 0.9992,
+    "depth": 0.6
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "conservation status (Q82673)",
+      "coverage": 0.9992,
+      "depth": 0.6
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "conservation status (Q82673)",
+      "coverage": 0.9993,
+      "depth": 0.55
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "NatureServe conservation status (Q2712784)",
+      "coverage": 0.7036,
+      "depth": 0.7
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "conservation status (Q82673)",
+      "coverage": 0.9999,
+      "depth": 0.45
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "NatureServe conservation status (Q2712784)",
+      "coverage": 0.7037,
+      "depth": 0.65
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "conservation status (Q82673)",
+      "coverage": 1.0,
+      "depth": 0.4
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "NatureServe conservation status (Q2712784)",
+      "coverage": 0.7042,
+      "depth": 0.55
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "NatureServe conservation status (Q2712784)",
+      "coverage": 0.7043,
+      "depth": 0.5
+    }
+  ]
+}

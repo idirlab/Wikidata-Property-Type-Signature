@@ -1,0 +1,33 @@
+{
+  "pid": "P4792",
+  "property_label": "impounded by",
+  "tau": 0.5,
+  "n_candidates": 2556,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "lake (Q23397)",
+    "range": "dam (Q12323)",
+    "coverage": 0.9031,
+    "depth": 0.5982
+  },
+  "skyline": [
+    {
+      "domain": "lake (Q23397)",
+      "range": "dam (Q12323)",
+      "coverage": 0.9031,
+      "depth": 0.5982
+    },
+    {
+      "domain": "open water (Q2479431)",
+      "range": "dam (Q12323)",
+      "coverage": 0.977,
+      "depth": 0.5357
+    },
+    {
+      "domain": "reservoir (Q131681)",
+      "range": "dam (Q12323)",
+      "coverage": 0.8055,
+      "depth": 0.6607
+    }
+  ]
+}

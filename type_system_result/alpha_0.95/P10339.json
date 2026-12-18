@@ -1,0 +1,27 @@
+{
+  "pid": "P10339",
+  "property_label": "semantic gender",
+  "tau": 0.5,
+  "n_candidates": 690,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "given name (Q202444)",
+    "range": "sex of humans (Q4369513)",
+    "coverage": 1.0,
+    "depth": 1.0
+  },
+  "skyline": [
+    {
+      "domain": "given name (Q202444)",
+      "range": "sex of humans (Q4369513)",
+      "coverage": 1.0,
+      "depth": 1.0
+    },
+    {
+      "domain": "given name (Q202444)",
+      "range": "gender identity (Q48264)",
+      "coverage": 1.0,
+      "depth": 0.7857
+    }
+  ]
+}

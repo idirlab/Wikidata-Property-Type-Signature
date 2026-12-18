@@ -1,0 +1,975 @@
+{
+  "pid": "P7469",
+  "property_label": "orientation",
+  "tau": 0.5,
+  "n_candidates": 1621,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "material entity (Q53617407)",
+    "range": "partially ordered set (Q474715)",
+    "coverage": 0.8495,
+    "depth": 0.5222
+  },
+  "skyline": [
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8495,
+      "depth": 0.5222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8746,
+      "depth": 0.4889
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8124,
+      "depth": 0.4889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8648,
+      "depth": 0.4222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.9182,
+      "depth": 0.3889
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.7165,
+      "depth": 0.4889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8299,
+      "depth": 0.4222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8135,
+      "depth": 0.4222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.8113,
+      "depth": 0.4222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.6685,
+      "depth": 0.4889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.7219,
+      "depth": 0.4556
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.771,
+      "depth": 0.4111
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "set (Q36161)",
+      "coverage": 0.8561,
+      "depth": 0.3556
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "set (Q36161)",
+      "coverage": 0.9008,
+      "depth": 0.3222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.7961,
+      "depth": 0.3778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.6587,
+      "depth": 0.4333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.6543,
+      "depth": 0.4333
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.6532,
+      "depth": 0.4333
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.7339,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.7317,
+      "depth": 0.3778
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.7241,
+      "depth": 0.3778
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "set (Q36161)",
+      "coverage": 0.819,
+      "depth": 0.3222
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.7186,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.7165,
+      "depth": 0.3778
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.7514,
+      "depth": 0.3444
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "partially ordered set (Q474715)",
+      "coverage": 0.542,
+      "depth": 0.4556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9444,
+      "depth": 0.2222
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.5169,
+      "depth": 0.4667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.7863,
+      "depth": 0.3111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.8397,
+      "depth": 0.2778
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.8713,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.663,
+      "depth": 0.3667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "set (Q36161)",
+      "coverage": 0.8561,
+      "depth": 0.2556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.6358,
+      "depth": 0.3778
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.868,
+      "depth": 0.2444
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.5747,
+      "depth": 0.4111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.5344,
+      "depth": 0.4333
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "set (Q36161)",
+      "coverage": 0.7263,
+      "depth": 0.3222
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "property (Q937228)",
+      "coverage": 0.8604,
+      "depth": 0.2444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "set (Q36161)",
+      "coverage": 0.723,
+      "depth": 0.3222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.5278,
+      "depth": 0.4333
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.759,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9128,
+      "depth": 0.2111
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.5616,
+      "depth": 0.4111
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.735,
+      "depth": 0.3111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.7328,
+      "depth": 0.3111
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.6358,
+      "depth": 0.3667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.9051,
+      "depth": 0.2111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.7274,
+      "depth": 0.3111
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "set (Q36161)",
+      "coverage": 0.7655,
+      "depth": 0.2889
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "set (Q36161)",
+      "coverage": 0.8201,
+      "depth": 0.2556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "set (Q36161)",
+      "coverage": 0.8179,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.6794,
+      "depth": 0.3333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.7841,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.5878,
+      "depth": 0.3778
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.6412,
+      "depth": 0.3444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.699,
+      "depth": 0.3111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.5812,
+      "depth": 0.3778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.542,
+      "depth": 0.4
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.5998,
+      "depth": 0.3667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "set (Q36161)",
+      "coverage": 0.675,
+      "depth": 0.3222
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.5387,
+      "depth": 0.4
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.5747,
+      "depth": 0.3778
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "set (Q36161)",
+      "coverage": 0.7285,
+      "depth": 0.2889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.7459,
+      "depth": 0.2778
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "points of the compass (Q11114344)",
+      "coverage": 0.5245,
+      "depth": 0.4
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.6074,
+      "depth": 0.3444
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.6641,
+      "depth": 0.3111
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8724,
+      "depth": 0.1889
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.5409,
+      "depth": 0.3778
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.831,
+      "depth": 0.2111
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "set (Q36161)",
+      "coverage": 0.5714,
+      "depth": 0.3556
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "property (Q937228)",
+      "coverage": 0.8233,
+      "depth": 0.2111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.59,
+      "depth": 0.3444
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9171,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.5289,
+      "depth": 0.3778
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.7219,
+      "depth": 0.2667
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.5856,
+      "depth": 0.3444
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.7197,
+      "depth": 0.2667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "Euclidean vector (Q44528)",
+      "coverage": 0.5823,
+      "depth": 0.3444
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "geographic direction (Q13179187)",
+      "coverage": 0.5692,
+      "depth": 0.3444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9564,
+      "depth": 0.1111
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.7394,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.9498,
+      "depth": 0.1111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8833,
+      "depth": 0.1444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.8757,
+      "depth": 0.1444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.7743,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.868,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.8277,
+      "depth": 0.1667
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "property (Q937228)",
+      "coverage": 0.8593,
+      "depth": 0.1444
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8779,
+      "depth": 0.1333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "set (Q36161)",
+      "coverage": 0.6041,
+      "depth": 0.2889
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7383,
+      "depth": 0.2111
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8353,
+      "depth": 0.1556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7328,
+      "depth": 0.2111
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "set (Q36161)",
+      "coverage": 0.5376,
+      "depth": 0.3222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9237,
+      "depth": 0.1
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "property (Q937228)",
+      "coverage": 0.7296,
+      "depth": 0.2111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.7263,
+      "depth": 0.2111
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.626,
+      "depth": 0.2667
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.5649,
+      "depth": 0.3
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7775,
+      "depth": 0.1778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8321,
+      "depth": 0.1444
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "set (Q36161)",
+      "coverage": 0.5791,
+      "depth": 0.2889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8299,
+      "depth": 0.1444
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "property (Q937228)",
+      "coverage": 0.7688,
+      "depth": 0.1778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "property (Q937228)",
+      "coverage": 0.8244,
+      "depth": 0.1444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.8212,
+      "depth": 0.1444
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.723,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.7208,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9618,
+      "depth": 0.0556
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6848,
+      "depth": 0.2111
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "set (Q36161)",
+      "coverage": 0.5485,
+      "depth": 0.2889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7383,
+      "depth": 0.1778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "property (Q937228)",
+      "coverage": 0.6783,
+      "depth": 0.2111
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.578,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8877,
+      "depth": 0.0889
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "property (Q937228)",
+      "coverage": 0.7317,
+      "depth": 0.1778
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.6314,
+      "depth": 0.2333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8713,
+      "depth": 0.0889
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8408,
+      "depth": 0.1
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7415,
+      "depth": 0.1556
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5812,
+      "depth": 0.2444
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7361,
+      "depth": 0.1556
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.5976,
+      "depth": 0.2333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "property (Q937228)",
+      "coverage": 0.5736,
+      "depth": 0.2444
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.5311,
+      "depth": 0.2667
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7808,
+      "depth": 0.1222
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8364,
+      "depth": 0.0889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8332,
+      "depth": 0.0889
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "relative direction (Q2151613)",
+      "coverage": 0.5725,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9706,
+      "depth": 0.0
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6881,
+      "depth": 0.1556
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7415,
+      "depth": 0.1222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8942,
+      "depth": 0.0333
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8768,
+      "depth": 0.0333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.614,
+      "depth": 0.1778
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.747,
+      "depth": 0.1
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "property (Q937228)",
+      "coverage": 0.6074,
+      "depth": 0.1778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7415,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5474,
+      "depth": 0.2111
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5834,
+      "depth": 0.1889
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "property (Q937228)",
+      "coverage": 0.5409,
+      "depth": 0.2111
+    },
+    {
+      "domain": "geographic entity (Q27096213)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7863,
+      "depth": 0.0667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8441,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8419,
+      "depth": 0.0333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5889,
+      "depth": 0.1778
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "property (Q937228)",
+      "coverage": 0.5823,
+      "depth": 0.1778
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5583,
+      "depth": 0.1778
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6936,
+      "depth": 0.1
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.747,
+      "depth": 0.0667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "property (Q937228)",
+      "coverage": 0.5507,
+      "depth": 0.1778
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6172,
+      "depth": 0.1222
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5507,
+      "depth": 0.1556
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5889,
+      "depth": 0.1333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5921,
+      "depth": 0.1222
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5605,
+      "depth": 0.1222
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6238,
+      "depth": 0.0667
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5562,
+      "depth": 0.1
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5976,
+      "depth": 0.0667
+    }
+  ]
+}

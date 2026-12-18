@@ -1,0 +1,57 @@
+{
+  "pid": "P9714",
+  "property_label": "taxon range",
+  "tau": 0.5,
+  "n_candidates": 245,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "territory (Q4835091)",
+    "coverage": 0.9162,
+    "depth": 0.4111
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.9162,
+      "depth": 0.4111
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.7919,
+      "depth": 0.4111
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "first-level administrative division (Q10864048)",
+      "coverage": 0.5835,
+      "depth": 0.4667
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.6306,
+      "depth": 0.4111
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "administrative territorial entity of Brazil (Q10374536)",
+      "coverage": 0.5103,
+      "depth": 0.4667
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "system (Q58778)",
+      "coverage": 0.9047,
+      "depth": 0.2444
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "electoral unit (Q192611)",
+      "coverage": 0.5168,
+      "depth": 0.4111
+    }
+  ]
+}

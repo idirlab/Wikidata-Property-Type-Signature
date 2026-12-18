@@ -1,0 +1,39 @@
+{
+  "pid": "P607",
+  "property_label": "participated in conflict",
+  "tau": 0.5,
+  "n_candidates": 2508,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "armed conflict (Q350604)",
+    "coverage": 0.7911,
+    "depth": 0.3875
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "armed conflict (Q350604)",
+      "coverage": 0.7911,
+      "depth": 0.3875
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.7512,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.9135,
+      "depth": 0.1979
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "war (Q198)",
+      "coverage": 0.6565,
+      "depth": 0.3208
+    }
+  ]
+}

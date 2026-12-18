@@ -1,0 +1,27 @@
+{
+  "pid": "P163",
+  "property_label": "flag",
+  "tau": 0.5,
+  "n_candidates": 2606,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "administrative territorial entity (Q56061)",
+    "range": "municipal flag (Q21850100)",
+    "coverage": 0.5024,
+    "depth": 0.5708
+  },
+  "skyline": [
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "municipal flag (Q21850100)",
+      "coverage": 0.5024,
+      "depth": 0.5708
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "flag (Q14660)",
+      "coverage": 0.5863,
+      "depth": 0.4792
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P2505",
+  "property_label": "carries thoroughfare",
+  "tau": 0.5,
+  "n_candidates": 3776,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "bridge (Q12280)",
+    "range": "transport route (Q1297806)",
+    "coverage": 0.6417,
+    "depth": 0.3833
+  },
+  "skyline": [
+    {
+      "domain": "bridge (Q12280)",
+      "range": "transport route (Q1297806)",
+      "coverage": 0.6417,
+      "depth": 0.3833
+    },
+    {
+      "domain": "thoroughfare (Q83620)",
+      "range": "road (Q34442)",
+      "coverage": 0.5152,
+      "depth": 0.3833
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5004,
+      "depth": 0.25
+    }
+  ]
+}

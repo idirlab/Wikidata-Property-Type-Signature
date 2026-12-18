@@ -1,0 +1,33 @@
+{
+  "pid": "P1075",
+  "property_label": "rector",
+  "tau": 0.5,
+  "n_candidates": 1419,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational institution (Q2385804)",
+    "range": "human (Q5)",
+    "coverage": 0.973,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "human (Q5)",
+      "coverage": 0.973,
+      "depth": 0.3667
+    },
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "human (Q5)",
+      "coverage": 0.9123,
+      "depth": 0.4
+    },
+    {
+      "domain": "university (Q3918)",
+      "range": "human (Q5)",
+      "coverage": 0.7835,
+      "depth": 0.2667
+    }
+  ]
+}

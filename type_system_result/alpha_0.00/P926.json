@@ -1,0 +1,27 @@
+{
+  "pid": "P926",
+  "property_label": "postsynaptic connection",
+  "tau": 0.5,
+  "n_candidates": 208,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cell type (Q189118)",
+    "range": "cell type (Q189118)",
+    "coverage": 0.5714,
+    "depth": 0.7292
+  },
+  "skyline": [
+    {
+      "domain": "cell type (Q189118)",
+      "range": "cell type (Q189118)",
+      "coverage": 0.5714,
+      "depth": 0.7292
+    },
+    {
+      "domain": "cell type (Q189118)",
+      "range": "concrete object (Q4406616)",
+      "coverage": 0.5714,
+      "depth": 0.5417
+    }
+  ]
+}

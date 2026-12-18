@@ -1,0 +1,51 @@
+{
+  "pid": "P930",
+  "property_label": "type of electrification",
+  "tau": 0.5,
+  "n_candidates": 734,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "railway line (Q728937)",
+    "range": "railway electrification system (Q388201)",
+    "coverage": 0.546,
+    "depth": 0.6349
+  },
+  "skyline": [
+    {
+      "domain": "railway line (Q728937)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.546,
+      "depth": 0.6349
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5336,
+      "depth": 0.5397
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5472,
+      "depth": 0.4841
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "railway electrification system (Q388201)",
+      "coverage": 0.5658,
+      "depth": 0.4683
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5401,
+      "depth": 0.4841
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "DC railway electrification (Q11581821)",
+      "coverage": 0.5255,
+      "depth": 0.4841
+    }
+  ]
+}

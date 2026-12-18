@@ -1,0 +1,27 @@
+{
+  "pid": "P2597",
+  "property_label": "Gram staining",
+  "tau": 0.5,
+  "n_candidates": 25,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "organisms known by a particular common name (Q55983715)",
+    "coverage": 0.5816,
+    "depth": 0.7
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.5816,
+      "depth": 0.7
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "organisms known by a particular common name (Q55983715)",
+      "coverage": 0.5818,
+      "depth": 0.65
+    }
+  ]
+}

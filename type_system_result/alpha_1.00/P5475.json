@@ -1,0 +1,111 @@
+{
+  "pid": "P5475",
+  "property_label": "CJKV variant character",
+  "tau": 0.5,
+  "n_candidates": 2601,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "Unicode character (Q29654788)",
+    "range": "Unicode character (Q29654788)",
+    "coverage": 0.9996,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "Unicode character (Q29654788)",
+      "coverage": 0.9996,
+      "depth": 0.5556
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "sinogram (Q17300291)",
+      "coverage": 0.9988,
+      "depth": 0.5556
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "Unicode character (Q29654788)",
+      "coverage": 0.9987,
+      "depth": 0.5556
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "sinogram (Q17300291)",
+      "coverage": 0.9987,
+      "depth": 0.5556
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "CJKV character (Q53764732)",
+      "coverage": 0.9998,
+      "depth": 0.5
+    },
+    {
+      "domain": "CJKV character (Q53764732)",
+      "range": "Unicode character (Q29654788)",
+      "coverage": 0.9998,
+      "depth": 0.5
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "CJKV character (Q53764732)",
+      "coverage": 0.9989,
+      "depth": 0.5
+    },
+    {
+      "domain": "CJKV character (Q53764732)",
+      "range": "sinogram (Q17300291)",
+      "coverage": 0.9989,
+      "depth": 0.5
+    },
+    {
+      "domain": "CJKV character (Q53764732)",
+      "range": "CJKV character (Q53764732)",
+      "coverage": 1.0,
+      "depth": 0.4444
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "Unicode character (Q29654788)",
+      "coverage": 0.9996,
+      "depth": 0.3333
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9996,
+      "depth": 0.3333
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "sinogram (Q17300291)",
+      "coverage": 0.9987,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9987,
+      "depth": 0.3333
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "CJKV character (Q53764732)",
+      "coverage": 0.9998,
+      "depth": 0.2778
+    },
+    {
+      "domain": "CJKV character (Q53764732)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9998,
+      "depth": 0.2778
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "part (Q13196193)",
+      "coverage": 0.9996,
+      "depth": 0.1111
+    }
+  ]
+}

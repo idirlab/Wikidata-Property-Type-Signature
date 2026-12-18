@@ -1,0 +1,69 @@
+{
+  "pid": "P17",
+  "property_label": "country",
+  "tau": 0.5,
+  "n_candidates": 1169,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "sovereign state (Q3624078)",
+    "coverage": 0.8768,
+    "depth": 0.3271
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.8768,
+      "depth": 0.3271
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.9075,
+      "depth": 0.2646
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.6612,
+      "depth": 0.3271
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.7921,
+      "depth": 0.2646
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.5923,
+      "depth": 0.3271
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.6345,
+      "depth": 0.2958
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.6803,
+      "depth": 0.2646
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "state (Q7275)",
+      "coverage": 0.5056,
+      "depth": 0.2938
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "country (Q6256)",
+      "coverage": 0.5053,
+      "depth": 0.2938
+    }
+  ]
+}

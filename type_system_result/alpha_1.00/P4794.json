@@ -1,0 +1,2085 @@
+{
+  "pid": "P4794",
+  "property_label": "season starts",
+  "tau": 0.5,
+  "n_candidates": 5330,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human activity (Q61788060)",
+    "range": "economic activity (Q8187769)",
+    "coverage": 0.9883,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9883,
+      "depth": 0.5625
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9859,
+      "depth": 0.5625
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9849,
+      "depth": 0.5625
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9893,
+      "depth": 0.5125
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9879,
+      "depth": 0.5125
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9869,
+      "depth": 0.5125
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.984,
+      "depth": 0.5125
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9082,
+      "depth": 0.5625
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "set (Q36161)",
+      "coverage": 0.9913,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "set (Q36161)",
+      "coverage": 0.9888,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "set (Q36161)",
+      "coverage": 0.9874,
+      "depth": 0.5
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9431,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9422,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9407,
+      "depth": 0.5
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9407,
+      "depth": 0.5
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9402,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9397,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9393,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9388,
+      "depth": 0.5
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9383,
+      "depth": 0.5
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9883,
+      "depth": 0.4625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9883,
+      "depth": 0.4625
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "set (Q36161)",
+      "coverage": 0.9922,
+      "depth": 0.45
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "set (Q36161)",
+      "coverage": 0.9917,
+      "depth": 0.45
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "set (Q36161)",
+      "coverage": 0.9908,
+      "depth": 0.45
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "set (Q36161)",
+      "coverage": 0.9898,
+      "depth": 0.45
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "set (Q36161)",
+      "coverage": 0.9864,
+      "depth": 0.45
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "set (Q36161)",
+      "coverage": 0.9106,
+      "depth": 0.5
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9913,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9888,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9888,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9883,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9874,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9864,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9859,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9854,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9849,
+      "depth": 0.4375
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9441,
+      "depth": 0.45
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9436,
+      "depth": 0.45
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9431,
+      "depth": 0.45
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9422,
+      "depth": 0.45
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9417,
+      "depth": 0.45
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9412,
+      "depth": 0.45
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9412,
+      "depth": 0.45
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9407,
+      "depth": 0.45
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9407,
+      "depth": 0.45
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9913,
+      "depth": 0.4125
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9402,
+      "depth": 0.45
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9397,
+      "depth": 0.45
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9397,
+      "depth": 0.45
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9903,
+      "depth": 0.4125
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9393,
+      "depth": 0.45
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9893,
+      "depth": 0.4125
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9378,
+      "depth": 0.45
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9373,
+      "depth": 0.45
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9874,
+      "depth": 0.4125
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8678,
+      "depth": 0.5
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.8659,
+      "depth": 0.5
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.8654,
+      "depth": 0.5
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "set (Q36161)",
+      "coverage": 0.9927,
+      "depth": 0.4
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "set (Q36161)",
+      "coverage": 0.9913,
+      "depth": 0.4
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "set (Q36161)",
+      "coverage": 0.9913,
+      "depth": 0.4
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9397,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9388,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9378,
+      "depth": 0.4375
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "set (Q36161)",
+      "coverage": 0.9869,
+      "depth": 0.4
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9922,
+      "depth": 0.3875
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9917,
+      "depth": 0.3875
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9908,
+      "depth": 0.3875
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9898,
+      "depth": 0.3875
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9898,
+      "depth": 0.3875
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9893,
+      "depth": 0.3875
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9893,
+      "depth": 0.3875
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9888,
+      "depth": 0.3875
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9883,
+      "depth": 0.3875
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9879,
+      "depth": 0.3875
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9874,
+      "depth": 0.3875
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9869,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9864,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9845,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.984,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9106,
+      "depth": 0.4375
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9086,
+      "depth": 0.4375
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9082,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9888,
+      "depth": 0.375
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9864,
+      "depth": 0.375
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9854,
+      "depth": 0.375
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7264,
+      "depth": 0.5625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9456,
+      "depth": 0.4
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9436,
+      "depth": 0.4
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9431,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9431,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9427,
+      "depth": 0.4
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9932,
+      "depth": 0.3625
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9412,
+      "depth": 0.4
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9407,
+      "depth": 0.4
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9407,
+      "depth": 0.4
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9402,
+      "depth": 0.4
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9402,
+      "depth": 0.4
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9903,
+      "depth": 0.3625
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9888,
+      "depth": 0.3625
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "set (Q36161)",
+      "coverage": 0.9947,
+      "depth": 0.35
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "set (Q36161)",
+      "coverage": 0.9937,
+      "depth": 0.35
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "set (Q36161)",
+      "coverage": 0.9927,
+      "depth": 0.35
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "set (Q36161)",
+      "coverage": 0.9927,
+      "depth": 0.35
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9407,
+      "depth": 0.3875
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "set (Q36161)",
+      "coverage": 0.9908,
+      "depth": 0.35
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9397,
+      "depth": 0.3875
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9388,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9368,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.8649,
+      "depth": 0.4375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9927,
+      "depth": 0.3375
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9913,
+      "depth": 0.3375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9913,
+      "depth": 0.3375
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "month (Q5151)",
+      "coverage": 0.9402,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9903,
+      "depth": 0.3375
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "month (Q5151)",
+      "coverage": 0.9393,
+      "depth": 0.375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9898,
+      "depth": 0.3375
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "month (Q5151)",
+      "coverage": 0.9383,
+      "depth": 0.375
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9888,
+      "depth": 0.3375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9888,
+      "depth": 0.3375
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9883,
+      "depth": 0.3375
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9883,
+      "depth": 0.3375
+    },
+    {
+      "domain": "competition (Q841654)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9869,
+      "depth": 0.3375
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9898,
+      "depth": 0.325
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9893,
+      "depth": 0.325
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9883,
+      "depth": 0.325
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9874,
+      "depth": 0.325
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7328,
+      "depth": 0.5125
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9845,
+      "depth": 0.325
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7293,
+      "depth": 0.5125
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9466,
+      "depth": 0.35
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9461,
+      "depth": 0.35
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9451,
+      "depth": 0.35
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9446,
+      "depth": 0.35
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9441,
+      "depth": 0.35
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9436,
+      "depth": 0.35
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9436,
+      "depth": 0.35
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9431,
+      "depth": 0.35
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9431,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.9937,
+      "depth": 0.3125
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9427,
+      "depth": 0.35
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9086,
+      "depth": 0.375
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9422,
+      "depth": 0.35
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9422,
+      "depth": 0.35
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9417,
+      "depth": 0.35
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9407,
+      "depth": 0.35
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9402,
+      "depth": 0.35
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9888,
+      "depth": 0.3125
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "object (Q488383)",
+      "coverage": 0.9883,
+      "depth": 0.3125
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9864,
+      "depth": 0.3125
+    },
+    {
+      "domain": "competition (Q476300)",
+      "range": "object (Q488383)",
+      "coverage": 0.9859,
+      "depth": 0.3125
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9854,
+      "depth": 0.3125
+    },
+    {
+      "domain": "competition (Q23807345)",
+      "range": "object (Q488383)",
+      "coverage": 0.9849,
+      "depth": 0.3125
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "set (Q36161)",
+      "coverage": 0.7269,
+      "depth": 0.5
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.9976,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.9937,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "set (Q36161)",
+      "coverage": 0.9932,
+      "depth": 0.3
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9397,
+      "depth": 0.3375
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9397,
+      "depth": 0.3375
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9947,
+      "depth": 0.2875
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9937,
+      "depth": 0.2875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9927,
+      "depth": 0.2875
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9927,
+      "depth": 0.2875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9922,
+      "depth": 0.2875
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "month (Q5151)",
+      "coverage": 0.9412,
+      "depth": 0.325
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9917,
+      "depth": 0.2875
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9913,
+      "depth": 0.2875
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "month (Q5151)",
+      "coverage": 0.9402,
+      "depth": 0.325
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9908,
+      "depth": 0.2875
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9908,
+      "depth": 0.2875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9903,
+      "depth": 0.2875
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9903,
+      "depth": 0.2875
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "month (Q5151)",
+      "coverage": 0.9393,
+      "depth": 0.325
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9898,
+      "depth": 0.2875
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9898,
+      "depth": 0.2875
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9883,
+      "depth": 0.2875
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "month (Q5151)",
+      "coverage": 0.9373,
+      "depth": 0.325
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9879,
+      "depth": 0.2875
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "month (Q5151)",
+      "coverage": 0.8654,
+      "depth": 0.375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7391,
+      "depth": 0.4625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9903,
+      "depth": 0.275
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9888,
+      "depth": 0.275
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9888,
+      "depth": 0.275
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.6842,
+      "depth": 0.5
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.6837,
+      "depth": 0.5
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9495,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.947,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9466,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9461,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9456,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9436,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9431,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9431,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.9427,
+      "depth": 0.3
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9898,
+      "depth": 0.2625
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9893,
+      "depth": 0.2625
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "object (Q488383)",
+      "coverage": 0.9893,
+      "depth": 0.2625
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9883,
+      "depth": 0.2625
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "object (Q488383)",
+      "coverage": 0.9879,
+      "depth": 0.2625
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "set (Q36161)",
+      "coverage": 0.7337,
+      "depth": 0.45
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9874,
+      "depth": 0.2625
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.9869,
+      "depth": 0.2625
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9845,
+      "depth": 0.2625
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "set (Q36161)",
+      "coverage": 0.7303,
+      "depth": 0.45
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "object (Q488383)",
+      "coverage": 0.984,
+      "depth": 0.2625
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "set (Q36161)",
+      "coverage": 0.7298,
+      "depth": 0.45
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9981,
+      "depth": 0.25
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9427,
+      "depth": 0.2875
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9086,
+      "depth": 0.3125
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9422,
+      "depth": 0.2875
+    },
+    {
+      "domain": "sporting event (Q16510064)",
+      "range": "object (Q488383)",
+      "coverage": 0.9082,
+      "depth": 0.3125
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9412,
+      "depth": 0.2875
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9393,
+      "depth": 0.2875
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7269,
+      "depth": 0.4375
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7269,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9976,
+      "depth": 0.2375
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.7264,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9951,
+      "depth": 0.2375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9947,
+      "depth": 0.2375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9937,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9932,
+      "depth": 0.2375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9913,
+      "depth": 0.2375
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "month (Q5151)",
+      "coverage": 0.9402,
+      "depth": 0.275
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "month (Q5151)",
+      "coverage": 0.9402,
+      "depth": 0.275
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9908,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9908,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9903,
+      "depth": 0.2375
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.6905,
+      "depth": 0.45
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.69,
+      "depth": 0.45
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9922,
+      "depth": 0.225
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.6871,
+      "depth": 0.45
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9913,
+      "depth": 0.225
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.6866,
+      "depth": 0.45
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.6866,
+      "depth": 0.45
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.6861,
+      "depth": 0.45
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9903,
+      "depth": 0.225
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9903,
+      "depth": 0.225
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9883,
+      "depth": 0.225
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7308,
+      "depth": 0.4125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.95,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.9475,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.947,
+      "depth": 0.25
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "set (Q36161)",
+      "coverage": 0.74,
+      "depth": 0.4
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9903,
+      "depth": 0.2125
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9888,
+      "depth": 0.2125
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9888,
+      "depth": 0.2125
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "object (Q488383)",
+      "coverage": 0.9883,
+      "depth": 0.2125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9883,
+      "depth": 0.2125
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6832,
+      "depth": 0.4375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9436,
+      "depth": 0.2375
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9422,
+      "depth": 0.2375
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9397,
+      "depth": 0.2375
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7337,
+      "depth": 0.3875
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7337,
+      "depth": 0.3875
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.7332,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7303,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7303,
+      "depth": 0.3875
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.7298,
+      "depth": 0.3875
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7298,
+      "depth": 0.3875
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7298,
+      "depth": 0.3875
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.7293,
+      "depth": 0.3875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9981,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "relation (Q930933)",
+      "coverage": 0.9956,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.9951,
+      "depth": 0.1875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "month (Q5151)",
+      "coverage": 0.9431,
+      "depth": 0.225
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "month (Q5151)",
+      "coverage": 0.9427,
+      "depth": 0.225
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "month (Q5151)",
+      "coverage": 0.9417,
+      "depth": 0.225
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "month (Q5151)",
+      "coverage": 0.9397,
+      "depth": 0.225
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.6953,
+      "depth": 0.4
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.6948,
+      "depth": 0.4
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7269,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9951,
+      "depth": 0.175
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "economic activity (Q8187769)",
+      "coverage": 0.7396,
+      "depth": 0.3625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9913,
+      "depth": 0.175
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9908,
+      "depth": 0.175
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.689,
+      "depth": 0.3875
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9922,
+      "depth": 0.1625
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9913,
+      "depth": 0.1625
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "object (Q488383)",
+      "coverage": 0.9913,
+      "depth": 0.1625
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9903,
+      "depth": 0.1625
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.1625
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9903,
+      "depth": 0.1625
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6856,
+      "depth": 0.3875
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9893,
+      "depth": 0.1625
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9883,
+      "depth": 0.1625
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.9874,
+      "depth": 0.1625
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "set (Q36161)",
+      "coverage": 0.7313,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.9441,
+      "depth": 0.1875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.74,
+      "depth": 0.3375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "relation (Q930933)",
+      "coverage": 0.74,
+      "depth": 0.3375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.7396,
+      "depth": 0.3375
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "month (Q5151)",
+      "coverage": 0.6837,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "month (Q5151)",
+      "coverage": 0.9441,
+      "depth": 0.175
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "month (Q5151)",
+      "coverage": 0.9427,
+      "depth": 0.175
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "month (Q5151)",
+      "coverage": 0.9402,
+      "depth": 0.175
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7337,
+      "depth": 0.325
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7303,
+      "depth": 0.325
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7298,
+      "depth": 0.325
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.9956,
+      "depth": 0.125
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.688,
+      "depth": 0.35
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.6876,
+      "depth": 0.35
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6939,
+      "depth": 0.3375
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7269,
+      "depth": 0.3125
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "object (Q488383)",
+      "coverage": 0.7264,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9951,
+      "depth": 0.1125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "set (Q36161)",
+      "coverage": 0.741,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.9932,
+      "depth": 0.1125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9913,
+      "depth": 0.1125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9908,
+      "depth": 0.1125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9903,
+      "depth": 0.1125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.9888,
+      "depth": 0.1125
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "month (Q5151)",
+      "coverage": 0.6895,
+      "depth": 0.325
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "month (Q5151)",
+      "coverage": 0.6861,
+      "depth": 0.325
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.7313,
+      "depth": 0.2875
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7313,
+      "depth": 0.2875
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.7308,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "month (Q5151)",
+      "coverage": 0.9446,
+      "depth": 0.125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.74,
+      "depth": 0.275
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.6963,
+      "depth": 0.3
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "time interval with respect to recurring time interval (Q138341612)",
+      "coverage": 0.6958,
+      "depth": 0.3
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "recurring time interval (Q138341156)",
+      "coverage": 0.6953,
+      "depth": 0.3
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7337,
+      "depth": 0.2625
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "object (Q488383)",
+      "coverage": 0.7328,
+      "depth": 0.2625
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7303,
+      "depth": 0.2625
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7298,
+      "depth": 0.2625
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "object (Q488383)",
+      "coverage": 0.7293,
+      "depth": 0.2625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9956,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9937,
+      "depth": 0.0625
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6871,
+      "depth": 0.2875
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "month (Q5151)",
+      "coverage": 0.6944,
+      "depth": 0.275
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.741,
+      "depth": 0.2375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7405,
+      "depth": 0.2375
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "recurring entity (Q28314507)",
+      "coverage": 0.74,
+      "depth": 0.2375
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7313,
+      "depth": 0.225
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.74,
+      "depth": 0.2125
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "object (Q488383)",
+      "coverage": 0.7391,
+      "depth": 0.2125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "calendar month (Q47018901)",
+      "coverage": 0.6944,
+      "depth": 0.2375
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "month (Q5151)",
+      "coverage": 0.6876,
+      "depth": 0.225
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7405,
+      "depth": 0.175
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7313,
+      "depth": 0.1625
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "object (Q488383)",
+      "coverage": 0.7308,
+      "depth": 0.1625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "month (Q5151)",
+      "coverage": 0.6948,
+      "depth": 0.175
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7405,
+      "depth": 0.1125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.7396,
+      "depth": 0.1125
+    }
+  ]
+}

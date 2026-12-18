@@ -1,0 +1,51 @@
+{
+  "pid": "P5588",
+  "property_label": "invasive to",
+  "tau": 0.5,
+  "n_candidates": 255,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.9033,
+    "depth": 0.6375
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9033,
+      "depth": 0.6375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "subject of international law (Q1896989)",
+      "coverage": 0.875,
+      "depth": 0.6375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9589,
+      "depth": 0.575
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.7723,
+      "depth": 0.6375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.9658,
+      "depth": 0.5125
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "state (Q7275)",
+      "coverage": 0.8193,
+      "depth": 0.575
+    }
+  ]
+}

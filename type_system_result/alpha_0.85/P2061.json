@@ -1,0 +1,33 @@
+{
+  "pid": "P2061",
+  "property_label": "aspect ratio (W:H)",
+  "tau": 0.5,
+  "n_candidates": 1440,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "audiovisual work (Q2431196)",
+    "range": "width to height aspect ratio (Q20970434)",
+    "coverage": 0.9233,
+    "depth": 0.6071
+  },
+  "skyline": [
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "width to height aspect ratio (Q20970434)",
+      "coverage": 0.9233,
+      "depth": 0.6071
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "width to height aspect ratio (Q20970434)",
+      "coverage": 0.9168,
+      "depth": 0.6071
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "width to height aspect ratio (Q20970434)",
+      "coverage": 0.7316,
+      "depth": 0.6071
+    }
+  ]
+}

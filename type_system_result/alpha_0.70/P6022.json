@@ -1,0 +1,63 @@
+{
+  "pid": "P6022",
+  "property_label": "expression, gesture or body pose",
+  "tau": 0.5,
+  "n_candidates": 61,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "character (Q95074)",
+    "range": "human activity (Q61788060)",
+    "coverage": 0.5385,
+    "depth": 0.4792
+  },
+  "skyline": [
+    {
+      "domain": "character (Q95074)",
+      "range": "human activity (Q61788060)",
+      "coverage": 0.5385,
+      "depth": 0.4792
+    },
+    {
+      "domain": "character (Q95074)",
+      "range": "property (Q937228)",
+      "coverage": 0.5385,
+      "depth": 0.2917
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "action (Q4026292)",
+      "coverage": 0.5385,
+      "depth": 0.25
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5385,
+      "depth": 0.2431
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5385,
+      "depth": 0.2431
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "change (Q1150070)",
+      "coverage": 0.5385,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.5385,
+      "depth": 0.1806
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.5385,
+      "depth": 0.1806
+    }
+  ]
+}

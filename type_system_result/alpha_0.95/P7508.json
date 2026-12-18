@@ -1,0 +1,39 @@
+{
+  "pid": "P7508",
+  "property_label": "election called by",
+  "tau": 0.5,
+  "n_candidates": 882,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legislative election (Q2618461)",
+    "range": "continuant (Q103940464)",
+    "coverage": 0.9375,
+    "depth": 0.4952
+  },
+  "skyline": [
+    {
+      "domain": "legislative election (Q2618461)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9375,
+      "depth": 0.4952
+    },
+    {
+      "domain": "legislative election (Q2618461)",
+      "range": "position (Q4164871)",
+      "coverage": 0.6458,
+      "depth": 0.6619
+    },
+    {
+      "domain": "public election (Q40231)",
+      "range": "continuant (Q103940464)",
+      "coverage": 1.0,
+      "depth": 0.3524
+    },
+    {
+      "domain": "elections in the autonomous communities of Spain (Q56316064)",
+      "range": "public office (Q294414)",
+      "coverage": 0.5,
+      "depth": 0.6952
+    }
+  ]
+}

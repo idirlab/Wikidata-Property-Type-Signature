@@ -1,0 +1,33 @@
+{
+  "pid": "P9887",
+  "property_label": "Candombl\\u00E9 nation",
+  "tau": 0.5,
+  "n_candidates": 732,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "Candombl\\u00E9 nation (Q10335893)",
+    "coverage": 1.0,
+    "depth": 0.6667
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "Candombl\\u00E9 nation (Q10335893)",
+      "coverage": 1.0,
+      "depth": 0.6667
+    },
+    {
+      "domain": "Candombl\\u00E9 terreiro (Q3208559)",
+      "range": "Candombl\\u00E9 nation (Q10335893)",
+      "coverage": 0.9994,
+      "depth": 0.6667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "Candombl\\u00E9 nation (Q10335893)",
+      "coverage": 1.0,
+      "depth": 0.6
+    }
+  ]
+}

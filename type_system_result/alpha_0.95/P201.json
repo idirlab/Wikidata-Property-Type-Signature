@@ -1,0 +1,33 @@
+{
+  "pid": "P201",
+  "property_label": "outflows",
+  "tau": 0.5,
+  "n_candidates": 1599,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "lake (Q23397)",
+    "range": "watercourse (Q355304)",
+    "coverage": 0.8857,
+    "depth": 0.4583
+  },
+  "skyline": [
+    {
+      "domain": "lake (Q23397)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.8857,
+      "depth": 0.4583
+    },
+    {
+      "domain": "still waters (Q337567)",
+      "range": "watercourse (Q355304)",
+      "coverage": 0.9497,
+      "depth": 0.4167
+    },
+    {
+      "domain": "lake (Q23397)",
+      "range": "river (Q4022)",
+      "coverage": 0.5896,
+      "depth": 0.5208
+    }
+  ]
+}

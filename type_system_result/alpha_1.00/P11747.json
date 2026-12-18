@@ -1,0 +1,39 @@
+{
+  "pid": "P11747",
+  "property_label": "holds diplomatic passport of",
+  "tau": 0.5,
+  "n_candidates": 2310,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "Commonwealth realm (Q202686)",
+    "coverage": 0.9753,
+    "depth": 0.7
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "Commonwealth realm (Q202686)",
+      "coverage": 0.9753,
+      "depth": 0.7
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 1.0,
+      "depth": 0.6375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "archipelagic state (Q11815167)",
+      "coverage": 0.9753,
+      "depth": 0.575
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "monarchy of Antigua and Barbuda (Q3244203)",
+      "coverage": 0.7243,
+      "depth": 0.2625
+    }
+  ]
+}

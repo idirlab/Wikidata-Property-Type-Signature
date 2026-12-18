@@ -1,0 +1,45 @@
+{
+  "pid": "P11220",
+  "property_label": "fruit color",
+  "tau": 0.5,
+  "n_candidates": 336,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "color (Q1075)",
+    "coverage": 0.8271,
+    "depth": 0.4857
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "color (Q1075)",
+      "coverage": 0.8271,
+      "depth": 0.4857
+    },
+    {
+      "domain": "fruit cultivar (Q133297767)",
+      "range": "color (Q1075)",
+      "coverage": 0.5768,
+      "depth": 0.5357
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9408,
+      "depth": 0.2714
+    },
+    {
+      "domain": "fruit cultivar (Q133297767)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6906,
+      "depth": 0.3214
+    },
+    {
+      "domain": "grape variety (Q958314)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5381,
+      "depth": 0.2214
+    }
+  ]
+}

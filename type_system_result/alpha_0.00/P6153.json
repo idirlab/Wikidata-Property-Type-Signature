@@ -1,0 +1,39 @@
+{
+  "pid": "P6153",
+  "property_label": "research site",
+  "tau": 0.5,
+  "n_candidates": 2279,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "clinical trial (Q30612)",
+    "range": "institution (Q178706)",
+    "coverage": 0.8123,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "institution (Q178706)",
+      "coverage": 0.8123,
+      "depth": 0.3333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "educational organization (Q5341295)",
+      "coverage": 0.537,
+      "depth": 0.3333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.5025,
+      "depth": 0.3333
+    },
+    {
+      "domain": "clinical trial (Q30612)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6423,
+      "depth": 0.2333
+    }
+  ]
+}

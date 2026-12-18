@@ -1,0 +1,399 @@
+{
+  "pid": "P10241",
+  "property_label": "individual of taxon",
+  "tau": 0.5,
+  "n_candidates": 165,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "tree (Q10884)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.8302,
+    "depth": 0.3726
+  },
+  "skyline": [
+    {
+      "domain": "tree (Q10884)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8302,
+      "depth": 0.3726
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9092,
+      "depth": 0.3101
+    },
+    {
+      "domain": "individual organism (Q10855152)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9085,
+      "depth": 0.3101
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9797,
+      "depth": 0.2788
+    },
+    {
+      "domain": "tree (Q10884)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8304,
+      "depth": 0.3341
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9271,
+      "depth": 0.2788
+    },
+    {
+      "domain": "plant (Q756)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8304,
+      "depth": 0.3101
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9094,
+      "depth": 0.2788
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.98,
+      "depth": 0.2476
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9796,
+      "depth": 0.2476
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9112,
+      "depth": 0.2716
+    },
+    {
+      "domain": "individual organism (Q10855152)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9104,
+      "depth": 0.2716
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.982,
+      "depth": 0.2404
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9277,
+      "depth": 0.2476
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9293,
+      "depth": 0.2404
+    },
+    {
+      "domain": "point of interest (Q960648)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8261,
+      "depth": 0.2788
+    },
+    {
+      "domain": "remarkable tree (Q811534)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.826,
+      "depth": 0.2788
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9797,
+      "depth": 0.2163
+    },
+    {
+      "domain": "plant (Q756)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8307,
+      "depth": 0.2716
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9114,
+      "depth": 0.2404
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9823,
+      "depth": 0.2091
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9819,
+      "depth": 0.2091
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8428,
+      "depth": 0.2476
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8324,
+      "depth": 0.2476
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9299,
+      "depth": 0.2091
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9812,
+      "depth": 0.1851
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9801,
+      "depth": 0.1851
+    },
+    {
+      "domain": "point of interest (Q960648)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8264,
+      "depth": 0.2404
+    },
+    {
+      "domain": "remarkable tree (Q811534)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8263,
+      "depth": 0.2404
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.982,
+      "depth": 0.1779
+    },
+    {
+      "domain": "tree (Q10884)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8305,
+      "depth": 0.2188
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.843,
+      "depth": 0.2091
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9906,
+      "depth": 0.1538
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8326,
+      "depth": 0.2091
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9835,
+      "depth": 0.1466
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9824,
+      "depth": 0.1466
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.8458,
+      "depth": 0.1851
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9824,
+      "depth": 0.1322
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9114,
+      "depth": 0.1562
+    },
+    {
+      "domain": "individual organism (Q10855152)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9106,
+      "depth": 0.1562
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9823,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9933,
+      "depth": 0.1154
+    },
+    {
+      "domain": "organism (Q7239)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9296,
+      "depth": 0.125
+    },
+    {
+      "domain": "plant (Q756)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8308,
+      "depth": 0.1562
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9116,
+      "depth": 0.125
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.8462,
+      "depth": 0.1466
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9827,
+      "depth": 0.0938
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9822,
+      "depth": 0.0938
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8431,
+      "depth": 0.1322
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8327,
+      "depth": 0.1322
+    },
+    {
+      "domain": "physical anatomical entity (Q66394244)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9303,
+      "depth": 0.0938
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9836,
+      "depth": 0.0697
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9825,
+      "depth": 0.0697
+    },
+    {
+      "domain": "point of interest (Q960648)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8265,
+      "depth": 0.125
+    },
+    {
+      "domain": "remarkable tree (Q811534)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8264,
+      "depth": 0.125
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9823,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9936,
+      "depth": 0.0385
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8433,
+      "depth": 0.0938
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8328,
+      "depth": 0.0938
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9841,
+      "depth": 0.0312
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.983,
+      "depth": 0.0312
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8463,
+      "depth": 0.0697
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9982,
+      "depth": 0.0
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8464,
+      "depth": 0.0312
+    }
+  ]
+}

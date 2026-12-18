@@ -1,0 +1,621 @@
+{
+  "pid": "P4195",
+  "property_label": "category for employees of the organization",
+  "tau": 0.5,
+  "n_candidates": 2623,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "independent continuant (Q53617489)",
+    "coverage": 0.9823,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9823,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9808,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9808,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "work (Q386724)",
+      "coverage": 0.9799,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9796,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9828,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9801,
+      "depth": 0.2333
+    },
+    {
+      "domain": "provider (Q13420330)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8002,
+      "depth": 0.3
+    },
+    {
+      "domain": "provider (Q13420330)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9945,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "group (Q16887380)",
+      "coverage": 0.993,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9928,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "work (Q386724)",
+      "coverage": 0.9918,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9915,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.9823,
+      "depth": 0.2
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9823,
+      "depth": 0.2
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9796,
+      "depth": 0.2
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9794,
+      "depth": 0.2
+    },
+    {
+      "domain": "economic agent (Q1415187)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8005,
+      "depth": 0.2667
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8716,
+      "depth": 0.2333
+    },
+    {
+      "domain": "economic agent (Q1415187)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8002,
+      "depth": 0.2667
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8714,
+      "depth": 0.2333
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.796,
+      "depth": 0.2667
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7958,
+      "depth": 0.2667
+    },
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7124,
+      "depth": 0.3
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.995,
+      "depth": 0.1667
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.992,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9876,
+      "depth": 0.1667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9873,
+      "depth": 0.1667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9801,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9801,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9799,
+      "depth": 0.1667
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8313,
+      "depth": 0.2333
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8311,
+      "depth": 0.2333
+    },
+    {
+      "domain": "provider (Q13420330)",
+      "range": "object (Q488383)",
+      "coverage": 0.8002,
+      "depth": 0.2333
+    },
+    {
+      "domain": "provider (Q13420330)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8002,
+      "depth": 0.2333
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8537,
+      "depth": 0.2
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8535,
+      "depth": 0.2
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8532,
+      "depth": 0.2
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9953,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.9945,
+      "depth": 0.1333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9945,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9938,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9935,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "work (Q386724)",
+      "coverage": 0.9925,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9923,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.992,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group (Q16887380)",
+      "coverage": 0.9918,
+      "depth": 0.1333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9915,
+      "depth": 0.1333
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9881,
+      "depth": 0.1333
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9806,
+      "depth": 0.1333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.9796,
+      "depth": 0.1333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9796,
+      "depth": 0.1333
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8326,
+      "depth": 0.2
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8323,
+      "depth": 0.2
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8318,
+      "depth": 0.2
+    },
+    {
+      "domain": "academic institution (Q4671277)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5873,
+      "depth": 0.3
+    },
+    {
+      "domain": "economic agent (Q1415187)",
+      "range": "object (Q488383)",
+      "coverage": 0.8005,
+      "depth": 0.2
+    },
+    {
+      "domain": "economic agent (Q1415187)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8005,
+      "depth": 0.2
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "object (Q488383)",
+      "coverage": 0.8716,
+      "depth": 0.1667
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8716,
+      "depth": 0.1667
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "object (Q488383)",
+      "coverage": 0.796,
+      "depth": 0.2
+    },
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.796,
+      "depth": 0.2
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.8565,
+      "depth": 0.1667
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.8562,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8542,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9958,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9955,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group (Q16887380)",
+      "coverage": 0.994,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9938,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "work (Q386724)",
+      "coverage": 0.9928,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.9928,
+      "depth": 0.1
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9928,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.9925,
+      "depth": 0.1
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "object (Q488383)",
+      "coverage": 0.9876,
+      "depth": 0.1
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9876,
+      "depth": 0.1
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "object (Q488383)",
+      "coverage": 0.9801,
+      "depth": 0.1
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9801,
+      "depth": 0.1
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8331,
+      "depth": 0.1667
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "object (Q488383)",
+      "coverage": 0.8313,
+      "depth": 0.1667
+    },
+    {
+      "domain": "institution (Q178706)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8313,
+      "depth": 0.1667
+    },
+    {
+      "domain": "academic organisation (Q133873821)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5876,
+      "depth": 0.2667
+    },
+    {
+      "domain": "research institution (Q133873855)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5876,
+      "depth": 0.2667
+    },
+    {
+      "domain": "research organization (Q136410232)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6527,
+      "depth": 0.2333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.8572,
+      "depth": 0.1333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9963,
+      "depth": 0.0667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "object (Q488383)",
+      "coverage": 0.8537,
+      "depth": 0.1333
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8537,
+      "depth": 0.1333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9953,
+      "depth": 0.0667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9953,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.993,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.992,
+      "depth": 0.0667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.992,
+      "depth": 0.0667
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "object (Q488383)",
+      "coverage": 0.8326,
+      "depth": 0.1333
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8326,
+      "depth": 0.1333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "object (Q488383)",
+      "coverage": 0.8565,
+      "depth": 0.1
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8565,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9955,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9955,
+      "depth": 0.0333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6923,
+      "depth": 0.1333
+    },
+    {
+      "domain": "university (Q3918)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.556,
+      "depth": 0.1667
+    }
+  ]
+}

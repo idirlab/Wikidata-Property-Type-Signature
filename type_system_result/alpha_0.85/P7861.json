@@ -1,0 +1,33 @@
+{
+  "pid": "P7861",
+  "property_label": "category for files created with program",
+  "tau": 0.5,
+  "n_candidates": 2806,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "software (Q7397)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 1.0,
+    "depth": 0.375
+  },
+  "skyline": [
+    {
+      "domain": "software (Q7397)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 1.0,
+      "depth": 0.375
+    },
+    {
+      "domain": "application software (Q166142)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7826,
+      "depth": 0.4375
+    },
+    {
+      "domain": "graphics software (Q868410)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5435,
+      "depth": 0.5
+    }
+  ]
+}

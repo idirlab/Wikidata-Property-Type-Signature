@@ -1,0 +1,285 @@
+{
+  "pid": "P1264",
+  "property_label": "valid in period",
+  "tau": 0.5,
+  "n_candidates": 120,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "set (Q36161)",
+    "coverage": 0.6985,
+    "depth": 0.25
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.6985,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.6947,
+      "depth": 0.25
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5191,
+      "depth": 0.35
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "set (Q36161)",
+      "coverage": 0.5191,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.6107,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.6069,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.6069,
+      "depth": 0.2833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.6031,
+      "depth": 0.2833
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5458,
+      "depth": 0.3167
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "set (Q36161)",
+      "coverage": 0.5458,
+      "depth": 0.3167
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.6794,
+      "depth": 0.1875
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5115,
+      "depth": 0.2875
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5992,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8588,
+      "depth": 0.0625
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5382,
+      "depth": 0.2542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "time interval (Q186081)",
+      "coverage": 0.5916,
+      "depth": 0.2208
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "property (Q937228)",
+      "coverage": 0.5458,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.7099,
+      "depth": 0.125
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7557,
+      "depth": 0.0958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.7061,
+      "depth": 0.125
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6336,
+      "depth": 0.1625
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5305,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7405,
+      "depth": 0.0958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.5267,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "property (Q937228)",
+      "coverage": 0.6908,
+      "depth": 0.125
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6756,
+      "depth": 0.1292
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8855,
+      "depth": 0.0
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6221,
+      "depth": 0.1583
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "property (Q937228)",
+      "coverage": 0.5649,
+      "depth": 0.1917
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.6183,
+      "depth": 0.1583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6183,
+      "depth": 0.1583
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "property (Q937228)",
+      "coverage": 0.6145,
+      "depth": 0.1583
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.6145,
+      "depth": 0.1583
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5573,
+      "depth": 0.1917
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "property (Q937228)",
+      "coverage": 0.6107,
+      "depth": 0.1583
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "temporal entity (Q26907166)",
+      "coverage": 0.5534,
+      "depth": 0.1917
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.7595,
+      "depth": 0.0625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7786,
+      "depth": 0.0333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7595,
+      "depth": 0.0333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6565,
+      "depth": 0.0958
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "entity (Q35120)",
+      "coverage": 0.645,
+      "depth": 0.1
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.542,
+      "depth": 0.1625
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.6489,
+      "depth": 0.0958
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6908,
+      "depth": 0.0667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.584,
+      "depth": 0.1292
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "pid": "P6243",
+  "property_label": "digital representation of",
+  "tau": 0.5,
+  "n_candidates": 165,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "written work (Q47461344)",
+    "range": "item (Q11723795)",
+    "coverage": 0.5,
+    "depth": 0.7143
+  },
+  "skyline": [
+    {
+      "domain": "written work (Q47461344)",
+      "range": "item (Q11723795)",
+      "coverage": 0.5,
+      "depth": 0.7143
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "second-order class (Q24017414)",
+      "coverage": 0.5,
+      "depth": 0.7143
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "group (Q16887380)",
+      "coverage": 0.8333,
+      "depth": 0.3571
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "work (Q386724)",
+      "coverage": 0.8333,
+      "depth": 0.3571
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collection (Q2668072)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "work (Q386724)",
+      "coverage": 0.6667,
+      "depth": 0.4286
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.1429
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5,
+      "depth": 0.2857
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.5,
+      "depth": 0.2857
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "group (Q16887380)",
+      "coverage": 0.5,
+      "depth": 0.2857
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "work (Q386724)",
+      "coverage": 0.5,
+      "depth": 0.2857
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P4379",
+  "property_label": "youth wing",
+  "tau": 0.5,
+  "n_candidates": 624,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "youth organization (Q1572070)",
+    "coverage": 0.9082,
+    "depth": 0.3222
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "youth organization (Q1572070)",
+      "coverage": 0.9082,
+      "depth": 0.3222
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "juvenile political organization (Q2493450)",
+      "coverage": 0.5816,
+      "depth": 0.4444
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "youth organization (Q1572070)",
+      "coverage": 0.6582,
+      "depth": 0.3889
+    }
+  ]
+}

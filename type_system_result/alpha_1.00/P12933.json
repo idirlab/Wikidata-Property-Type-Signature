@@ -1,0 +1,39 @@
+{
+  "pid": "P12933",
+  "property_label": "relates to sustainable development goal, target or indicator",
+  "tau": 0.5,
+  "n_candidates": 16,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q35120)",
+    "range": "goal (Q4503831)",
+    "coverage": 0.7188,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q35120)",
+      "range": "goal (Q4503831)",
+      "coverage": 0.7188,
+      "depth": 0.4167
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "goal (Q4503831)",
+      "coverage": 0.5547,
+      "depth": 0.4722
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.7305,
+      "depth": 0.0833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5586,
+      "depth": 0.1389
+    }
+  ]
+}

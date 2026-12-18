@@ -1,0 +1,33 @@
+{
+  "pid": "P4195",
+  "property_label": "category for employees of the organization",
+  "tau": 0.5,
+  "n_candidates": 2623,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "higher education institution (Q38723)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.7124,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.7124,
+      "depth": 0.3
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6923,
+      "depth": 0.1333
+    },
+    {
+      "domain": "university (Q3918)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.556,
+      "depth": 0.1667
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P10280",
+  "property_label": "category for honorary citizens of entity",
+  "tau": 0.5,
+  "n_candidates": 4148,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "administrative territorial entity of a specific level (Q1799794)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.6707,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "administrative territorial entity of a specific level (Q1799794)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6707,
+      "depth": 0.5
+    },
+    {
+      "domain": "administrative territorial entity of a single country (Q12076836)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6593,
+      "depth": 0.5
+    },
+    {
+      "domain": "municipality (Q15284)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6455,
+      "depth": 0.5
+    },
+    {
+      "domain": "city (Q515)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.518,
+      "depth": 0.5
+    }
+  ]
+}

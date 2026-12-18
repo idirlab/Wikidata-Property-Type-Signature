@@ -1,0 +1,39 @@
+{
+  "pid": "P5138",
+  "property_label": "season of club or team",
+  "tau": 0.5,
+  "n_candidates": 3800,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports season of a sports club (Q1539532)",
+    "range": "sports organization (Q4438121)",
+    "coverage": 0.9995,
+    "depth": 0.3818
+  },
+  "skyline": [
+    {
+      "domain": "sports season of a sports club (Q1539532)",
+      "range": "sports organization (Q4438121)",
+      "coverage": 0.9995,
+      "depth": 0.3818
+    },
+    {
+      "domain": "sports season of a sports club (Q1539532)",
+      "range": "club (Q988108)",
+      "coverage": 0.7877,
+      "depth": 0.4273
+    },
+    {
+      "domain": "sports season of a sports club (Q1539532)",
+      "range": "sports team (Q12973014)",
+      "coverage": 0.6793,
+      "depth": 0.4273
+    },
+    {
+      "domain": "sports season of a sports club (Q1539532)",
+      "range": "football club (Q17270000)",
+      "coverage": 0.5884,
+      "depth": 0.4727
+    }
+  ]
+}

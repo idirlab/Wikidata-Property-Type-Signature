@@ -1,0 +1,33 @@
+{
+  "pid": "P13464",
+  "property_label": "terminal speaker",
+  "tau": 0.5,
+  "n_candidates": 264,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human language (Q20162172)",
+    "range": "human (Q5)",
+    "coverage": 1.0,
+    "depth": 0.3818
+  },
+  "skyline": [
+    {
+      "domain": "human language (Q20162172)",
+      "range": "human (Q5)",
+      "coverage": 1.0,
+      "depth": 0.3818
+    },
+    {
+      "domain": "dead language (Q45762)",
+      "range": "human (Q5)",
+      "coverage": 0.9091,
+      "depth": 0.4273
+    },
+    {
+      "domain": "extinct language (Q38058796)",
+      "range": "human (Q5)",
+      "coverage": 0.8182,
+      "depth": 0.2909
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P2321",
+  "property_label": "general classification of race participants",
+  "tau": 0.5,
+  "n_candidates": 2409,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cycling race (Q15091377)",
+    "range": "human (Q5)",
+    "coverage": 0.5063,
+    "depth": 0.4333
+  },
+  "skyline": [
+    {
+      "domain": "cycling race (Q15091377)",
+      "range": "human (Q5)",
+      "coverage": 0.5063,
+      "depth": 0.4333
+    },
+    {
+      "domain": "round (Q18131152)",
+      "range": "human (Q5)",
+      "coverage": 0.5152,
+      "depth": 0.3
+    }
+  ]
+}

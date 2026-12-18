@@ -1,0 +1,27 @@
+{
+  "pid": "P8324",
+  "property_label": "funder",
+  "tau": 0.5,
+  "n_candidates": 500,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "foundation (Q157031)",
+    "coverage": 0.7319,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "foundation (Q157031)",
+      "coverage": 0.7319,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "charitable organization (Q708676)",
+      "coverage": 0.7308,
+      "depth": 0.2667
+    }
+  ]
+}

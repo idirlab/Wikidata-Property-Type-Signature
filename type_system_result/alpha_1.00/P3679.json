@@ -1,0 +1,75 @@
+{
+  "pid": "P3679",
+  "property_label": "stock market index",
+  "tau": 0.5,
+  "n_candidates": 621,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "capital market (Q750458)",
+    "range": "stock market index (Q223371)",
+    "coverage": 0.7895,
+    "depth": 0.6746
+  },
+  "skyline": [
+    {
+      "domain": "capital market (Q750458)",
+      "range": "stock market index (Q223371)",
+      "coverage": 0.7895,
+      "depth": 0.6746
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "economic indicator (Q1167393)",
+      "coverage": 0.9895,
+      "depth": 0.4524
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "stock market index (Q223371)",
+      "coverage": 0.9789,
+      "depth": 0.4524
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "economic indicator (Q1167393)",
+      "coverage": 0.9789,
+      "depth": 0.4524
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "stock market index (Q223371)",
+      "coverage": 0.9684,
+      "depth": 0.4524
+    },
+    {
+      "domain": "market (Q37654)",
+      "range": "economic indicator (Q1167393)",
+      "coverage": 0.8,
+      "depth": 0.5635
+    },
+    {
+      "domain": "stock exchange (Q11691)",
+      "range": "stock market index (Q223371)",
+      "coverage": 0.7789,
+      "depth": 0.5635
+    },
+    {
+      "domain": "trading venue (Q179076)",
+      "range": "economic indicator (Q1167393)",
+      "coverage": 0.7895,
+      "depth": 0.5079
+    },
+    {
+      "domain": "social system (Q1639378)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.2381
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "object (Q488383)",
+      "coverage": 0.9895,
+      "depth": 0.2381
+    }
+  ]
+}

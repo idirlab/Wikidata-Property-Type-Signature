@@ -1,0 +1,27 @@
+{
+  "pid": "P1560",
+  "property_label": "given name version for other gender",
+  "tau": 0.5,
+  "n_candidates": 529,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "anthroponym (Q10856962)",
+    "range": "anthroponym (Q10856962)",
+    "coverage": 0.9967,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "anthroponym (Q10856962)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9967,
+      "depth": 0.4667
+    },
+    {
+      "domain": "given name (Q202444)",
+      "range": "given name (Q202444)",
+      "coverage": 0.6557,
+      "depth": 0.5333
+    }
+  ]
+}

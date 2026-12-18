@@ -1,0 +1,27 @@
+{
+  "pid": "P3489",
+  "property_label": "pregnancy category",
+  "tau": 0.5,
+  "n_candidates": 21,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "US pregnancy category (Q28123509)",
+    "coverage": 0.5269,
+    "depth": 0.6667
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "US pregnancy category (Q28123509)",
+      "coverage": 0.5269,
+      "depth": 0.6667
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "pregnancy category (Q1057079)",
+      "coverage": 0.8019,
+      "depth": 0.4167
+    }
+  ]
+}

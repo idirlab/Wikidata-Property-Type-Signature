@@ -1,0 +1,87 @@
+{
+  "pid": "P12763",
+  "property_label": "taxon synonym of",
+  "tau": 0.5,
+  "n_candidates": 25,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "taxon (Q16521)",
+    "coverage": 0.9938,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9938,
+      "depth": 0.4
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9938,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9938,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9938,
+      "depth": 0.3
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9938,
+      "depth": 0.25
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9938,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "taxon (Q16521)",
+      "coverage": 0.9998,
+      "depth": 0.2
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9939,
+      "depth": 0.2
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9939,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.9999,
+      "depth": 0.15
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9939,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9999,
+      "depth": 0.05
+    }
+  ]
+}

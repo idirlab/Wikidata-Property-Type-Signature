@@ -1,0 +1,69 @@
+{
+  "pid": "P2813",
+  "property_label": "house publication",
+  "tau": 0.5,
+  "n_candidates": 2191,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "periodical (Q1002697)",
+    "coverage": 0.9512,
+    "depth": 0.2667
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "periodical (Q1002697)",
+      "coverage": 0.9512,
+      "depth": 0.2667
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "periodical (Q1002697)",
+      "coverage": 0.6178,
+      "depth": 0.4
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "magazine (Q41298)",
+      "coverage": 0.5473,
+      "depth": 0.4
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "magazine (Q41298)",
+      "coverage": 0.8209,
+      "depth": 0.2667
+    },
+    {
+      "domain": "non-governmental organization (Q79913)",
+      "range": "periodical (Q1002697)",
+      "coverage": 0.5011,
+      "depth": 0.3333
+    },
+    {
+      "domain": "nonprofit organization (Q163740)",
+      "range": "magazine (Q41298)",
+      "coverage": 0.5376,
+      "depth": 0.3
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "scientific journal (Q5633421)",
+      "coverage": 0.5891,
+      "depth": 0.2667
+    },
+    {
+      "domain": "research organization (Q136410232)",
+      "range": "periodical (Q1002697)",
+      "coverage": 0.5011,
+      "depth": 0.3
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "magazine (Q41298)",
+      "coverage": 0.5175,
+      "depth": 0.2667
+    }
+  ]
+}

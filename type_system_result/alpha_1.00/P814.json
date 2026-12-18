@@ -1,0 +1,483 @@
+{
+  "pid": "P814",
+  "property_label": "IUCN protected areas category",
+  "tau": 0.5,
+  "n_candidates": 222,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "territory (Q4835091)",
+    "range": "IUCN management category (Q3679744)",
+    "coverage": 0.9939,
+    "depth": 0.5357
+  },
+  "skyline": [
+    {
+      "domain": "territory (Q4835091)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9939,
+      "depth": 0.5357
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9949,
+      "depth": 0.4857
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9925,
+      "depth": 0.4857
+    },
+    {
+      "domain": "protected area (Q473972)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.992,
+      "depth": 0.4857
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9939,
+      "depth": 0.4643
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9984,
+      "depth": 0.4357
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9975,
+      "depth": 0.4357
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9956,
+      "depth": 0.4357
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.995,
+      "depth": 0.4357
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9932,
+      "depth": 0.4357
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "class (Q16889133)",
+      "coverage": 0.995,
+      "depth": 0.4143
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9925,
+      "depth": 0.4143
+    },
+    {
+      "domain": "protected area (Q473972)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9921,
+      "depth": 0.4143
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9985,
+      "depth": 0.3857
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9939,
+      "depth": 0.3857
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9985,
+      "depth": 0.3643
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9975,
+      "depth": 0.3643
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9957,
+      "depth": 0.3643
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.995,
+      "depth": 0.3643
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9932,
+      "depth": 0.3643
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9985,
+      "depth": 0.3357
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9981,
+      "depth": 0.3357
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9975,
+      "depth": 0.3357
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9963,
+      "depth": 0.3357
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9953,
+      "depth": 0.3357
+    },
+    {
+      "domain": "territory (Q4835091)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.994,
+      "depth": 0.3214
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9985,
+      "depth": 0.3143
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9939,
+      "depth": 0.3143
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6602,
+      "depth": 0.4857
+    },
+    {
+      "domain": "natural heritage (Q386426)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6334,
+      "depth": 0.4857
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.9996,
+      "depth": 0.2857
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.995,
+      "depth": 0.2714
+    },
+    {
+      "domain": "human-geographic territorial entity (Q15642541)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9926,
+      "depth": 0.2714
+    },
+    {
+      "domain": "protected area (Q473972)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9921,
+      "depth": 0.2714
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9985,
+      "depth": 0.2643
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9981,
+      "depth": 0.2643
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9975,
+      "depth": 0.2643
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9963,
+      "depth": 0.2643
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9953,
+      "depth": 0.2643
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6602,
+      "depth": 0.4357
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6397,
+      "depth": 0.4357
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6386,
+      "depth": 0.4357
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6362,
+      "depth": 0.4357
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6602,
+      "depth": 0.4143
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9985,
+      "depth": 0.2214
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9976,
+      "depth": 0.2214
+    },
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9957,
+      "depth": 0.2214
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9951,
+      "depth": 0.2214
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9933,
+      "depth": 0.2214
+    },
+    {
+      "domain": "natural heritage (Q386426)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6334,
+      "depth": 0.4143
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9996,
+      "depth": 0.2143
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6602,
+      "depth": 0.3857
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6421,
+      "depth": 0.3857
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6602,
+      "depth": 0.3643
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6398,
+      "depth": 0.3643
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9986,
+      "depth": 0.1714
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6386,
+      "depth": 0.3643
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6362,
+      "depth": 0.3643
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9939,
+      "depth": 0.1714
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "IUCN management category (Q3679744)",
+      "coverage": 0.6375,
+      "depth": 0.3357
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6602,
+      "depth": 0.3143
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6421,
+      "depth": 0.3143
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9986,
+      "depth": 0.1214
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9982,
+      "depth": 0.1214
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9976,
+      "depth": 0.1214
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9964,
+      "depth": 0.1214
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9954,
+      "depth": 0.1214
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6603,
+      "depth": 0.2714
+    },
+    {
+      "domain": "natural heritage (Q386426)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6334,
+      "depth": 0.2714
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9997,
+      "depth": 0.0714
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6376,
+      "depth": 0.2643
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6603,
+      "depth": 0.2214
+    },
+    {
+      "domain": "natural geographic entity (Q27096220)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6398,
+      "depth": 0.2214
+    },
+    {
+      "domain": "natural physical object (Q16686022)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6387,
+      "depth": 0.2214
+    },
+    {
+      "domain": "natural geographic object (Q35145263)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6363,
+      "depth": 0.2214
+    },
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6603,
+      "depth": 0.1714
+    },
+    {
+      "domain": "natural object (Q1970309)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6422,
+      "depth": 0.1714
+    },
+    {
+      "domain": "part (Q13196193)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6376,
+      "depth": 0.1214
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P5658",
+  "property_label": "railway traffic side",
+  "tau": 0.5,
+  "n_candidates": 1200,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "system (Q58778)",
+    "range": "body relative direction (Q14565197)",
+    "coverage": 0.9461,
+    "depth": 0.4107
+  },
+  "skyline": [
+    {
+      "domain": "system (Q58778)",
+      "range": "body relative direction (Q14565197)",
+      "coverage": 0.9461,
+      "depth": 0.4107
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "body relative direction (Q14565197)",
+      "coverage": 0.5926,
+      "depth": 0.4732
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "body relative direction (Q14565197)",
+      "coverage": 0.6431,
+      "depth": 0.4107
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "body relative direction (Q14565197)",
+      "coverage": 0.5017,
+      "depth": 0.4107
+    }
+  ]
+}

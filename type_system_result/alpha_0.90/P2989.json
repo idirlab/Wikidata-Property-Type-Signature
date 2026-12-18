@@ -1,0 +1,33 @@
+{
+  "pid": "P2989",
+  "property_label": "has grammatical case",
+  "tau": 0.5,
+  "n_candidates": 49,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human language (Q20162172)",
+    "range": "case (Q128234)",
+    "coverage": 0.9127,
+    "depth": 0.5152
+  },
+  "skyline": [
+    {
+      "domain": "human language (Q20162172)",
+      "range": "case (Q128234)",
+      "coverage": 0.9127,
+      "depth": 0.5152
+    },
+    {
+      "domain": "modern language (Q1288568)",
+      "range": "case (Q128234)",
+      "coverage": 0.7581,
+      "depth": 0.5606
+    },
+    {
+      "domain": "natural language (Q33742)",
+      "range": "case (Q128234)",
+      "coverage": 0.6459,
+      "depth": 0.5606
+    }
+  ]
+}

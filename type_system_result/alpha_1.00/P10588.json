@@ -1,0 +1,93 @@
+{
+  "pid": "P10588",
+  "property_label": "academic calendar type",
+  "tau": 0.5,
+  "n_candidates": 645,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "educational institution (Q2385804)",
+    "range": "unit of time (Q1790144)",
+    "coverage": 0.9948,
+    "depth": 0.7778
+  },
+  "skyline": [
+    {
+      "domain": "educational institution (Q2385804)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9948,
+      "depth": 0.7778
+    },
+    {
+      "domain": "educational organization (Q5341295)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9951,
+      "depth": 0.7222
+    },
+    {
+      "domain": "higher education institution (Q38723)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.8276,
+      "depth": 0.8333
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9984,
+      "depth": 0.6667
+    },
+    {
+      "domain": "group of physical objects (Q61961344)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9978,
+      "depth": 0.6667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9954,
+      "depth": 0.6667
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9984,
+      "depth": 0.6111
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9984,
+      "depth": 0.6111
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.9978,
+      "depth": 0.6111
+    },
+    {
+      "domain": "academic institution (Q4671277)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.5381,
+      "depth": 0.8333
+    },
+    {
+      "domain": "geolocatable entity (Q123349660)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.8173,
+      "depth": 0.5556
+    },
+    {
+      "domain": "research organization (Q136410232)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.5408,
+      "depth": 0.7222
+    },
+    {
+      "domain": "university (Q3918)",
+      "range": "unit of time (Q1790144)",
+      "coverage": 0.5217,
+      "depth": 0.6111
+    }
+  ]
+}

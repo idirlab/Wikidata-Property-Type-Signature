@@ -1,0 +1,51 @@
+{
+  "pid": "P135",
+  "property_label": "movement",
+  "tau": 0.5,
+  "n_candidates": 812,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "physical object (Q223557)",
+    "range": "art movement (Q968159)",
+    "coverage": 0.6812,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "physical object (Q223557)",
+      "range": "art movement (Q968159)",
+      "coverage": 0.6812,
+      "depth": 0.3
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "art style (Q1792644)",
+      "coverage": 0.5167,
+      "depth": 0.3333
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "cultural movement (Q2198855)",
+      "coverage": 0.5092,
+      "depth": 0.3333
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "art movement (Q968159)",
+      "coverage": 0.5131,
+      "depth": 0.3
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "art genre (Q1792379)",
+      "coverage": 0.5338,
+      "depth": 0.2667
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "object (Q488383)",
+      "coverage": 0.5058,
+      "depth": 0.1333
+    }
+  ]
+}

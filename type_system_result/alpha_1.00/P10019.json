@@ -1,0 +1,75 @@
+{
+  "pid": "P10019",
+  "property_label": "equivalent in higher rank taxon",
+  "tau": 0.5,
+  "n_candidates": 169,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "anatomical structure type (Q103813670)",
+    "range": "anatomical structure type (Q103813670)",
+    "coverage": 0.7763,
+    "depth": 0.8036
+  },
+  "skyline": [
+    {
+      "domain": "anatomical structure type (Q103813670)",
+      "range": "anatomical structure type (Q103813670)",
+      "coverage": 0.7763,
+      "depth": 0.8036
+    },
+    {
+      "domain": "cell type (Q189118)",
+      "range": "cell type (Q189118)",
+      "coverage": 0.7697,
+      "depth": 0.6696
+    },
+    {
+      "domain": "cell type (Q189118)",
+      "range": "cell class (Q104852483)",
+      "coverage": 0.7763,
+      "depth": 0.5982
+    },
+    {
+      "domain": "anatomical structure type (Q103813670)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7829,
+      "depth": 0.5893
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "anatomical structure type (Q103813670)",
+      "coverage": 0.7895,
+      "depth": 0.5536
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7961,
+      "depth": 0.3393
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8487,
+      "depth": 0.2679
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.8684,
+      "depth": 0.1964
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q5127848)",
+      "coverage": 0.8553,
+      "depth": 0.2054
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.875,
+      "depth": 0.1339
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P8933",
+  "property_label": "category for the view from the item",
+  "tau": 0.5,
+  "n_candidates": 2013,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographic location (Q2221906)",
+    "range": "Wikimedia category (Q4167836)",
+    "coverage": 0.6794,
+    "depth": 0.3375
+  },
+  "skyline": [
+    {
+      "domain": "geographic location (Q2221906)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.6794,
+      "depth": 0.3375
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.517,
+      "depth": 0.3875
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.5405,
+      "depth": 0.3375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "Wikimedia category (Q4167836)",
+      "coverage": 0.589,
+      "depth": 0.2375
+    }
+  ]
+}

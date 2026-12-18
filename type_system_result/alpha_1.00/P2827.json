@@ -1,0 +1,87 @@
+{
+  "pid": "P2827",
+  "property_label": "flower color",
+  "tau": 0.5,
+  "n_candidates": 75,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "color (Q1075)",
+    "coverage": 0.9931,
+    "depth": 0.4857
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "color (Q1075)",
+      "coverage": 0.9931,
+      "depth": 0.4857
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "color (Q1075)",
+      "coverage": 0.9945,
+      "depth": 0.4357
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9938,
+      "depth": 0.3429
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "property (Q937228)",
+      "coverage": 0.9938,
+      "depth": 0.3429
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "color (Q1075)",
+      "coverage": 0.9952,
+      "depth": 0.3357
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9952,
+      "depth": 0.2929
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "property (Q937228)",
+      "coverage": 0.9952,
+      "depth": 0.2929
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9938,
+      "depth": 0.2714
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9952,
+      "depth": 0.2214
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.9959,
+      "depth": 0.1929
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.9959,
+      "depth": 0.1929
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9959,
+      "depth": 0.1214
+    }
+  ]
+}

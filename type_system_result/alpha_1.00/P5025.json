@@ -1,0 +1,63 @@
+{
+  "pid": "P5025",
+  "property_label": "gens",
+  "tau": 0.5,
+  "n_candidates": 1122,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "family (Q8436)",
+    "coverage": 0.9781,
+    "depth": 0.5571
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "family (Q8436)",
+      "coverage": 0.9781,
+      "depth": 0.5571
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "gens (Q899409)",
+      "coverage": 0.978,
+      "depth": 0.5571
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "family (Q8436)",
+      "coverage": 0.9918,
+      "depth": 0.5238
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "gens (Q899409)",
+      "coverage": 0.9917,
+      "depth": 0.5238
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "family (Q8436)",
+      "coverage": 0.992,
+      "depth": 0.3905
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "gens (Q899409)",
+      "coverage": 0.9918,
+      "depth": 0.3905
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "family (Q8436)",
+      "coverage": 1.0,
+      "depth": 0.3571
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "gens (Q899409)",
+      "coverage": 0.9999,
+      "depth": 0.3571
+    }
+  ]
+}

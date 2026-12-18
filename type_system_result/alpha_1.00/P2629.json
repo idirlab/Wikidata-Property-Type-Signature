@@ -1,0 +1,81 @@
+{
+  "pid": "P2629",
+  "property_label": "BBFC rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "BBFC classification category (Q23790218)",
+    "coverage": 1.0,
+    "depth": 0.6905
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 1.0,
+      "depth": 0.6905
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.9997,
+      "depth": 0.6349
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.958,
+      "depth": 0.6349
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.94,
+      "depth": 0.6349
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.9589,
+      "depth": 0.5794
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.9586,
+      "depth": 0.5794
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 1.0,
+      "depth": 0.5238
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.9599,
+      "depth": 0.5238
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.9589,
+      "depth": 0.5238
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 1.0,
+      "depth": 0.4683
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "BBFC classification category (Q23790218)",
+      "coverage": 0.9602,
+      "depth": 0.4127
+    }
+  ]
+}

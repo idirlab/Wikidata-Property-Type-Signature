@@ -1,0 +1,27 @@
+{
+  "pid": "P803",
+  "property_label": "professorship",
+  "tau": 0.5,
+  "n_candidates": 2244,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "academic rank (Q486983)",
+    "coverage": 0.9887,
+    "depth": 0.5125
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "academic rank (Q486983)",
+      "coverage": 0.9887,
+      "depth": 0.5125
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "title of authority (Q480319)",
+      "coverage": 0.6934,
+      "depth": 0.45
+    }
+  ]
+}

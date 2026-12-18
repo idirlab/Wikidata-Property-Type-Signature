@@ -1,0 +1,33 @@
+{
+  "pid": "P10067",
+  "property_label": "train melody",
+  "tau": 0.5,
+  "n_candidates": 552,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "railway station (Q55488)",
+    "range": "musical work/composition (Q105543609)",
+    "coverage": 0.9118,
+    "depth": 0.7292
+  },
+  "skyline": [
+    {
+      "domain": "railway station (Q55488)",
+      "range": "musical work/composition (Q105543609)",
+      "coverage": 0.9118,
+      "depth": 0.7292
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "phenomenon (Q483247)",
+      "coverage": 0.5,
+      "depth": 0.5417
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5,
+      "depth": 0.4792
+    }
+  ]
+}

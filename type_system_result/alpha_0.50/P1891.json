@@ -1,0 +1,105 @@
+{
+  "pid": "P1891",
+  "property_label": "signatory",
+  "tau": 0.5,
+  "n_candidates": 1590,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "document (Q49848)",
+    "range": "human (Q5)",
+    "coverage": 0.673,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "document (Q49848)",
+      "range": "human (Q5)",
+      "coverage": 0.673,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "human (Q5)",
+      "coverage": 0.5342,
+      "depth": 0.4
+    },
+    {
+      "domain": "legal transaction (Q327197)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5385,
+      "depth": 0.3667
+    },
+    {
+      "domain": "animal behavior (Q2990593)",
+      "range": "human (Q5)",
+      "coverage": 0.5206,
+      "depth": 0.3667
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5645,
+      "depth": 0.3333
+    },
+    {
+      "domain": "message (Q628523)",
+      "range": "human (Q5)",
+      "coverage": 0.6263,
+      "depth": 0.2667
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "human (Q5)",
+      "coverage": 0.5268,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "human (Q5)",
+      "coverage": 0.5166,
+      "depth": 0.3333
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5184,
+      "depth": 0.3
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5386,
+      "depth": 0.2667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.5046,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal transaction (Q327197)",
+      "range": "object (Q488383)",
+      "coverage": 0.5568,
+      "depth": 0.2
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "object (Q488383)",
+      "coverage": 0.5811,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "object (Q488383)",
+      "coverage": 0.5272,
+      "depth": 0.1667
+    },
+    {
+      "domain": "sources of law (Q846882)",
+      "range": "object (Q488383)",
+      "coverage": 0.5552,
+      "depth": 0.1
+    }
+  ]
+}

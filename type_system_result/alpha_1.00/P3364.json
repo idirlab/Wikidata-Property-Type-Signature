@@ -1,0 +1,69 @@
+{
+  "pid": "P3364",
+  "property_label": "stereoisomer of",
+  "tau": 0.5,
+  "n_candidates": 49,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "type of chemical entity (Q113145171)",
+    "coverage": 0.9999,
+    "depth": 0.3846
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 0.9999,
+      "depth": 0.3846
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "type (Q21146257)",
+      "coverage": 0.9999,
+      "depth": 0.3462
+    },
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.3077
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 1.0,
+      "depth": 0.3077
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "type (Q21146257)",
+      "coverage": 1.0,
+      "depth": 0.2692
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.2308
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type of chemical entity (Q113145171)",
+      "coverage": 1.0,
+      "depth": 0.1923
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "type (Q21146257)",
+      "coverage": 1.0,
+      "depth": 0.1538
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.1154
+    }
+  ]
+}

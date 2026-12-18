@@ -1,0 +1,27 @@
+{
+  "pid": "P2175",
+  "property_label": "medical condition treated",
+  "tau": 0.5,
+  "n_candidates": 70,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "type of chemical entity (Q113145171)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.6277,
+    "depth": 0.4167
+  },
+  "skyline": [
+    {
+      "domain": "type of chemical entity (Q113145171)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.6277,
+      "depth": 0.4167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "health problem (Q2057971)",
+      "coverage": 0.5062,
+      "depth": 0.2833
+    }
+  ]
+}

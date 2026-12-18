@@ -1,0 +1,33 @@
+{
+  "pid": "P749",
+  "property_label": "parent organization or unit",
+  "tau": 0.5,
+  "n_candidates": 460,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "organization (Q43229)",
+    "coverage": 0.9651,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9651,
+      "depth": 0.2
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5594,
+      "depth": 0.3333
+    },
+    {
+      "domain": "structure (Q6671777)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5463,
+      "depth": 0.1667
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "pid": "P495",
+  "property_label": "country of origin",
+  "tau": 0.5,
+  "n_candidates": 870,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "administrative territorial entity (Q56061)",
+    "coverage": 0.5395,
+    "depth": 0.3208
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.5395,
+      "depth": 0.3208
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.5116,
+      "depth": 0.3271
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "state (Q7275)",
+      "coverage": 0.5003,
+      "depth": 0.325
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.6953,
+      "depth": 0.2271
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "sovereign state (Q3624078)",
+      "coverage": 0.5007,
+      "depth": 0.2646
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.6185,
+      "depth": 0.1958
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "state (Q7275)",
+      "coverage": 0.5076,
+      "depth": 0.2313
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "country (Q6256)",
+      "coverage": 0.5049,
+      "depth": 0.2313
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.5085,
+      "depth": 0.2271
+    }
+  ]
+}

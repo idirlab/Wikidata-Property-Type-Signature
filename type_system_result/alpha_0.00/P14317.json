@@ -1,0 +1,75 @@
+{
+  "pid": "P14317",
+  "property_label": "hardware is incompatible with",
+  "tau": 0.5,
+  "n_candidates": 853,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "electronic device model (Q62008942)",
+    "range": "work (Q386724)",
+    "coverage": 0.5238,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "work (Q386724)",
+      "coverage": 0.5238,
+      "depth": 0.5
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "goods (Q28877)",
+      "coverage": 0.5714,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "video game console (Q8076)",
+      "coverage": 0.5714,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "video game console (Q8076)",
+      "coverage": 0.5714,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "video game console (Q8076)",
+      "coverage": 0.5714,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.5238,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.5238,
+      "depth": 0.4375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "product model (Q10929058)",
+      "coverage": 0.5238,
+      "depth": 0.4375
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "product (Q2424752)",
+      "coverage": 0.5238,
+      "depth": 0.4375
+    },
+    {
+      "domain": "electronic device model (Q62008942)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5238,
+      "depth": 0.375
+    }
+  ]
+}

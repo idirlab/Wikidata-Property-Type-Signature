@@ -1,0 +1,69 @@
+{
+  "pid": "P8453",
+  "property_label": "public transport stop",
+  "tau": 0.5,
+  "n_candidates": 1564,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "geographical feature (Q618123)",
+    "range": "railway station (Q55488)",
+    "coverage": 0.7402,
+    "depth": 0.4625
+  },
+  "skyline": [
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.7402,
+      "depth": 0.4625
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.6875,
+      "depth": 0.4625
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "rail transport station (Q124673697)",
+      "coverage": 0.5424,
+      "depth": 0.5125
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.7007,
+      "depth": 0.4125
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.5556,
+      "depth": 0.4625
+    },
+    {
+      "domain": "infrastructure (Q121359)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.5114,
+      "depth": 0.4625
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "public transport stop (Q548662)",
+      "coverage": 0.517,
+      "depth": 0.45
+    },
+    {
+      "domain": "group or class of physical objects (Q98119401)",
+      "range": "station (Q12819564)",
+      "coverage": 0.517,
+      "depth": 0.4125
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.5566,
+      "depth": 0.3625
+    }
+  ]
+}

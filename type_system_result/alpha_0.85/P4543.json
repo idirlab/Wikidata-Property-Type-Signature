@@ -1,0 +1,45 @@
+{
+  "pid": "P4543",
+  "property_label": "has listed ingredient",
+  "tau": 0.5,
+  "n_candidates": 8,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "concrete object (Q4406616)",
+    "range": "entity (Q35120)",
+    "coverage": 0.5385,
+    "depth": 0.0833
+  },
+  "skyline": [
+    {
+      "domain": "concrete object (Q4406616)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5385,
+      "depth": 0.0833
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5364,
+      "depth": 0.0833
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5278,
+      "depth": 0.0833
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5375,
+      "depth": 0.0729
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6895,
+      "depth": 0.0417
+    }
+  ]
+}

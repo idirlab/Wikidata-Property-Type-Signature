@@ -1,0 +1,27 @@
+{
+  "pid": "P8345",
+  "property_label": "media franchise",
+  "tau": 0.5,
+  "n_candidates": 84,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "abstract entity (Q7048977)",
+    "range": "media franchise (Q196600)",
+    "coverage": 0.9062,
+    "depth": 0.2812
+  },
+  "skyline": [
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "media franchise (Q196600)",
+      "coverage": 0.9062,
+      "depth": 0.2812
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "media franchise (Q196600)",
+      "coverage": 0.5161,
+      "depth": 0.4062
+    }
+  ]
+}

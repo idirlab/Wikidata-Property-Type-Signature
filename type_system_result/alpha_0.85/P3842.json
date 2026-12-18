@@ -1,0 +1,57 @@
+{
+  "pid": "P3842",
+  "property_label": "located in the present-day administrative territorial entity",
+  "tau": 0.5,
+  "n_candidates": 7790,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "dissolved municipality of Japan (Q18663566)",
+    "range": "city, town or village of Japan (Q117351913)",
+    "coverage": 0.6408,
+    "depth": 0.5167
+  },
+  "skyline": [
+    {
+      "domain": "dissolved municipality of Japan (Q18663566)",
+      "range": "city, town or village of Japan (Q117351913)",
+      "coverage": 0.6408,
+      "depth": 0.5167
+    },
+    {
+      "domain": "dissolved municipality of Japan (Q18663566)",
+      "range": "second-level administrative division (Q13220204)",
+      "coverage": 0.6454,
+      "depth": 0.4667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "second-level administrative division (Q13220204)",
+      "coverage": 0.761,
+      "depth": 0.3667
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.7687,
+      "depth": 0.3167
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "municipality (Q15284)",
+      "coverage": 0.7625,
+      "depth": 0.3167
+    },
+    {
+      "domain": "dissolved municipality of Japan (Q18663566)",
+      "range": "city of Japan (Q494721)",
+      "coverage": 0.5155,
+      "depth": 0.4667
+    },
+    {
+      "domain": "dissolved municipality of Japan (Q18663566)",
+      "range": "city or town (Q7930989)",
+      "coverage": 0.6337,
+      "depth": 0.3667
+    }
+  ]
+}

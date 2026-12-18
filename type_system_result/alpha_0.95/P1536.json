@@ -1,0 +1,39 @@
+{
+  "pid": "P1536",
+  "property_label": "immediate cause of",
+  "tau": 0.5,
+  "n_candidates": 4620,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "bill (Q686822)",
+    "range": "motion (Q452237)",
+    "coverage": 0.9266,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "bill (Q686822)",
+      "range": "motion (Q452237)",
+      "coverage": 0.9266,
+      "depth": 0.45
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9801,
+      "depth": 0.3
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9806,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "intellectual work (Q15621286)",
+      "coverage": 0.9792,
+      "depth": 0.2333
+    }
+  ]
+}

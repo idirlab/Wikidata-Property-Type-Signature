@@ -1,0 +1,33 @@
+{
+  "pid": "P972",
+  "property_label": "catalog",
+  "tau": 0.5,
+  "n_candidates": 3009,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "abstract entity (Q7048977)",
+    "range": "catalogue (Q2352616)",
+    "coverage": 0.8839,
+    "depth": 0.1333
+  },
+  "skyline": [
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "catalogue (Q2352616)",
+      "coverage": 0.8839,
+      "depth": 0.1333
+    },
+    {
+      "domain": "Unicode character (Q29654788)",
+      "range": "catalogue (Q2352616)",
+      "coverage": 0.514,
+      "depth": 0.2667
+    },
+    {
+      "domain": "sinogram (Q17300291)",
+      "range": "catalogue (Q2352616)",
+      "coverage": 0.5113,
+      "depth": 0.2667
+    }
+  ]
+}

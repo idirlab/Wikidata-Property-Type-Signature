@@ -1,0 +1,45 @@
+{
+  "pid": "P707",
+  "property_label": "spacecraft bus",
+  "tau": 0.5,
+  "n_candidates": 999,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "artificial satellite (Q26540)",
+    "range": "spacecraft model (Q117384800)",
+    "coverage": 0.5879,
+    "depth": 0.6528
+  },
+  "skyline": [
+    {
+      "domain": "artificial satellite (Q26540)",
+      "range": "spacecraft model (Q117384800)",
+      "coverage": 0.5879,
+      "depth": 0.6528
+    },
+    {
+      "domain": "artificial satellite of the Earth (Q12832168)",
+      "range": "group (Q16887380)",
+      "coverage": 0.6902,
+      "depth": 0.5208
+    },
+    {
+      "domain": "artificial satellite of the Earth (Q12832168)",
+      "range": "class (Q16889133)",
+      "coverage": 0.6902,
+      "depth": 0.5208
+    },
+    {
+      "domain": "artificial satellite of the Earth (Q12832168)",
+      "range": "work (Q386724)",
+      "coverage": 0.6902,
+      "depth": 0.5208
+    },
+    {
+      "domain": "artificial satellite of the Earth (Q12832168)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.6527,
+      "depth": 0.4583
+    }
+  ]
+}

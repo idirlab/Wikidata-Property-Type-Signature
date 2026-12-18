@@ -1,0 +1,33 @@
+{
+  "pid": "P10606",
+  "property_label": "notable role",
+  "tau": 0.5,
+  "n_candidates": 528,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "entity (Q35120)",
+    "coverage": 0.995,
+    "depth": 0.2
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.995,
+      "depth": 0.2
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "character (Q95074)",
+      "coverage": 0.8145,
+      "depth": 0.3
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "fictional human (Q15632617)",
+      "coverage": 0.5494,
+      "depth": 0.3333
+    }
+  ]
+}

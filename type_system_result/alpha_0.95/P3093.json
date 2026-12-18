@@ -1,0 +1,39 @@
+{
+  "pid": "P3093",
+  "property_label": "recovered by",
+  "tau": 0.5,
+  "n_candidates": 1360,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "space mission (Q2133344)",
+    "range": "ship (Q11446)",
+    "coverage": 0.7701,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "space mission (Q2133344)",
+      "range": "ship (Q11446)",
+      "coverage": 0.7701,
+      "depth": 0.4667
+    },
+    {
+      "domain": "spaceflight (Q5916)",
+      "range": "ship (Q11446)",
+      "coverage": 0.8276,
+      "depth": 0.4167
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "ship (Q11446)",
+      "coverage": 0.8391,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "ship (Q11446)",
+      "coverage": 0.9195,
+      "depth": 0.2167
+    }
+  ]
+}

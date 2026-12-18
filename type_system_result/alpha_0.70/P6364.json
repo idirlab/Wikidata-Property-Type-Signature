@@ -1,0 +1,33 @@
+{
+  "pid": "P6364",
+  "property_label": "official color",
+  "tau": 0.5,
+  "n_candidates": 412,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports club (Q847017)",
+    "range": "color (Q1075)",
+    "coverage": 0.603,
+    "depth": 0.3889
+  },
+  "skyline": [
+    {
+      "domain": "sports club (Q847017)",
+      "range": "color (Q1075)",
+      "coverage": 0.603,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "primary color (Q166902)",
+      "coverage": 0.5249,
+      "depth": 0.3778
+    },
+    {
+      "domain": "association football club (Q476028)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5124,
+      "depth": 0.2
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P108",
+  "property_label": "employer",
+  "tau": 0.5,
+  "n_candidates": 1518,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.5807,
+    "depth": 0.4208
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5807,
+      "depth": 0.4208
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "university (Q3918)",
+      "coverage": 0.5741,
+      "depth": 0.2542
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5227,
+      "depth": 0.2208
+    }
+  ]
+}

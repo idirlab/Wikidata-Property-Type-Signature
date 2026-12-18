@@ -1,0 +1,33 @@
+{
+  "pid": "P9072",
+  "property_label": "derived from organism type",
+  "tau": 0.5,
+  "n_candidates": 30,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cell line (Q21014462)",
+    "range": "taxon (Q16521)",
+    "coverage": 1.0,
+    "depth": 0.539
+  },
+  "skyline": [
+    {
+      "domain": "cell line (Q21014462)",
+      "range": "taxon (Q16521)",
+      "coverage": 1.0,
+      "depth": 0.539
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 1.0,
+      "depth": 0.3506
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 1.0,
+      "depth": 0.0455
+    }
+  ]
+}

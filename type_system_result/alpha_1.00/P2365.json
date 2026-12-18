@@ -1,0 +1,159 @@
+{
+  "pid": "P2365",
+  "property_label": "cognomen",
+  "tau": 0.5,
+  "n_candidates": 792,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "cognomen (Q777342)",
+    "coverage": 0.9825,
+    "depth": 0.4667
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9825,
+      "depth": 0.4667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9899,
+      "depth": 0.4333
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9899,
+      "depth": 0.4333
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9898,
+      "depth": 0.4333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.983,
+      "depth": 0.4333
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9827,
+      "depth": 0.4333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9905,
+      "depth": 0.4
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9905,
+      "depth": 0.4
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9903,
+      "depth": 0.4
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9901,
+      "depth": 0.4
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9832,
+      "depth": 0.4
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9906,
+      "depth": 0.3667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9901,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "cognomen (Q777342)",
+      "coverage": 0.9993,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9906,
+      "depth": 0.2667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9998,
+      "depth": 0.2333
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "object (Q488383)",
+      "coverage": 0.9832,
+      "depth": 0.2333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.9906,
+      "depth": 0.2
+    },
+    {
+      "domain": "individual (Q795052)",
+      "range": "object (Q488383)",
+      "coverage": 0.9906,
+      "depth": 0.2
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "object (Q488383)",
+      "coverage": 0.9905,
+      "depth": 0.2
+    },
+    {
+      "domain": "Animalia (Q729)",
+      "range": "object (Q488383)",
+      "coverage": 0.9834,
+      "depth": 0.2
+    },
+    {
+      "domain": "being (Q24229398)",
+      "range": "object (Q488383)",
+      "coverage": 0.9908,
+      "depth": 0.1667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9908,
+      "depth": 0.0667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.0333
+    }
+  ]
+}

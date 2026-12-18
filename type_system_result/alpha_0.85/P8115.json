@@ -1,0 +1,51 @@
+{
+  "pid": "P8115",
+  "property_label": "eligible recipient",
+  "tau": 0.5,
+  "n_candidates": 99,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "role (Q214339)",
+    "coverage": 0.5115,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "role (Q214339)",
+      "coverage": 0.5115,
+      "depth": 0.3667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "role (Q214339)",
+      "coverage": 0.5019,
+      "depth": 0.3667
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "role (Q4897819)",
+      "coverage": 0.5,
+      "depth": 0.3333
+    },
+    {
+      "domain": "award (Q618779)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8053,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "position (Q4164871)",
+      "coverage": 0.5,
+      "depth": 0.2889
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occupation (Q12737077)",
+      "coverage": 0.5019,
+      "depth": 0.2
+    }
+  ]
+}

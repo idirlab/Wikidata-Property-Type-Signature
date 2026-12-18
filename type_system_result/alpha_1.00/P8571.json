@@ -1,0 +1,129 @@
+{
+  "pid": "P8571",
+  "property_label": "external auditor",
+  "tau": 0.5,
+  "n_candidates": 529,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "juridical person (Q155076)",
+    "coverage": 0.9812,
+    "depth": 0.8264
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9812,
+      "depth": 0.8264
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9821,
+      "depth": 0.7708
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.983,
+      "depth": 0.7639
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9839,
+      "depth": 0.7083
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9732,
+      "depth": 0.6597
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "business (Q4830453)",
+      "coverage": 0.9785,
+      "depth": 0.6389
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.9848,
+      "depth": 0.6042
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9946,
+      "depth": 0.5764
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "business (Q4830453)",
+      "coverage": 0.9794,
+      "depth": 0.5833
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9866,
+      "depth": 0.5417
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9955,
+      "depth": 0.5208
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9964,
+      "depth": 0.5139
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9973,
+      "depth": 0.4583
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "business (Q4830453)",
+      "coverage": 0.9723,
+      "depth": 0.4722
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "business (Q4830453)",
+      "coverage": 0.9812,
+      "depth": 0.4167
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "organization (Q43229)",
+      "coverage": 0.983,
+      "depth": 0.4097
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization (Q43229)",
+      "coverage": 0.9982,
+      "depth": 0.3542
+    },
+    {
+      "domain": "business (Q4830453)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.9848,
+      "depth": 0.3472
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "continuant (Q103940464)",
+      "coverage": 1.0,
+      "depth": 0.2917
+    }
+  ]
+}

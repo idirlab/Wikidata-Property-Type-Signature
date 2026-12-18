@@ -1,0 +1,51 @@
+{
+  "pid": "P81",
+  "property_label": "connecting line",
+  "tau": 0.5,
+  "n_candidates": 2300,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "rail transport station (Q124673697)",
+    "range": "railway line (Q728937)",
+    "coverage": 0.8513,
+    "depth": 0.5278
+  },
+  "skyline": [
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "railway line (Q728937)",
+      "coverage": 0.8513,
+      "depth": 0.5278
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "railway line (Q728937)",
+      "coverage": 0.7528,
+      "depth": 0.5278
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "property (Q937228)",
+      "coverage": 0.9622,
+      "depth": 0.3611
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9652,
+      "depth": 0.3056
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "object (Q488383)",
+      "coverage": 0.965,
+      "depth": 0.3056
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "spatio-temporal entity (Q58415929)",
+      "coverage": 0.9642,
+      "depth": 0.3056
+    }
+  ]
+}

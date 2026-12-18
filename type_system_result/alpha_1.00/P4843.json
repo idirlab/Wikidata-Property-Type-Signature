@@ -1,0 +1,63 @@
+{
+  "pid": "P4843",
+  "property_label": "development of anatomical structure",
+  "tau": 0.5,
+  "n_candidates": 60,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class of anatomical entity (Q112826905)",
+    "range": "biological process (Q2996394)",
+    "coverage": 0.8642,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "biological process (Q2996394)",
+      "coverage": 0.8642,
+      "depth": 0.4375
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "biological process (Q2996394)",
+      "coverage": 0.8951,
+      "depth": 0.3958
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "biological process (Q2996394)",
+      "coverage": 0.9198,
+      "depth": 0.3542
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8704,
+      "depth": 0.125
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9012,
+      "depth": 0.0833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.9444,
+      "depth": 0.0625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9259,
+      "depth": 0.0417
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9691,
+      "depth": 0.0
+    }
+  ]
+}

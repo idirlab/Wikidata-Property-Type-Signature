@@ -1,0 +1,51 @@
+{
+  "pid": "P2964",
+  "property_label": "right to vote",
+  "tau": 0.5,
+  "n_candidates": 1012,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "City/County council constituency (Q49924492)",
+    "range": "electoral college (Q1141323)",
+    "coverage": 0.5146,
+    "depth": 0.5619
+  },
+  "skyline": [
+    {
+      "domain": "City/County council constituency (Q49924492)",
+      "range": "electoral college (Q1141323)",
+      "coverage": 0.5146,
+      "depth": 0.5619
+    },
+    {
+      "domain": "corporate body (Q106668099)",
+      "range": "electoral college (Q1141323)",
+      "coverage": 0.8447,
+      "depth": 0.2762
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "electoral college (Q1141323)",
+      "coverage": 0.8447,
+      "depth": 0.2762
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "electoral college (Q1141323)",
+      "coverage": 0.7087,
+      "depth": 0.3476
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "electoral college (Q1141323)",
+      "coverage": 0.8447,
+      "depth": 0.2048
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "electoral college (Q1141323)",
+      "coverage": 0.8447,
+      "depth": 0.2048
+    }
+  ]
+}

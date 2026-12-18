@@ -1,0 +1,45 @@
+{
+  "pid": "P741",
+  "property_label": "playing hand",
+  "tau": 0.5,
+  "n_candidates": 924,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "handedness (Q2421902)",
+    "coverage": 0.8881,
+    "depth": 0.6286
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "handedness (Q2421902)",
+      "coverage": 0.8881,
+      "depth": 0.6286
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "laterality (Q10927834)",
+      "coverage": 0.8882,
+      "depth": 0.5571
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "property (Q937228)",
+      "coverage": 0.8889,
+      "depth": 0.3429
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.8883,
+      "depth": 0.2714
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "entity (Q35120)",
+      "coverage": 0.8951,
+      "depth": 0.2
+    }
+  ]
+}

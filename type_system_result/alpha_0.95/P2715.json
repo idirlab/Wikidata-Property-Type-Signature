@@ -1,0 +1,123 @@
+{
+  "pid": "P2715",
+  "property_label": "elected in",
+  "tau": 0.5,
+  "n_candidates": 8448,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "continuant (Q103940464)",
+    "range": "public election (Q40231)",
+    "coverage": 0.9267,
+    "depth": 0.3167
+  },
+  "skyline": [
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "public election (Q40231)",
+      "coverage": 0.9267,
+      "depth": 0.3167
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "legislative election (Q2618461)",
+      "coverage": 0.7281,
+      "depth": 0.4417
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "legislative election (Q2618461)",
+      "coverage": 0.6772,
+      "depth": 0.475
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "legislative election (Q2618461)",
+      "coverage": 0.6719,
+      "depth": 0.475
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "legislative election (Q2618461)",
+      "coverage": 0.6231,
+      "depth": 0.5083
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "public election (Q40231)",
+      "coverage": 0.8099,
+      "depth": 0.35
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "public election (Q40231)",
+      "coverage": 0.7822,
+      "depth": 0.35
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "public election (Q40231)",
+      "coverage": 0.7743,
+      "depth": 0.35
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "public election (Q40231)",
+      "coverage": 0.7234,
+      "depth": 0.3833
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "legislative election (Q2618461)",
+      "coverage": 0.6832,
+      "depth": 0.4083
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "public election (Q40231)",
+      "coverage": 0.8541,
+      "depth": 0.2833
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "recurring event (Q15275719)",
+      "coverage": 0.8053,
+      "depth": 0.3167
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "public election (Q40231)",
+      "coverage": 0.8409,
+      "depth": 0.2833
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "public election (Q40231)",
+      "coverage": 0.8277,
+      "depth": 0.2833
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7096,
+      "depth": 0.1625
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7954,
+      "depth": 0.0958
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.767,
+      "depth": 0.0958
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.7551,
+      "depth": 0.0958
+    }
+  ]
+}

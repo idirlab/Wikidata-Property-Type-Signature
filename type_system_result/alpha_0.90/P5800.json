@@ -1,0 +1,39 @@
+{
+  "pid": "P5800",
+  "property_label": "narrative role",
+  "tau": 0.5,
+  "n_candidates": 224,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "character (Q95074)",
+    "range": "narrative role (Q109682310)",
+    "coverage": 0.9202,
+    "depth": 0.3
+  },
+  "skyline": [
+    {
+      "domain": "character (Q95074)",
+      "range": "narrative role (Q109682310)",
+      "coverage": 0.9202,
+      "depth": 0.3
+    },
+    {
+      "domain": "fictional person (Q97498056)",
+      "range": "narrative role (Q109682310)",
+      "coverage": 0.7243,
+      "depth": 0.3667
+    },
+    {
+      "domain": "fictional mammal (Q27277631)",
+      "range": "narrative role (Q109682310)",
+      "coverage": 0.6985,
+      "depth": 0.3333
+    },
+    {
+      "domain": "fictional human (Q15632617)",
+      "range": "narrative role (Q109682310)",
+      "coverage": 0.6131,
+      "depth": 0.3333
+    }
+  ]
+}

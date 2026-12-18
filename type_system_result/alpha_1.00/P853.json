@@ -1,0 +1,75 @@
+{
+  "pid": "P853",
+  "property_label": "CERO rating",
+  "tau": 0.5,
+  "n_candidates": 392,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "communications media (Q340169)",
+    "range": "CERO rating category (Q23683472)",
+    "coverage": 0.9947,
+    "depth": 0.8542
+  },
+  "skyline": [
+    {
+      "domain": "communications media (Q340169)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9947,
+      "depth": 0.8542
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.996,
+      "depth": 0.7292
+    },
+    {
+      "domain": "intangible good (Q194980)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9947,
+      "depth": 0.6667
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9942,
+      "depth": 0.6667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9996,
+      "depth": 0.6042
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9947,
+      "depth": 0.6042
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9951,
+      "depth": 0.5417
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "CERO rating category (Q23683472)",
+      "coverage": 0.9951,
+      "depth": 0.4792
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9956,
+      "depth": 0.3125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 1.0,
+      "depth": 0.25
+    }
+  ]
+}

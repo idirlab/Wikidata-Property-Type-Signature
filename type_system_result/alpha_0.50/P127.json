@@ -1,0 +1,87 @@
+{
+  "pid": "P127",
+  "property_label": "owned by",
+  "tau": 0.5,
+  "n_candidates": 387,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "creative work (Q17537576)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.5243,
+    "depth": 0.3563
+  },
+  "skyline": [
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5243,
+      "depth": 0.3563
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5923,
+      "depth": 0.3271
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5747,
+      "depth": 0.2646
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.5437,
+      "depth": 0.2646
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5127,
+      "depth": 0.2562
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5223,
+      "depth": 0.2313
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7997,
+      "depth": 0.1313
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "business (Q4830453)",
+      "coverage": 0.519,
+      "depth": 0.2271
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7651,
+      "depth": 0.1313
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "organization (Q43229)",
+      "coverage": 0.5616,
+      "depth": 0.1938
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "organization (Q43229)",
+      "coverage": 0.6077,
+      "depth": 0.1625
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "business (Q4830453)",
+      "coverage": 0.5017,
+      "depth": 0.1958
+    }
+  ]
+}

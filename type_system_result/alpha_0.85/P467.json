@@ -1,0 +1,75 @@
+{
+  "pid": "P467",
+  "property_label": "legislated by",
+  "tau": 0.5,
+  "n_candidates": 4738,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "statute (Q820655)",
+    "range": "legislature (Q11204)",
+    "coverage": 0.9277,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "statute (Q820655)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9277,
+      "depth": 0.3667
+    },
+    {
+      "domain": "act of parliament (Q1076579)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.5156,
+      "depth": 0.4667
+    },
+    {
+      "domain": "proposal (Q3918409)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.5004,
+      "depth": 0.4167
+    },
+    {
+      "domain": "legislation (Q49371)",
+      "range": "concrete number (Q4025884)",
+      "coverage": 0.5,
+      "depth": 0.4
+    },
+    {
+      "domain": "legislation (Q49371)",
+      "range": "multicameral legislature (Q6934578)",
+      "coverage": 0.5,
+      "depth": 0.4
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "bicameral legislature (Q189445)",
+      "coverage": 0.5,
+      "depth": 0.4
+    },
+    {
+      "domain": "act of parliament (Q1076579)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5015,
+      "depth": 0.3667
+    },
+    {
+      "domain": "statute (Q820655)",
+      "range": "bicameral legislature (Q189445)",
+      "coverage": 0.5042,
+      "depth": 0.3
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "bicameral legislature (Q189445)",
+      "coverage": 0.5001,
+      "depth": 0.25
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "bicameral legislature (Q189445)",
+      "coverage": 0.5,
+      "depth": 0.25
+    }
+  ]
+}

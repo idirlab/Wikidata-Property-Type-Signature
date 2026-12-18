@@ -1,0 +1,27 @@
+{
+  "pid": "P7767",
+  "property_label": "serving temperature",
+  "tau": 0.5,
+  "n_candidates": 810,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "dish (Q746549)",
+    "range": "thermoception (Q1940007)",
+    "coverage": 0.6272,
+    "depth": 0.6667
+  },
+  "skyline": [
+    {
+      "domain": "dish (Q746549)",
+      "range": "thermoception (Q1940007)",
+      "coverage": 0.6272,
+      "depth": 0.6667
+    },
+    {
+      "domain": "dish (Q746549)",
+      "range": "subjective quality (Q100212002)",
+      "coverage": 0.6272,
+      "depth": 0.4167
+    }
+  ]
+}

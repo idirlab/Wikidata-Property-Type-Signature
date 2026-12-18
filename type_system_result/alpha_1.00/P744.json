@@ -1,0 +1,51 @@
+{
+  "pid": "P744",
+  "property_label": "asteroid family",
+  "tau": 0.5,
+  "n_candidates": 180,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "asteroid (Q3863)",
+    "range": "asteroid family (Q249083)",
+    "coverage": 0.9697,
+    "depth": 0.6619
+  },
+  "skyline": [
+    {
+      "domain": "asteroid (Q3863)",
+      "range": "asteroid family (Q249083)",
+      "coverage": 0.9697,
+      "depth": 0.6619
+    },
+    {
+      "domain": "minor planet (Q1022867)",
+      "range": "asteroid family (Q249083)",
+      "coverage": 0.9747,
+      "depth": 0.6286
+    },
+    {
+      "domain": "asteroid (Q3863)",
+      "range": "astronomical object (Q6999)",
+      "coverage": 0.9848,
+      "depth": 0.519
+    },
+    {
+      "domain": "minor planet (Q1022867)",
+      "range": "astronomical object (Q6999)",
+      "coverage": 0.9899,
+      "depth": 0.4857
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9949,
+      "depth": 0.3143
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.9949,
+      "depth": 0.1714
+    }
+  ]
+}

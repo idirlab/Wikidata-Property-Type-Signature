@@ -1,0 +1,27 @@
+{
+  "pid": "P10624",
+  "property_label": "official observer status in organization",
+  "tau": 0.5,
+  "n_candidates": 461,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "organization established by the United Nations (Q15285626)",
+    "coverage": 0.5741,
+    "depth": 0.4792
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "organization established by the United Nations (Q15285626)",
+      "coverage": 0.5741,
+      "depth": 0.4792
+    },
+    {
+      "domain": "international organization (Q484652)",
+      "range": "international organization (Q484652)",
+      "coverage": 0.5027,
+      "depth": 0.4722
+    }
+  ]
+}

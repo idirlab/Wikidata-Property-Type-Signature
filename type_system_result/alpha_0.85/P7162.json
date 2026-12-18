@@ -1,0 +1,129 @@
+{
+  "pid": "P7162",
+  "property_label": "cases consolidated",
+  "tau": 0.5,
+  "n_candidates": 296,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "biological process (Q2996394)",
+    "range": "set (Q36161)",
+    "coverage": 0.5,
+    "depth": 0.45
+  },
+  "skyline": [
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "set (Q36161)",
+      "coverage": 0.5,
+      "depth": 0.45
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5333,
+      "depth": 0.4
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5333,
+      "depth": 0.4
+    },
+    {
+      "domain": "biological process (Q2996394)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6,
+      "depth": 0.35
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "set (Q36161)",
+      "coverage": 0.5,
+      "depth": 0.4
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5333,
+      "depth": 0.35
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5333,
+      "depth": 0.35
+    },
+    {
+      "domain": "condition (Q813912)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6,
+      "depth": 0.3
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.6667,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5667,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8,
+      "depth": 0.1
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.7,
+      "depth": 0.15
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "relation (Q930933)",
+      "coverage": 0.7,
+      "depth": 0.15
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "set (Q36161)",
+      "coverage": 0.5,
+      "depth": 0.25
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "class (Q16889133)",
+      "coverage": 0.5333,
+      "depth": 0.2
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "relation (Q930933)",
+      "coverage": 0.5333,
+      "depth": 0.2
+    },
+    {
+      "domain": "source entity (Q31464082)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.6,
+      "depth": 0.15
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "pid": "P1142",
+  "property_label": "political ideology",
+  "tau": 0.5,
+  "n_candidates": 287,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "political ideology (Q12909644)",
+    "coverage": 0.7213,
+    "depth": 0.4333
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "political ideology (Q12909644)",
+      "coverage": 0.7213,
+      "depth": 0.4333
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "ideology (Q7257)",
+      "coverage": 0.7608,
+      "depth": 0.4
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "political ideology (Q12909644)",
+      "coverage": 0.5743,
+      "depth": 0.4667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "political ideology (Q12909644)",
+      "coverage": 0.7343,
+      "depth": 0.3
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8473,
+      "depth": 0.2333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "political ideology (Q12909644)",
+      "coverage": 0.5703,
+      "depth": 0.3667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "ideology (Q7257)",
+      "coverage": 0.7747,
+      "depth": 0.2667
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "object (Q488383)",
+      "coverage": 0.9094,
+      "depth": 0.2
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "ideology (Q7257)",
+      "coverage": 0.5155,
+      "depth": 0.3667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6715,
+      "depth": 0.2667
+    },
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "object (Q488383)",
+      "coverage": 0.7225,
+      "depth": 0.2333
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.8636,
+      "depth": 0.1
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9283,
+      "depth": 0.0667
+    },
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "object (Q488383)",
+      "coverage": 0.5087,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.6733,
+      "depth": 0.1667
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.5788,
+      "depth": 0.2
+    }
+  ]
+}

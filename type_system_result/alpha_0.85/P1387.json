@@ -1,0 +1,33 @@
+{
+  "pid": "P1387",
+  "property_label": "political alignment",
+  "tau": 0.5,
+  "n_candidates": 696,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "legal person (Q3778211)",
+    "range": "political alignment (Q28819924)",
+    "coverage": 0.6825,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "legal person (Q3778211)",
+      "range": "political alignment (Q28819924)",
+      "coverage": 0.6825,
+      "depth": 0.4
+    },
+    {
+      "domain": "political organization (Q7210356)",
+      "range": "political alignment (Q28819924)",
+      "coverage": 0.6882,
+      "depth": 0.3333
+    },
+    {
+      "domain": "political party (Q7278)",
+      "range": "political alignment (Q28819924)",
+      "coverage": 0.5592,
+      "depth": 0.3667
+    }
+  ]
+}

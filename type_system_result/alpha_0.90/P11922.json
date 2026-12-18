@@ -1,0 +1,87 @@
+{
+  "pid": "P11922",
+  "property_label": "verdict",
+  "tau": 0.5,
+  "n_candidates": 536,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q136433660)",
+    "range": "plea (Q15916459)",
+    "coverage": 0.7317,
+    "depth": 0.319
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q136433660)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.7317,
+      "depth": 0.319
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.7317,
+      "depth": 0.319
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.6341,
+      "depth": 0.3857
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.5122,
+      "depth": 0.4524
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.5366,
+      "depth": 0.3857
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.5122,
+      "depth": 0.3857
+    },
+    {
+      "domain": "command (Q1665268)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.5122,
+      "depth": 0.3857
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.5366,
+      "depth": 0.3524
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "plea (Q15916459)",
+      "coverage": 0.5122,
+      "depth": 0.3524
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "sign (Q3695082)",
+      "coverage": 0.5122,
+      "depth": 0.2762
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "entity (Q136433660)",
+      "coverage": 0.5122,
+      "depth": 0.2048
+    },
+    {
+      "domain": "trial (Q8016240)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5122,
+      "depth": 0.2048
+    }
+  ]
+}

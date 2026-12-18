@@ -1,0 +1,759 @@
+{
+  "pid": "P943",
+  "property_label": "programmer",
+  "tau": 0.5,
+  "n_candidates": 1848,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "means (Q12774177)",
+    "range": "legal person (Q3778211)",
+    "coverage": 0.9544,
+    "depth": 0.5333
+  },
+  "skyline": [
+    {
+      "domain": "means (Q12774177)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9544,
+      "depth": 0.5333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "human (Q5)",
+      "coverage": 0.9461,
+      "depth": 0.5333
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9554,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9782,
+      "depth": 0.4778
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "person (Q215627)",
+      "coverage": 0.9472,
+      "depth": 0.5
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "human (Q5)",
+      "coverage": 0.9699,
+      "depth": 0.4778
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9482,
+      "depth": 0.4778
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9793,
+      "depth": 0.4444
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "human (Q5)",
+      "coverage": 0.9399,
+      "depth": 0.4778
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "person (Q215627)",
+      "coverage": 0.971,
+      "depth": 0.4444
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9803,
+      "depth": 0.4222
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9492,
+      "depth": 0.4444
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "human (Q5)",
+      "coverage": 0.972,
+      "depth": 0.4222
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "person (Q215627)",
+      "coverage": 0.9409,
+      "depth": 0.4444
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9482,
+      "depth": 0.4333
+    },
+    {
+      "domain": "electronic game (Q2249149)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7181,
+      "depth": 0.6444
+    },
+    {
+      "domain": "electronic game (Q2249149)",
+      "range": "human (Q5)",
+      "coverage": 0.713,
+      "depth": 0.6444
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9813,
+      "depth": 0.3889
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "person (Q215627)",
+      "coverage": 0.9731,
+      "depth": 0.3889
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.972,
+      "depth": 0.3778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9834,
+      "depth": 0.3667
+    },
+    {
+      "domain": "electronic game (Q2249149)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7192,
+      "depth": 0.6111
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.742,
+      "depth": 0.5889
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "human (Q5)",
+      "coverage": 0.9751,
+      "depth": 0.3667
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "human (Q5)",
+      "coverage": 0.7368,
+      "depth": 0.5889
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "object (Q488383)",
+      "coverage": 0.9575,
+      "depth": 0.3667
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.942,
+      "depth": 0.3778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9855,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9461,
+      "depth": 0.3667
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.743,
+      "depth": 0.5556
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "person (Q215627)",
+      "coverage": 0.9762,
+      "depth": 0.3333
+    },
+    {
+      "domain": "method (Q1799072)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7036,
+      "depth": 0.5889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "human (Q5)",
+      "coverage": 0.9378,
+      "depth": 0.3667
+    },
+    {
+      "domain": "method (Q1799072)",
+      "range": "human (Q5)",
+      "coverage": 0.6984,
+      "depth": 0.5889
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9741,
+      "depth": 0.3222
+    },
+    {
+      "domain": "creative work (Q17537576)",
+      "range": "object (Q488383)",
+      "coverage": 0.9813,
+      "depth": 0.3111
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9772,
+      "depth": 0.3111
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9472,
+      "depth": 0.3333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "human (Q5)",
+      "coverage": 0.9689,
+      "depth": 0.3111
+    },
+    {
+      "domain": "method (Q1799072)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7047,
+      "depth": 0.5556
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "person (Q215627)",
+      "coverage": 0.9389,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "object (Q488383)",
+      "coverage": 0.9513,
+      "depth": 0.3111
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9782,
+      "depth": 0.2778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "person (Q215627)",
+      "coverage": 0.9699,
+      "depth": 0.2778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9772,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9845,
+      "depth": 0.2556
+    },
+    {
+      "domain": "intellectual work (Q15621286)",
+      "range": "object (Q488383)",
+      "coverage": 0.9834,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "human (Q5)",
+      "coverage": 0.9762,
+      "depth": 0.2556
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7927,
+      "depth": 0.4222
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "human (Q5)",
+      "coverage": 0.7876,
+      "depth": 0.4222
+    },
+    {
+      "domain": "electronic game (Q2249149)",
+      "range": "object (Q488383)",
+      "coverage": 0.7192,
+      "depth": 0.4778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9399,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9865,
+      "depth": 0.2222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "person (Q215627)",
+      "coverage": 0.9772,
+      "depth": 0.2222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8197,
+      "depth": 0.3667
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7948,
+      "depth": 0.3889
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7005,
+      "depth": 0.4778
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.9907,
+      "depth": 0.2
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "human (Q5)",
+      "coverage": 0.8145,
+      "depth": 0.3667
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "human (Q5)",
+      "coverage": 0.6953,
+      "depth": 0.4778
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "object (Q488383)",
+      "coverage": 0.9876,
+      "depth": 0.2
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.971,
+      "depth": 0.2111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human (Q5)",
+      "coverage": 0.9824,
+      "depth": 0.2
+    },
+    {
+      "domain": "communications media (Q340169)",
+      "range": "object (Q488383)",
+      "coverage": 0.743,
+      "depth": 0.4222
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8218,
+      "depth": 0.3333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7254,
+      "depth": 0.4222
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7016,
+      "depth": 0.4444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.9927,
+      "depth": 0.1667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "human (Q5)",
+      "coverage": 0.7202,
+      "depth": 0.4222
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "object (Q488383)",
+      "coverage": 0.9492,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "person (Q215627)",
+      "coverage": 0.9834,
+      "depth": 0.1667
+    },
+    {
+      "domain": "depicting object (Q45025858)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7098,
+      "depth": 0.4222
+    },
+    {
+      "domain": "method (Q1799072)",
+      "range": "object (Q488383)",
+      "coverage": 0.7047,
+      "depth": 0.4222
+    },
+    {
+      "domain": "depicting object (Q45025858)",
+      "range": "human (Q5)",
+      "coverage": 0.7047,
+      "depth": 0.4222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9782,
+      "depth": 0.1556
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6943,
+      "depth": 0.4222
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7275,
+      "depth": 0.3889
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7482,
+      "depth": 0.3667
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "human (Q5)",
+      "coverage": 0.6891,
+      "depth": 0.4222
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7472,
+      "depth": 0.3667
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "object (Q488383)",
+      "coverage": 0.9803,
+      "depth": 0.1444
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "human (Q5)",
+      "coverage": 0.743,
+      "depth": 0.3667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "human (Q5)",
+      "coverage": 0.742,
+      "depth": 0.3667
+    },
+    {
+      "domain": "depicting object (Q45025858)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7109,
+      "depth": 0.3889
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6953,
+      "depth": 0.3889
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7503,
+      "depth": 0.3333
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7492,
+      "depth": 0.3333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.829,
+      "depth": 0.2556
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7098,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "human (Q5)",
+      "coverage": 0.8238,
+      "depth": 0.2556
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "human (Q5)",
+      "coverage": 0.7047,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "physical object (Q223557)",
+      "coverage": 0.9845,
+      "depth": 0.1
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7016,
+      "depth": 0.3667
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "human (Q5)",
+      "coverage": 0.6964,
+      "depth": 0.3667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 0.9886,
+      "depth": 0.0889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8311,
+      "depth": 0.2222
+    },
+    {
+      "domain": "material entity (Q53617407)",
+      "range": "object (Q488383)",
+      "coverage": 0.7948,
+      "depth": 0.2556
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7109,
+      "depth": 0.3333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7306,
+      "depth": 0.3111
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7026,
+      "depth": 0.3333
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "human (Q5)",
+      "coverage": 0.7254,
+      "depth": 0.3111
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.715,
+      "depth": 0.3111
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "human (Q5)",
+      "coverage": 0.7098,
+      "depth": 0.3111
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 0.8218,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9948,
+      "depth": 0.0333
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "object (Q488383)",
+      "coverage": 0.7016,
+      "depth": 0.3111
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7326,
+      "depth": 0.2778
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9596,
+      "depth": 0.0556
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7161,
+      "depth": 0.2778
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "object (Q488383)",
+      "coverage": 0.7275,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9969,
+      "depth": 0.0
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.7161,
+      "depth": 0.2556
+    },
+    {
+      "domain": "depicting object (Q45025858)",
+      "range": "object (Q488383)",
+      "coverage": 0.7109,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "human (Q5)",
+      "coverage": 0.7109,
+      "depth": 0.2556
+    },
+    {
+      "domain": "video game (Q7889)",
+      "range": "object (Q488383)",
+      "coverage": 0.6953,
+      "depth": 0.2556
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "object (Q488383)",
+      "coverage": 0.7503,
+      "depth": 0.2
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "object (Q488383)",
+      "coverage": 0.7492,
+      "depth": 0.2
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.7181,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "object (Q488383)",
+      "coverage": 0.8311,
+      "depth": 0.0889
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "object (Q488383)",
+      "coverage": 0.7109,
+      "depth": 0.2
+    },
+    {
+      "domain": "work of art (Q838948)",
+      "range": "object (Q488383)",
+      "coverage": 0.7026,
+      "depth": 0.2
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "object (Q488383)",
+      "coverage": 0.7326,
+      "depth": 0.1444
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "object (Q488383)",
+      "coverage": 0.7161,
+      "depth": 0.1444
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "object (Q488383)",
+      "coverage": 0.7181,
+      "depth": 0.0889
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "pid": "P4745",
+  "property_label": "is proceedings from",
+  "tau": 0.5,
+  "n_candidates": 3700,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "conference proceedings (Q1143604)",
+    "range": "meeting (Q2761147)",
+    "coverage": 0.8957,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.8957,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "recurring event edition (Q27968055)",
+      "coverage": 0.8879,
+      "depth": 0.625
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "scientific event (Q52260246)",
+      "coverage": 0.8856,
+      "depth": 0.625
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "meeting (Q2761147)",
+      "coverage": 0.9541,
+      "depth": 0.5625
+    },
+    {
+      "domain": "serial (Q2217301)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9563,
+      "depth": 0.4375
+    },
+    {
+      "domain": "conference proceedings (Q1143604)",
+      "range": "academic workshop (Q40444998)",
+      "coverage": 0.5538,
+      "depth": 0.625
+    }
+  ]
+}

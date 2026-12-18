@@ -1,0 +1,57 @@
+{
+  "pid": "P1611",
+  "property_label": "NATO code for grade",
+  "tau": 0.5,
+  "n_candidates": 870,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "military rank (Q56019)",
+    "range": "NATO code for grade (Q18518822)",
+    "coverage": 0.9916,
+    "depth": 0.7411
+  },
+  "skyline": [
+    {
+      "domain": "military rank (Q56019)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9916,
+      "depth": 0.7411
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9937,
+      "depth": 0.6161
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9937,
+      "depth": 0.5536
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9937,
+      "depth": 0.5536
+    },
+    {
+      "domain": "unit (Q2198779)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9937,
+      "depth": 0.5536
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9958,
+      "depth": 0.4911
+    },
+    {
+      "domain": "observable entity (Q30241068)",
+      "range": "NATO code for grade (Q18518822)",
+      "coverage": 0.9937,
+      "depth": 0.4911
+    }
+  ]
+}

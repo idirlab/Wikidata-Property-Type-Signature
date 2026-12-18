@@ -1,0 +1,51 @@
+{
+  "pid": "P2358",
+  "property_label": "praenomen",
+  "tau": 0.5,
+  "n_candidates": 792,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "praenomen (Q1240901)",
+    "coverage": 0.9774,
+    "depth": 0.7
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "praenomen (Q1240901)",
+      "coverage": 0.9774,
+      "depth": 0.7
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "praenomen (Q1240901)",
+      "coverage": 0.9886,
+      "depth": 0.6667
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9777,
+      "depth": 0.5889
+    },
+    {
+      "domain": "person (Q215627)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 0.9889,
+      "depth": 0.5556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "praenomen (Q1240901)",
+      "coverage": 0.9997,
+      "depth": 0.5
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "anthroponym (Q10856962)",
+      "coverage": 1.0,
+      "depth": 0.3889
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "pid": "P5606",
+  "property_label": "class of station",
+  "tau": 0.5,
+  "n_candidates": 178,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "building (Q41176)",
+    "range": "entity (Q35120)",
+    "coverage": 0.9896,
+    "depth": 0.2778
+  },
+  "skyline": [
+    {
+      "domain": "building (Q41176)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9896,
+      "depth": 0.2778
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9895,
+      "depth": 0.2778
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9894,
+      "depth": 0.2778
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "entity (Q35120)",
+      "coverage": 0.989,
+      "depth": 0.2778
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5887,
+      "depth": 0.4028
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5886,
+      "depth": 0.4028
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5886,
+      "depth": 0.4028
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5883,
+      "depth": 0.4028
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9897,
+      "depth": 0.2222
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9897,
+      "depth": 0.2222
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9892,
+      "depth": 0.2222
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "entity (Q35120)",
+      "coverage": 0.7826,
+      "depth": 0.2778
+    },
+    {
+      "domain": "transport facility (Q55006986)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5888,
+      "depth": 0.3472
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5888,
+      "depth": 0.3472
+    },
+    {
+      "domain": "rail infrastructure (Q1311670)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5885,
+      "depth": 0.3472
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "entity (Q35120)",
+      "coverage": 0.99,
+      "depth": 0.1667
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "entity (Q35120)",
+      "coverage": 0.99,
+      "depth": 0.1667
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9898,
+      "depth": 0.1667
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "class (Q5127848)",
+      "coverage": 0.589,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5889,
+      "depth": 0.2917
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5889,
+      "depth": 0.2917
+    },
+    {
+      "domain": "transport infrastructure (Q376799)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5888,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial physical object (Q8205328)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5888,
+      "depth": 0.2917
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.1111
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9898,
+      "depth": 0.1111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "class (Q5127848)",
+      "coverage": 0.589,
+      "depth": 0.2361
+    },
+    {
+      "domain": "system (Q58778)",
+      "range": "class (Q5127848)",
+      "coverage": 0.5888,
+      "depth": 0.2361
+    },
+    {
+      "domain": "geographical feature (Q618123)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5891,
+      "depth": 0.2292
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5891,
+      "depth": 0.2292
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5891,
+      "depth": 0.2292
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9901,
+      "depth": 0.0556
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q5127848)",
+      "coverage": 0.589,
+      "depth": 0.1806
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5891,
+      "depth": 0.1736
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9905,
+      "depth": 0.0
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5891,
+      "depth": 0.1181
+    }
+  ]
+}

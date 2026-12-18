@@ -1,0 +1,45 @@
+{
+  "pid": "P7938",
+  "property_label": "associated electoral district",
+  "tau": 0.5,
+  "n_candidates": 1712,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "architectural structure (Q811979)",
+    "range": "constituency of the House of Commons (Q27971968)",
+    "coverage": 0.6135,
+    "depth": 0.5708
+  },
+  "skyline": [
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "constituency of the House of Commons (Q27971968)",
+      "coverage": 0.6135,
+      "depth": 0.5708
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "electoral unit (Q192611)",
+      "coverage": 0.7972,
+      "depth": 0.4125
+    },
+    {
+      "domain": "artificial geographic entity (Q27096235)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.6743,
+      "depth": 0.4125
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "electoral unit (Q192611)",
+      "coverage": 0.7306,
+      "depth": 0.3458
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "administrative territorial entity of a single country (Q12076836)",
+      "coverage": 0.6076,
+      "depth": 0.3458
+    }
+  ]
+}

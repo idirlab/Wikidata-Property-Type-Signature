@@ -1,0 +1,33 @@
+{
+  "pid": "P1454",
+  "property_label": "legal form",
+  "tau": 0.5,
+  "n_candidates": 220,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "legal form (Q10541491)",
+    "coverage": 0.9699,
+    "depth": 0.2333
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "legal form (Q10541491)",
+      "coverage": 0.9699,
+      "depth": 0.2333
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "type of business entity (Q1269299)",
+      "coverage": 0.8302,
+      "depth": 0.2667
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "type of legal entity in France (Q56427813)",
+      "coverage": 0.6269,
+      "depth": 0.2667
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "pid": "P3033",
+  "property_label": "package management system",
+  "tau": 0.5,
+  "n_candidates": 728,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "system software (Q676202)",
+    "range": "software (Q7397)",
+    "coverage": 0.9163,
+    "depth": 0.3889
+  },
+  "skyline": [
+    {
+      "domain": "system software (Q676202)",
+      "range": "software (Q7397)",
+      "coverage": 0.9163,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "software (Q7397)",
+      "coverage": 0.8159,
+      "depth": 0.4444
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.7992,
+      "depth": 0.4444
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "information system (Q121182)",
+      "coverage": 0.7866,
+      "depth": 0.4444
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.6987,
+      "depth": 0.5
+    },
+    {
+      "domain": "Linux distribution (Q131669)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.5565,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "information (Q11028)",
+      "coverage": 0.6485,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "open-source software (Q1130645)",
+      "coverage": 0.5356,
+      "depth": 0.4444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "software (Q7397)",
+      "coverage": 0.8494,
+      "depth": 0.2222
+    },
+    {
+      "domain": "system software (Q676202)",
+      "range": "system software (Q676202)",
+      "coverage": 0.5063,
+      "depth": 0.4444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "information system (Q121182)",
+      "coverage": 0.8326,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "package manager (Q891055)",
+      "coverage": 0.749,
+      "depth": 0.2778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "information (Q11028)",
+      "coverage": 0.6569,
+      "depth": 0.1667
+    }
+  ]
+}

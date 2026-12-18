@@ -1,0 +1,27 @@
+{
+  "pid": "P928",
+  "property_label": "activating neurotransmitter",
+  "tau": 0.5,
+  "n_candidates": 81,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cell type (Q189118)",
+    "range": "class (Q16889133)",
+    "coverage": 0.8667,
+    "depth": 0.631
+  },
+  "skyline": [
+    {
+      "domain": "cell type (Q189118)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8667,
+      "depth": 0.631
+    },
+    {
+      "domain": "class (Q5127848)",
+      "range": "group of stereoisomers (Q59199015)",
+      "coverage": 0.5333,
+      "depth": 0.6667
+    }
+  ]
+}

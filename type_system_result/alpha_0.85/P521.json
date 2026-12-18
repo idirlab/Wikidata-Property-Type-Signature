@@ -1,0 +1,69 @@
+{
+  "pid": "P521",
+  "property_label": "scheduled service destination",
+  "tau": 0.5,
+  "n_candidates": 2116,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "airport (Q1248784)",
+    "range": "airport (Q1248784)",
+    "coverage": 0.9875,
+    "depth": 0.7083
+  },
+  "skyline": [
+    {
+      "domain": "airport (Q1248784)",
+      "range": "airport (Q1248784)",
+      "coverage": 0.9875,
+      "depth": 0.7083
+    },
+    {
+      "domain": "commercial traffic aerodrome (Q94993988)",
+      "range": "airport (Q1248784)",
+      "coverage": 0.9626,
+      "depth": 0.7083
+    },
+    {
+      "domain": "airport (Q1248784)",
+      "range": "commercial traffic aerodrome (Q94993988)",
+      "coverage": 0.9543,
+      "depth": 0.7083
+    },
+    {
+      "domain": "commercial traffic aerodrome (Q94993988)",
+      "range": "commercial traffic aerodrome (Q94993988)",
+      "coverage": 0.9373,
+      "depth": 0.7083
+    },
+    {
+      "domain": "international airport (Q644371)",
+      "range": "airport (Q1248784)",
+      "coverage": 0.766,
+      "depth": 0.7639
+    },
+    {
+      "domain": "international airport (Q644371)",
+      "range": "commercial traffic aerodrome (Q94993988)",
+      "coverage": 0.7381,
+      "depth": 0.7639
+    },
+    {
+      "domain": "airport (Q1248784)",
+      "range": "international airport (Q644371)",
+      "coverage": 0.72,
+      "depth": 0.7708
+    },
+    {
+      "domain": "commercial traffic aerodrome (Q94993988)",
+      "range": "international airport (Q644371)",
+      "coverage": 0.7016,
+      "depth": 0.7708
+    },
+    {
+      "domain": "international airport (Q644371)",
+      "range": "international airport (Q644371)",
+      "coverage": 0.558,
+      "depth": 0.8264
+    }
+  ]
+}

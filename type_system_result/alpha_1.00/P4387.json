@@ -1,0 +1,225 @@
+{
+  "pid": "P4387",
+  "property_label": "update method",
+  "tau": 0.5,
+  "n_candidates": 360,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "operating system (Q9135)",
+    "range": "means (Q12774177)",
+    "coverage": 0.7181,
+    "depth": 0.6111
+  },
+  "skyline": [
+    {
+      "domain": "operating system (Q9135)",
+      "range": "means (Q12774177)",
+      "coverage": 0.7181,
+      "depth": 0.6111
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "condition (Q813912)",
+      "coverage": 0.8658,
+      "depth": 0.5
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.953,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "means (Q12774177)",
+      "coverage": 0.7248,
+      "depth": 0.5
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9597,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.953,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "condition (Q813912)",
+      "coverage": 0.8725,
+      "depth": 0.3889
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9128,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "work (Q386724)",
+      "coverage": 0.7248,
+      "depth": 0.4444
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9597,
+      "depth": 0.2778
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "software (Q7397)",
+      "coverage": 0.7047,
+      "depth": 0.4444
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5235,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9195,
+      "depth": 0.2778
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "property (Q937228)",
+      "coverage": 0.8792,
+      "depth": 0.2778
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "product (Q2424752)",
+      "coverage": 0.7181,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9463,
+      "depth": 0.2222
+    },
+    {
+      "domain": "means (Q12774177)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.698,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "work (Q386724)",
+      "coverage": 0.7383,
+      "depth": 0.3333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.953,
+      "depth": 0.1667
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "entity (Q35120)",
+      "coverage": 0.953,
+      "depth": 0.1667
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "software (Q7397)",
+      "coverage": 0.7114,
+      "depth": 0.3333
+    },
+    {
+      "domain": "written work (Q47461344)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.698,
+      "depth": 0.3333
+    },
+    {
+      "domain": "operating system (Q9135)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6577,
+      "depth": 0.3333
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5705,
+      "depth": 0.3889
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "product (Q2424752)",
+      "coverage": 0.7248,
+      "depth": 0.2778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9597,
+      "depth": 0.1111
+    },
+    {
+      "domain": "Unix-like operating system (Q14656)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5772,
+      "depth": 0.3333
+    },
+    {
+      "domain": "software (Q7397)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.6913,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "condition (Q813912)",
+      "coverage": 0.5772,
+      "depth": 0.2778
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.698,
+      "depth": 0.1667
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5101,
+      "depth": 0.2222
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "property (Q937228)",
+      "coverage": 0.5839,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6577,
+      "depth": 0.1111
+    },
+    {
+      "domain": "group (Q16887380)",
+      "range": "entity (Q35120)",
+      "coverage": 0.5168,
+      "depth": 0.1667
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.6644,
+      "depth": 0.0556
+    }
+  ]
+}

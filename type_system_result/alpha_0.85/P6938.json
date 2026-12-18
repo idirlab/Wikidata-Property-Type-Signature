@@ -1,0 +1,105 @@
+{
+  "pid": "P6938",
+  "property_label": "seconded by",
+  "tau": 0.5,
+  "n_candidates": 3168,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "independent continuant (Q53617489)",
+    "range": "legal person (Q3778211)",
+    "coverage": 1.0,
+    "depth": 0.4143
+  },
+  "skyline": [
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "legal person (Q3778211)",
+      "coverage": 1.0,
+      "depth": 0.4143
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8,
+      "depth": 0.4857
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8,
+      "depth": 0.4857
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8,
+      "depth": 0.4857
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "legal person (Q3778211)",
+      "coverage": 1.0,
+      "depth": 0.2714
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "legal person (Q3778211)",
+      "coverage": 1.0,
+      "depth": 0.2714
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.2476
+    },
+    {
+      "domain": "resolution (Q2751586)",
+      "range": "human (Q5)",
+      "coverage": 0.6,
+      "depth": 0.5571
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.8,
+      "depth": 0.3429
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "object (Q488383)",
+      "coverage": 0.8,
+      "depth": 0.319
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "object (Q488383)",
+      "coverage": 0.8,
+      "depth": 0.319
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "object (Q488383)",
+      "coverage": 0.8,
+      "depth": 0.319
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.1048
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 1.0,
+      "depth": 0.1048
+    },
+    {
+      "domain": "phenomenon (Q483247)",
+      "range": "object (Q488383)",
+      "coverage": 0.8,
+      "depth": 0.1762
+    }
+  ]
+}

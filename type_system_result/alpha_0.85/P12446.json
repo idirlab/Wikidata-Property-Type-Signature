@@ -1,0 +1,51 @@
+{
+  "pid": "P12446",
+  "property_label": "ISCED field",
+  "tau": 0.5,
+  "n_candidates": 2384,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "entity (Q136433660)",
+    "range": "ISCED Fields of Education and Training 2013 (Q113586463)",
+    "coverage": 1.0,
+    "depth": 0.4911
+  },
+  "skyline": [
+    {
+      "domain": "entity (Q136433660)",
+      "range": "ISCED Fields of Education and Training 2013 (Q113586463)",
+      "coverage": 1.0,
+      "depth": 0.4911
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "ISCED Fields of Education and Training 2013 (Q113586463)",
+      "coverage": 1.0,
+      "depth": 0.4911
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "ISCED Fields of Education and Training 2013 (Q113586463)",
+      "coverage": 1.0,
+      "depth": 0.4911
+    },
+    {
+      "domain": "curriculum (Q207137)",
+      "range": "ISCED Detailed Field (Q113594515)",
+      "coverage": 0.5,
+      "depth": 0.875
+    },
+    {
+      "domain": "continuing education (Q828748)",
+      "range": "ISCED Detailed Field (Q113594515)",
+      "coverage": 0.5,
+      "depth": 0.875
+    },
+    {
+      "domain": "primary school (Q9842)",
+      "range": "ISCED Narrow Field (Q113586460)",
+      "coverage": 0.5,
+      "depth": 0.875
+    }
+  ]
+}

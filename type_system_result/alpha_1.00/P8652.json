@@ -1,0 +1,33 @@
+{
+  "pid": "P8652",
+  "property_label": "Netflix maturity rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "moving image (Q10301427)",
+    "range": "Netflix maturity rating category (Q99385015)",
+    "coverage": 1.0,
+    "depth": 0.8125
+  },
+  "skyline": [
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "Netflix maturity rating category (Q99385015)",
+      "coverage": 1.0,
+      "depth": 0.8125
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "Netflix maturity rating category (Q99385015)",
+      "coverage": 1.0,
+      "depth": 0.8125
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "Netflix maturity rating category (Q99385015)",
+      "coverage": 0.5308,
+      "depth": 0.8125
+    }
+  ]
+}

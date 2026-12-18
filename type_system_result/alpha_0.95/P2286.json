@@ -1,0 +1,39 @@
+{
+  "pid": "P2286",
+  "property_label": "arterial supply",
+  "tau": 0.5,
+  "n_candidates": 155,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "collective entity (Q99527517)",
+    "range": "artery (Q9655)",
+    "coverage": 0.8747,
+    "depth": 0.2917
+  },
+  "skyline": [
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artery (Q9655)",
+      "coverage": 0.8747,
+      "depth": 0.2917
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "artery (Q9655)",
+      "coverage": 0.7099,
+      "depth": 0.375
+    },
+    {
+      "domain": "class of anatomical entity (Q112826905)",
+      "range": "class of anatomical entity (Q112826905)",
+      "coverage": 0.5538,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class of anatomical entity (Q112826905)",
+      "coverage": 0.644,
+      "depth": 0.2292
+    }
+  ]
+}

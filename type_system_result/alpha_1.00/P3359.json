@@ -1,0 +1,51 @@
+{
+  "pid": "P3359",
+  "property_label": "negative prognostic predictor for",
+  "tau": 0.5,
+  "n_candidates": 56,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sequence variant (Q15304597)",
+    "range": "class of disease (Q112193867)",
+    "coverage": 0.8072,
+    "depth": 0.5085
+  },
+  "skyline": [
+    {
+      "domain": "sequence variant (Q15304597)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8072,
+      "depth": 0.5085
+    },
+    {
+      "domain": "sequence variant (Q15304597)",
+      "range": "class (Q16889133)",
+      "coverage": 0.8137,
+      "depth": 0.3974
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.9346,
+      "depth": 0.2778
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class of disease (Q112193867)",
+      "coverage": 0.8105,
+      "depth": 0.3162
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9412,
+      "depth": 0.1667
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "class (Q16889133)",
+      "coverage": 0.817,
+      "depth": 0.2051
+    }
+  ]
+}

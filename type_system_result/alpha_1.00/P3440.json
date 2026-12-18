@@ -1,0 +1,33 @@
+{
+  "pid": "P3440",
+  "property_label": "time signature",
+  "tau": 0.5,
+  "n_candidates": 234,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "musical work (Q2188189)",
+    "range": "time signature (Q155234)",
+    "coverage": 0.877,
+    "depth": 0.5794
+  },
+  "skyline": [
+    {
+      "domain": "musical work (Q2188189)",
+      "range": "time signature (Q155234)",
+      "coverage": 0.877,
+      "depth": 0.5794
+    },
+    {
+      "domain": "musical work/composition (Q105543609)",
+      "range": "time signature (Q155234)",
+      "coverage": 0.7787,
+      "depth": 0.6349
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "time signature (Q155234)",
+      "coverage": 1.0,
+      "depth": 0.3571
+    }
+  ]
+}

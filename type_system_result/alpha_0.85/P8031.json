@@ -1,0 +1,105 @@
+{
+  "pid": "P8031",
+  "property_label": "perpetrator",
+  "tau": 0.5,
+  "n_candidates": 421,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "crime (Q83267)",
+    "range": "person or organization (Q106559804)",
+    "coverage": 0.8168,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "crime (Q83267)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.8168,
+      "depth": 0.3667
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.6094,
+      "depth": 0.4
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6034,
+      "depth": 0.3667
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.6352,
+      "depth": 0.3333
+    },
+    {
+      "domain": "crime (Q83267)",
+      "range": "object (Q488383)",
+      "coverage": 0.8231,
+      "depth": 0.2333
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5735,
+      "depth": 0.3333
+    },
+    {
+      "domain": "behavior (Q9332)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5481,
+      "depth": 0.3333
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "person or organization (Q106559804)",
+      "coverage": 0.5082,
+      "depth": 0.3333
+    },
+    {
+      "domain": "criminal attempt (Q29142)",
+      "range": "object (Q488383)",
+      "coverage": 0.6087,
+      "depth": 0.2333
+    },
+    {
+      "domain": "risk source (Q86923152)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5183,
+      "depth": 0.2667
+    },
+    {
+      "domain": "cause (Q2574811)",
+      "range": "legal person (Q3778211)",
+      "coverage": 0.5022,
+      "depth": 0.2667
+    },
+    {
+      "domain": "violent crime (Q1520311)",
+      "range": "object (Q488383)",
+      "coverage": 0.6405,
+      "depth": 0.2
+    },
+    {
+      "domain": "homicide (Q149086)",
+      "range": "object (Q488383)",
+      "coverage": 0.5136,
+      "depth": 0.2
+    },
+    {
+      "domain": "murder (Q132821)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.5059,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.5042,
+      "depth": 0.2
+    }
+  ]
+}

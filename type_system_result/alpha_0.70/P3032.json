@@ -1,0 +1,93 @@
+{
+  "pid": "P3032",
+  "property_label": "adjacent structure or building",
+  "tau": 0.5,
+  "n_candidates": 1362,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "architectural structure (Q811979)",
+    "range": "architectural structure (Q811979)",
+    "coverage": 0.9617,
+    "depth": 0.3333
+  },
+  "skyline": [
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.9617,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.8772,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.8754,
+      "depth": 0.3333
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.8362,
+      "depth": 0.3333
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "building (Q41176)",
+      "coverage": 0.623,
+      "depth": 0.3833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.6199,
+      "depth": 0.3667
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "building (Q41176)",
+      "coverage": 0.5455,
+      "depth": 0.3833
+    },
+    {
+      "domain": "building (Q41176)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.5443,
+      "depth": 0.3667
+    },
+    {
+      "domain": "physical location (Q17334923)",
+      "range": "architectural structure (Q811979)",
+      "coverage": 0.68,
+      "depth": 0.3
+    },
+    {
+      "domain": "physical location (Q17334923)",
+      "range": "facility (Q13226383)",
+      "coverage": 0.6617,
+      "depth": 0.3
+    },
+    {
+      "domain": "architectural structure (Q811979)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.6807,
+      "depth": 0.2833
+    },
+    {
+      "domain": "facility (Q13226383)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.6616,
+      "depth": 0.2833
+    },
+    {
+      "domain": "physical location (Q17334923)",
+      "range": "physical location (Q17334923)",
+      "coverage": 0.6421,
+      "depth": 0.25
+    }
+  ]
+}

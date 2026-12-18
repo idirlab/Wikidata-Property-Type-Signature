@@ -1,0 +1,81 @@
+{
+  "pid": "P13188",
+  "property_label": "meeting of",
+  "tau": 0.5,
+  "n_candidates": 4022,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "meeting (Q2761147)",
+    "range": "legislature (Q11204)",
+    "coverage": 0.9066,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9066,
+      "depth": 0.5556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9062,
+      "depth": 0.4444
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.9056,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "legislature (Q11204)",
+      "coverage": 0.7753,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.701,
+      "depth": 0.5556
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.7006,
+      "depth": 0.4444
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.7002,
+      "depth": 0.4444
+    },
+    {
+      "domain": "legislative term (Q15238777)",
+      "range": "parliament (Q35749)",
+      "coverage": 0.6274,
+      "depth": 0.5
+    },
+    {
+      "domain": "meeting (Q2761147)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.525,
+      "depth": 0.3889
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.525,
+      "depth": 0.2778
+    },
+    {
+      "domain": "time interval (Q186081)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.5248,
+      "depth": 0.2778
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pid": "P6426",
+  "property_label": "RightsStatements.org statement according to source website",
+  "tau": 0.5,
+  "n_candidates": 632,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "work (Q386724)",
+    "range": "RightsStatements.org statement (Q47530706)",
+    "coverage": 0.9507,
+    "depth": 0.625
+  },
+  "skyline": [
+    {
+      "domain": "work (Q386724)",
+      "range": "RightsStatements.org statement (Q47530706)",
+      "coverage": 0.9507,
+      "depth": 0.625
+    },
+    {
+      "domain": "collection (Q2668072)",
+      "range": "RightsStatements.org statement (Q47530706)",
+      "coverage": 0.7915,
+      "depth": 0.6875
+    }
+  ]
+}

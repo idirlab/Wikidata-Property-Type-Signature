@@ -1,0 +1,69 @@
+{
+  "pid": "P833",
+  "property_label": "interchange station",
+  "tau": 0.5,
+  "n_candidates": 2104,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "station (Q12819564)",
+    "range": "station (Q12819564)",
+    "coverage": 0.9389,
+    "depth": 0.5556
+  },
+  "skyline": [
+    {
+      "domain": "station (Q12819564)",
+      "range": "station (Q12819564)",
+      "coverage": 0.9389,
+      "depth": 0.5556
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "station (Q12819564)",
+      "coverage": 0.8453,
+      "depth": 0.5556
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "rail transport station (Q124673697)",
+      "coverage": 0.8452,
+      "depth": 0.5556
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "rail transport station (Q124673697)",
+      "coverage": 0.7834,
+      "depth": 0.5556
+    },
+    {
+      "domain": "station (Q12819564)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.6794,
+      "depth": 0.5556
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "station (Q12819564)",
+      "coverage": 0.6792,
+      "depth": 0.5556
+    },
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "railway station (Q55488)",
+      "coverage": 0.6218,
+      "depth": 0.5556
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "rail transport station (Q124673697)",
+      "coverage": 0.6214,
+      "depth": 0.5556
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "operation point (Q124817561)",
+      "coverage": 0.5004,
+      "depth": 0.5556
+    }
+  ]
+}

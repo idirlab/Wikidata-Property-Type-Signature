@@ -1,0 +1,69 @@
+{
+  "pid": "P10788",
+  "property_label": "in operation on service",
+  "tau": 0.5,
+  "n_candidates": 346,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "goods (Q28877)",
+    "range": "transport service itinerary (Q1067164)",
+    "coverage": 0.8846,
+    "depth": 0.5
+  },
+  "skyline": [
+    {
+      "domain": "goods (Q28877)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.8846,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.8846,
+      "depth": 0.5
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "public transport (Q178512)",
+      "coverage": 0.859,
+      "depth": 0.5
+    },
+    {
+      "domain": "goods (Q28877)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8205,
+      "depth": 0.375
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.8205,
+      "depth": 0.375
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.5385,
+      "depth": 0.375
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "object (Q488383)",
+      "coverage": 0.5,
+      "depth": 0.3125
+    },
+    {
+      "domain": "product model (Q10929058)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5,
+      "depth": 0.3125
+    }
+  ]
+}

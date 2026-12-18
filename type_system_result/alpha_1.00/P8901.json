@@ -1,0 +1,27 @@
+{
+  "pid": "P8901",
+  "property_label": "ELSPA rating",
+  "tau": 0.5,
+  "n_candidates": 392,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "video game (Q7889)",
+    "range": "ELSPA classification category (Q102109876)",
+    "coverage": 0.9946,
+    "depth": 0.75
+  },
+  "skyline": [
+    {
+      "domain": "video game (Q7889)",
+      "range": "ELSPA classification category (Q102109876)",
+      "coverage": 0.9946,
+      "depth": 0.75
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "ELSPA classification category (Q102109876)",
+      "coverage": 1.0,
+      "depth": 0.6875
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pid": "P1151",
+  "property_label": "topic's main Wikimedia portal",
+  "tau": 0.5,
+  "n_candidates": 1995,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "class (Q16889133)",
+    "range": "Wikimedia portal (Q4663903)",
+    "coverage": 0.7233,
+    "depth": 0.2111
+  },
+  "skyline": [
+    {
+      "domain": "class (Q16889133)",
+      "range": "Wikimedia portal (Q4663903)",
+      "coverage": 0.7233,
+      "depth": 0.2111
+    },
+    {
+      "domain": "artificial object (Q16686448)",
+      "range": "Wikimedia portal (Q4663903)",
+      "coverage": 0.6705,
+      "depth": 0.1778
+    },
+    {
+      "domain": "region (Q82794)",
+      "range": "Wikimedia portal (Q4663903)",
+      "coverage": 0.5175,
+      "depth": 0.2444
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "Wikimedia portal (Q4663903)",
+      "coverage": 0.5395,
+      "depth": 0.2111
+    }
+  ]
+}

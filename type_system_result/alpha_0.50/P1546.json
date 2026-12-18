@@ -1,0 +1,27 @@
+{
+  "pid": "P1546",
+  "property_label": "motto",
+  "tau": 0.5,
+  "n_candidates": 968,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "motto (Q42470)",
+    "coverage": 0.5831,
+    "depth": 0.3583
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "motto (Q42470)",
+      "coverage": 0.5831,
+      "depth": 0.3583
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "motto (Q42470)",
+      "coverage": 0.8231,
+      "depth": 0.225
+    }
+  ]
+}

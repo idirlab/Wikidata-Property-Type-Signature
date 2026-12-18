@@ -1,0 +1,111 @@
+{
+  "pid": "P6587",
+  "property_label": "league system",
+  "tau": 0.5,
+  "n_candidates": 492,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "sports league (Q623109)",
+    "range": "league system (Q1756477)",
+    "coverage": 0.9398,
+    "depth": 0.5625
+  },
+  "skyline": [
+    {
+      "domain": "sports league (Q623109)",
+      "range": "league system (Q1756477)",
+      "coverage": 0.9398,
+      "depth": 0.5625
+    },
+    {
+      "domain": "tournament (Q500834)",
+      "range": "league system (Q1756477)",
+      "coverage": 0.8876,
+      "depth": 0.5625
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9799,
+      "depth": 0.5
+    },
+    {
+      "domain": "association football league (Q15991303)",
+      "range": "league system (Q1756477)",
+      "coverage": 0.7671,
+      "depth": 0.625
+    },
+    {
+      "domain": "sports league (Q623109)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9598,
+      "depth": 0.5
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "league system (Q1756477)",
+      "coverage": 0.9438,
+      "depth": 0.5
+    },
+    {
+      "domain": "tournament (Q500834)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.8916,
+      "depth": 0.5
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "system (Q58778)",
+      "coverage": 0.988,
+      "depth": 0.4375
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.9839,
+      "depth": 0.4375
+    },
+    {
+      "domain": "association football league (Q15991303)",
+      "range": "social system (Q1639378)",
+      "coverage": 0.7711,
+      "depth": 0.5625
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "system (Q58778)",
+      "coverage": 0.992,
+      "depth": 0.375
+    },
+    {
+      "domain": "recurring sporting event (Q18608583)",
+      "range": "object (Q488383)",
+      "coverage": 0.992,
+      "depth": 0.375
+    },
+    {
+      "domain": "sports league (Q623109)",
+      "range": "object (Q488383)",
+      "coverage": 0.9639,
+      "depth": 0.375
+    },
+    {
+      "domain": "sports competition (Q13406554)",
+      "range": "object (Q488383)",
+      "coverage": 0.996,
+      "depth": 0.3125
+    },
+    {
+      "domain": "tournament (Q500834)",
+      "range": "object (Q488383)",
+      "coverage": 0.8956,
+      "depth": 0.375
+    },
+    {
+      "domain": "association football league (Q15991303)",
+      "range": "object (Q488383)",
+      "coverage": 0.7751,
+      "depth": 0.4375
+    }
+  ]
+}

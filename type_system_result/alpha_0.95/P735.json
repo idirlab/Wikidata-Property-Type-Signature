@@ -1,0 +1,27 @@
+{
+  "pid": "P735",
+  "property_label": "given name",
+  "tau": 0.5,
+  "n_candidates": 825,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "human (Q5)",
+    "range": "given name (Q202444)",
+    "coverage": 0.9959,
+    "depth": 0.4375
+  },
+  "skyline": [
+    {
+      "domain": "human (Q5)",
+      "range": "given name (Q202444)",
+      "coverage": 0.9959,
+      "depth": 0.4375
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "male given name (Q12308941)",
+      "coverage": 0.69,
+      "depth": 0.4688
+    }
+  ]
+}

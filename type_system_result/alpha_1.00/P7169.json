@@ -1,0 +1,45 @@
+{
+  "pid": "P7169",
+  "property_label": "substitute director/manager",
+  "tau": 0.5,
+  "n_candidates": 660,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "organization (Q43229)",
+    "range": "human (Q5)",
+    "coverage": 0.9016,
+    "depth": 0.3667
+  },
+  "skyline": [
+    {
+      "domain": "organization (Q43229)",
+      "range": "human (Q5)",
+      "coverage": 0.9016,
+      "depth": 0.3667
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "human (Q5)",
+      "coverage": 0.9672,
+      "depth": 0.3111
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "continuant (Q103940464)",
+      "coverage": 1.0,
+      "depth": 0.1778
+    },
+    {
+      "domain": "organization (Q43229)",
+      "range": "continuant (Q103940464)",
+      "coverage": 0.918,
+      "depth": 0.2333
+    },
+    {
+      "domain": "continuant (Q103940464)",
+      "range": "object (Q488383)",
+      "coverage": 0.9836,
+      "depth": 0.1444
+    }
+  ]
+}

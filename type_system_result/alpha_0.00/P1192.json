@@ -1,0 +1,39 @@
+{
+  "pid": "P1192",
+  "property_label": "connecting service",
+  "tau": 0.5,
+  "n_candidates": 1174,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "rail transport station (Q124673697)",
+    "range": "train service (Q15141321)",
+    "coverage": 0.6153,
+    "depth": 0.6111
+  },
+  "skyline": [
+    {
+      "domain": "rail transport station (Q124673697)",
+      "range": "train service (Q15141321)",
+      "coverage": 0.6153,
+      "depth": 0.6111
+    },
+    {
+      "domain": "operation point (Q124817561)",
+      "range": "transport service itinerary (Q1067164)",
+      "coverage": 0.5182,
+      "depth": 0.5556
+    },
+    {
+      "domain": "railway station (Q55488)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.5291,
+      "depth": 0.3333
+    },
+    {
+      "domain": "public transport stop (Q548662)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.5134,
+      "depth": 0.2778
+    }
+  ]
+}

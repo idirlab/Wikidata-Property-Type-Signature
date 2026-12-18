@@ -1,0 +1,27 @@
+{
+  "pid": "P289",
+  "property_label": "vessel class",
+  "tau": 0.5,
+  "n_candidates": 1036,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "naval vessel (Q177597)",
+    "range": "ship class (Q559026)",
+    "coverage": 0.6193,
+    "depth": 0.6333
+  },
+  "skyline": [
+    {
+      "domain": "naval vessel (Q177597)",
+      "range": "ship class (Q559026)",
+      "coverage": 0.6193,
+      "depth": 0.6333
+    },
+    {
+      "domain": "ship (Q11446)",
+      "range": "ship class (Q559026)",
+      "coverage": 0.6063,
+      "depth": 0.5833
+    }
+  ]
+}

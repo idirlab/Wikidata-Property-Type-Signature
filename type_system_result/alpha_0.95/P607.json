@@ -1,0 +1,105 @@
+{
+  "pid": "P607",
+  "property_label": "participated in conflict",
+  "tau": 0.5,
+  "n_candidates": 2508,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "person or organization (Q106559804)",
+    "range": "armed conflict (Q350604)",
+    "coverage": 0.8747,
+    "depth": 0.3563
+  },
+  "skyline": [
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "armed conflict (Q350604)",
+      "coverage": 0.8747,
+      "depth": 0.3563
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "armed conflict (Q350604)",
+      "coverage": 0.9414,
+      "depth": 0.2938
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "armed conflict (Q350604)",
+      "coverage": 0.7911,
+      "depth": 0.3875
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.8336,
+      "depth": 0.3229
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "armed conflict (Q350604)",
+      "coverage": 0.9564,
+      "depth": 0.2313
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "armed conflict (Q350604)",
+      "coverage": 0.8632,
+      "depth": 0.2938
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.8988,
+      "depth": 0.2604
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.7512,
+      "depth": 0.3542
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.9135,
+      "depth": 0.1979
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "military action (Q15835236)",
+      "coverage": 0.8216,
+      "depth": 0.2604
+    },
+    {
+      "domain": "person or organization (Q106559804)",
+      "range": "war (Q198)",
+      "coverage": 0.7223,
+      "depth": 0.2896
+    },
+    {
+      "domain": "human (Q5)",
+      "range": "war (Q198)",
+      "coverage": 0.6565,
+      "depth": 0.3208
+    },
+    {
+      "domain": "independent continuant (Q53617489)",
+      "range": "war (Q198)",
+      "coverage": 0.781,
+      "depth": 0.2271
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "war (Q198)",
+      "coverage": 0.7192,
+      "depth": 0.2271
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "war (Q198)",
+      "coverage": 0.7951,
+      "depth": 0.1646
+    }
+  ]
+}

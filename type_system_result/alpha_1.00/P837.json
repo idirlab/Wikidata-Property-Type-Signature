@@ -1,0 +1,1347 @@
+{
+  "pid": "P837",
+  "property_label": "day in year for periodic occurrence",
+  "tau": 0.5,
+  "n_candidates": 1550,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "intentional human activity (Q451967)",
+    "range": "set (Q36161)",
+    "coverage": 0.8911,
+    "depth": 0.4222
+  },
+  "skyline": [
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "set (Q36161)",
+      "coverage": 0.8911,
+      "depth": 0.4222
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8908,
+      "depth": 0.4222
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8691,
+      "depth": 0.4222
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "set (Q36161)",
+      "coverage": 0.8917,
+      "depth": 0.3889
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8914,
+      "depth": 0.3889
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "set (Q36161)",
+      "coverage": 0.8872,
+      "depth": 0.3889
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8869,
+      "depth": 0.3889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.9175,
+      "depth": 0.3667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8696,
+      "depth": 0.3889
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8657,
+      "depth": 0.3889
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.8935,
+      "depth": 0.3667
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "point in time (Q186408)",
+      "coverage": 0.9422,
+      "depth": 0.3333
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8902,
+      "depth": 0.3667
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "set (Q36161)",
+      "coverage": 0.8942,
+      "depth": 0.3556
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8939,
+      "depth": 0.3556
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "set (Q36161)",
+      "coverage": 0.8929,
+      "depth": 0.3556
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8926,
+      "depth": 0.3556
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "set (Q36161)",
+      "coverage": 0.889,
+      "depth": 0.3556
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8887,
+      "depth": 0.3556
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "set (Q36161)",
+      "coverage": 0.8885,
+      "depth": 0.3556
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8882,
+      "depth": 0.3556
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "set (Q36161)",
+      "coverage": 0.8863,
+      "depth": 0.3556
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.886,
+      "depth": 0.3556
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.872,
+      "depth": 0.3556
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8708,
+      "depth": 0.3556
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8673,
+      "depth": 0.3556
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.867,
+      "depth": 0.3556
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8649,
+      "depth": 0.3556
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "set (Q36161)",
+      "coverage": 0.8615,
+      "depth": 0.3556
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8612,
+      "depth": 0.3556
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "set (Q36161)",
+      "coverage": 0.9093,
+      "depth": 0.3222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.909,
+      "depth": 0.3222
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8908,
+      "depth": 0.3333
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8863,
+      "depth": 0.3333
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "set (Q36161)",
+      "coverage": 0.8509,
+      "depth": 0.3556
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8506,
+      "depth": 0.3556
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "set (Q36161)",
+      "coverage": 0.9005,
+      "depth": 0.3222
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9002,
+      "depth": 0.3222
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "set (Q36161)",
+      "coverage": 0.8962,
+      "depth": 0.3222
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8959,
+      "depth": 0.3222
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8436,
+      "depth": 0.3556
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "set (Q36161)",
+      "coverage": 0.8902,
+      "depth": 0.3222
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8899,
+      "depth": 0.3222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.887,
+      "depth": 0.3222
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "set (Q36161)",
+      "coverage": 0.8864,
+      "depth": 0.3222
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8861,
+      "depth": 0.3222
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.833,
+      "depth": 0.3556
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "set (Q36161)",
+      "coverage": 0.8319,
+      "depth": 0.3556
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8316,
+      "depth": 0.3556
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8785,
+      "depth": 0.3222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "set (Q36161)",
+      "coverage": 0.8782,
+      "depth": 0.3222
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8776,
+      "depth": 0.3222
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8739,
+      "depth": 0.3222
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8903,
+      "depth": 0.3111
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8684,
+      "depth": 0.3222
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "set (Q36161)",
+      "coverage": 0.9199,
+      "depth": 0.2889
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9196,
+      "depth": 0.2889
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8144,
+      "depth": 0.3556
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8651,
+      "depth": 0.3222
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "set (Q36161)",
+      "coverage": 0.9129,
+      "depth": 0.2889
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9126,
+      "depth": 0.2889
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8932,
+      "depth": 0.3
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8585,
+      "depth": 0.3222
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.892,
+      "depth": 0.3
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8881,
+      "depth": 0.3
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8876,
+      "depth": 0.3
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8854,
+      "depth": 0.3
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8972,
+      "depth": 0.2889
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "set (Q36161)",
+      "coverage": 0.8918,
+      "depth": 0.2889
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8915,
+      "depth": 0.2889
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "set (Q36161)",
+      "coverage": 0.8389,
+      "depth": 0.3222
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8386,
+      "depth": 0.3222
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8905,
+      "depth": 0.2889
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "set (Q36161)",
+      "coverage": 0.8894,
+      "depth": 0.2889
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8891,
+      "depth": 0.2889
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "set (Q36161)",
+      "coverage": 0.9407,
+      "depth": 0.2556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "set (Q36161)",
+      "coverage": 0.9405,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9401,
+      "depth": 0.2556
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9399,
+      "depth": 0.2556
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8603,
+      "depth": 0.3
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.667,
+      "depth": 0.4222
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "set (Q36161)",
+      "coverage": 0.667,
+      "depth": 0.4222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9083,
+      "depth": 0.2667
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8909,
+      "depth": 0.2778
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8213,
+      "depth": 0.3222
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "set (Q36161)",
+      "coverage": 0.925,
+      "depth": 0.2556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9244,
+      "depth": 0.2556
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.87,
+      "depth": 0.2889
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.662,
+      "depth": 0.4222
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8864,
+      "depth": 0.2778
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8679,
+      "depth": 0.2889
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8497,
+      "depth": 0.3
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "set (Q36161)",
+      "coverage": 0.8663,
+      "depth": 0.2889
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.866,
+      "depth": 0.2889
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8993,
+      "depth": 0.2667
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.9165,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "set (Q36161)",
+      "coverage": 0.9159,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9153,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.9147,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "set (Q36161)",
+      "coverage": 0.9664,
+      "depth": 0.2222
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.9658,
+      "depth": 0.2222
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8951,
+      "depth": 0.2667
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8893,
+      "depth": 0.2667
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8856,
+      "depth": 0.2667
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.9021,
+      "depth": 0.2556
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.831,
+      "depth": 0.3
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8482,
+      "depth": 0.2889
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "set (Q36161)",
+      "coverage": 0.8443,
+      "depth": 0.2889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "set (Q36161)",
+      "coverage": 0.896,
+      "depth": 0.2556
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.844,
+      "depth": 0.2889
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.8954,
+      "depth": 0.2556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.877,
+      "depth": 0.2667
+    },
+    {
+      "domain": "intentional human activity (Q451967)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8926,
+      "depth": 0.2556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8906,
+      "depth": 0.2556
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.9393,
+      "depth": 0.2222
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9186,
+      "depth": 0.2333
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.8265,
+      "depth": 0.2889
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9117,
+      "depth": 0.2333
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8933,
+      "depth": 0.2444
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.876,
+      "depth": 0.2556
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8921,
+      "depth": 0.2444
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8882,
+      "depth": 0.2444
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8878,
+      "depth": 0.2444
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8856,
+      "depth": 0.2444
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8906,
+      "depth": 0.2333
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8379,
+      "depth": 0.2667
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8884,
+      "depth": 0.2333
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9393,
+      "depth": 0.2
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9392,
+      "depth": 0.2
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8616,
+      "depth": 0.2444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8605,
+      "depth": 0.2444
+    },
+    {
+      "domain": "human activity (Q61788060)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8932,
+      "depth": 0.2222
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9095,
+      "depth": 0.2111
+    },
+    {
+      "domain": "point in time (Q186408)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.6664,
+      "depth": 0.3667
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9084,
+      "depth": 0.2111
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9237,
+      "depth": 0.2
+    },
+    {
+      "domain": "economic activity (Q8187769)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8887,
+      "depth": 0.2222
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.851,
+      "depth": 0.2444
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8498,
+      "depth": 0.2444
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9006,
+      "depth": 0.2111
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "set (Q36161)",
+      "coverage": 0.675,
+      "depth": 0.3556
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.6749,
+      "depth": 0.3556
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8651,
+      "depth": 0.2333
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8994,
+      "depth": 0.2111
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.9145,
+      "depth": 0.2
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.965,
+      "depth": 0.1667
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8953,
+      "depth": 0.2111
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.6698,
+      "depth": 0.3556
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8894,
+      "depth": 0.2111
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8857,
+      "depth": 0.2111
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8312,
+      "depth": 0.2444
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8784,
+      "depth": 0.2111
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8433,
+      "depth": 0.2333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.8947,
+      "depth": 0.2
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8772,
+      "depth": 0.2111
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9201,
+      "depth": 0.1778
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9187,
+      "depth": 0.1778
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.913,
+      "depth": 0.1778
+    },
+    {
+      "domain": "activity (Q1914636)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8957,
+      "depth": 0.1889
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9118,
+      "depth": 0.1778
+    },
+    {
+      "domain": "action (Q4026292)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8944,
+      "depth": 0.1889
+    },
+    {
+      "domain": "interaction (Q52948)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8905,
+      "depth": 0.1889
+    },
+    {
+      "domain": "transfer (Q125506646)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.89,
+      "depth": 0.1889
+    },
+    {
+      "domain": "event (Q1656682)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8878,
+      "depth": 0.1889
+    },
+    {
+      "domain": "holiday (Q1445650)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5663,
+      "depth": 0.3889
+    },
+    {
+      "domain": "holiday (Q1445650)",
+      "range": "set (Q36161)",
+      "coverage": 0.5663,
+      "depth": 0.3889
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.668,
+      "depth": 0.3222
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "set (Q36161)",
+      "coverage": 0.668,
+      "depth": 0.3222
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.892,
+      "depth": 0.1778
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8391,
+      "depth": 0.2111
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8908,
+      "depth": 0.1778
+    },
+    {
+      "domain": "holiday (Q1445650)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.5615,
+      "depth": 0.3889
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.838,
+      "depth": 0.2111
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9408,
+      "depth": 0.1444
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9407,
+      "depth": 0.1444
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8885,
+      "depth": 0.1778
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.6631,
+      "depth": 0.3222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9395,
+      "depth": 0.1444
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9393,
+      "depth": 0.1444
+    },
+    {
+      "domain": "set (Q36161)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.863,
+      "depth": 0.1889
+    },
+    {
+      "domain": "occurrence (Q1190554)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.911,
+      "depth": 0.1556
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9251,
+      "depth": 0.1444
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9238,
+      "depth": 0.1444
+    },
+    {
+      "domain": "sequence (Q133250)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8524,
+      "depth": 0.1889
+    },
+    {
+      "domain": "relation (Q930933)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9023,
+      "depth": 0.1556
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8664,
+      "depth": 0.1778
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8652,
+      "depth": 0.1778
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.6743,
+      "depth": 0.3
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.916,
+      "depth": 0.1444
+    },
+    {
+      "domain": "process (Q3249551)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8977,
+      "depth": 0.1556
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9147,
+      "depth": 0.1444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.9665,
+      "depth": 0.1111
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.9652,
+      "depth": 0.1111
+    },
+    {
+      "domain": "change (Q1150070)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8917,
+      "depth": 0.1556
+    },
+    {
+      "domain": "service (Q7406919)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8879,
+      "depth": 0.1556
+    },
+    {
+      "domain": "point in time with respect to recurrent timeframe (Q14795564)",
+      "range": "topological space (Q179899)",
+      "coverage": 0.5743,
+      "depth": 0.3556
+    },
+    {
+      "domain": "point in time with respect to recurrent timeframe (Q14795564)",
+      "range": "set (Q36161)",
+      "coverage": 0.5743,
+      "depth": 0.3556
+    },
+    {
+      "domain": "recurring event (Q15275719)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8331,
+      "depth": 0.1889
+    },
+    {
+      "domain": "point in time with respect to recurrent timeframe (Q14795564)",
+      "range": "point in time with respect to recurrent timeframe (Q14795564)",
+      "coverage": 0.5696,
+      "depth": 0.3556
+    },
+    {
+      "domain": "class (Q16889133)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8797,
+      "depth": 0.1556
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8445,
+      "depth": 0.1778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "mathematical object (Q246672)",
+      "coverage": 0.8962,
+      "depth": 0.1444
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8434,
+      "depth": 0.1778
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.8948,
+      "depth": 0.1444
+    },
+    {
+      "domain": "property (Q937228)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9217,
+      "depth": 0.1222
+    },
+    {
+      "domain": "occurrent (Q67518978)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9145,
+      "depth": 0.1222
+    },
+    {
+      "domain": "holiday (Q1445650)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5658,
+      "depth": 0.3333
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8936,
+      "depth": 0.1222
+    },
+    {
+      "domain": "geometric object (Q123410745)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.6674,
+      "depth": 0.2667
+    },
+    {
+      "domain": "recurring entity (Q28314507)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8403,
+      "depth": 0.1556
+    },
+    {
+      "domain": "goods and services (Q2897903)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8909,
+      "depth": 0.1222
+    },
+    {
+      "domain": "entity (Q136433660)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9426,
+      "depth": 0.0889
+    },
+    {
+      "domain": "abstract entity (Q7048977)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9423,
+      "depth": 0.0889
+    },
+    {
+      "domain": "object (Q488383)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9269,
+      "depth": 0.0889
+    },
+    {
+      "domain": "mathematical object (Q246672)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8678,
+      "depth": 0.1222
+    },
+    {
+      "domain": "spatio-temporal entity (Q58415929)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9175,
+      "depth": 0.0889
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "occurrent (Q67518978)",
+      "coverage": 0.6744,
+      "depth": 0.2444
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9683,
+      "depth": 0.0556
+    },
+    {
+      "domain": "point in time with respect to recurrent timeframe (Q14795564)",
+      "range": "occurrence (Q1190554)",
+      "coverage": 0.5739,
+      "depth": 0.3
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8978,
+      "depth": 0.0889
+    },
+    {
+      "domain": "temporal entity (Q26907166)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.8457,
+      "depth": 0.1222
+    },
+    {
+      "domain": "topological space (Q179899)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.6752,
+      "depth": 0.1889
+    }
+  ]
+}

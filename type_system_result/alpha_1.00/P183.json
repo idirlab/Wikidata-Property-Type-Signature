@@ -1,0 +1,543 @@
+{
+  "pid": "P183",
+  "property_label": "endemic to",
+  "tau": 0.5,
+  "n_candidates": 250,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "taxon (Q16521)",
+    "range": "region (Q82794)",
+    "coverage": 0.9924,
+    "depth": 0.3833
+  },
+  "skyline": [
+    {
+      "domain": "taxon (Q16521)",
+      "range": "region (Q82794)",
+      "coverage": 0.9924,
+      "depth": 0.3833
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.6236,
+      "depth": 0.5708
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "region (Q82794)",
+      "coverage": 0.9929,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.6239,
+      "depth": 0.5375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9969,
+      "depth": 0.3208
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9968,
+      "depth": 0.3208
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.7701,
+      "depth": 0.4458
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9853,
+      "depth": 0.3208
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9974,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9973,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.7705,
+      "depth": 0.4125
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "state (Q7275)",
+      "coverage": 0.6005,
+      "depth": 0.5083
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "region (Q82794)",
+      "coverage": 0.9932,
+      "depth": 0.2833
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9857,
+      "depth": 0.2875
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7033,
+      "depth": 0.4458
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.6241,
+      "depth": 0.4708
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.6664,
+      "depth": 0.4458
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "region (Q82794)",
+      "coverage": 0.995,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "state (Q7275)",
+      "coverage": 0.6007,
+      "depth": 0.475
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.7554,
+      "depth": 0.3833
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7037,
+      "depth": 0.4125
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "country (Q6256)",
+      "coverage": 0.5266,
+      "depth": 0.5083
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "juridical person (Q155076)",
+      "coverage": 0.6249,
+      "depth": 0.4375
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.6667,
+      "depth": 0.4125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9977,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9977,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "class (Q16889133)",
+      "coverage": 0.9932,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.7708,
+      "depth": 0.3458
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7029,
+      "depth": 0.3833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.986,
+      "depth": 0.2208
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.7557,
+      "depth": 0.35
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "country (Q6256)",
+      "coverage": 0.5267,
+      "depth": 0.475
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9928,
+      "depth": 0.1958
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9924,
+      "depth": 0.1958
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "object (Q488383)",
+      "coverage": 0.9918,
+      "depth": 0.1958
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "independent continuant (Q53617489)",
+      "coverage": 0.9995,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geographical feature (Q618123)",
+      "coverage": 0.9995,
+      "depth": 0.1875
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.766,
+      "depth": 0.3208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "class (Q16889133)",
+      "coverage": 0.995,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "territory (Q4835091)",
+      "coverage": 0.7721,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7032,
+      "depth": 0.35
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "geographic location (Q2221906)",
+      "coverage": 0.9876,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "state (Q7275)",
+      "coverage": 0.6008,
+      "depth": 0.4083
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.7039,
+      "depth": 0.3458
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9932,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9929,
+      "depth": 0.1625
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "object (Q488383)",
+      "coverage": 0.9923,
+      "depth": 0.1625
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.667,
+      "depth": 0.3458
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.7663,
+      "depth": 0.2875
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7035,
+      "depth": 0.3208
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7032,
+      "depth": 0.3208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "state (Q7275)",
+      "coverage": 0.6015,
+      "depth": 0.375
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group of humans (Q16334295)",
+      "coverage": 0.705,
+      "depth": 0.3125
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.756,
+      "depth": 0.2833
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "country (Q6256)",
+      "coverage": 0.5269,
+      "depth": 0.4083
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7663,
+      "depth": 0.2583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "political territorial entity (Q1048835)",
+      "coverage": 0.668,
+      "depth": 0.3125
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7038,
+      "depth": 0.2875
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7036,
+      "depth": 0.2875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7035,
+      "depth": 0.2833
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "human-geographic territorial entity (Q15642541)",
+      "coverage": 0.7571,
+      "depth": 0.25
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "country (Q6256)",
+      "coverage": 0.5272,
+      "depth": 0.375
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "system (Q58778)",
+      "coverage": 0.7258,
+      "depth": 0.2583
+    },
+    {
+      "domain": "taxon (Q16521)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.711,
+      "depth": 0.2583
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9936,
+      "depth": 0.0958
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9933,
+      "depth": 0.0958
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7667,
+      "depth": 0.225
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "object (Q488383)",
+      "coverage": 0.9926,
+      "depth": 0.0958
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.7666,
+      "depth": 0.2208
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "administrative territorial entity (Q56061)",
+      "coverage": 0.7046,
+      "depth": 0.25
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "system (Q58778)",
+      "coverage": 0.7262,
+      "depth": 0.225
+    },
+    {
+      "domain": "group or class of living things (Q21871294)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7113,
+      "depth": 0.225
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "collective entity (Q99527517)",
+      "coverage": 0.9954,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9951,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "object (Q488383)",
+      "coverage": 0.9942,
+      "depth": 0.0625
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial geographic entity (Q27096235)",
+      "coverage": 0.7678,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7041,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7038,
+      "depth": 0.2208
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9977,
+      "depth": 0.0333
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7669,
+      "depth": 0.1583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of living things (Q21871294)",
+      "coverage": 0.7052,
+      "depth": 0.1875
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "organization (Q43229)",
+      "coverage": 0.7049,
+      "depth": 0.1875
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "system (Q58778)",
+      "coverage": 0.7264,
+      "depth": 0.1583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "entity (Q35120)",
+      "coverage": 0.9996,
+      "depth": 0.0
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7116,
+      "depth": 0.1583
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "artificial object (Q16686448)",
+      "coverage": 0.7682,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "system (Q58778)",
+      "coverage": 0.7277,
+      "depth": 0.125
+    },
+    {
+      "domain": "entity (Q35120)",
+      "range": "group or class of physical objects (Q98119401)",
+      "coverage": 0.7127,
+      "depth": 0.125
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pid": "P2684",
+  "property_label": "Kijkwijzer rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "audiovisual work (Q2431196)",
+    "range": "Kijkwijzer rating category (Q23649978)",
+    "coverage": 1.0,
+    "depth": 0.7778
+  },
+  "skyline": [
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "Kijkwijzer rating category (Q23649978)",
+      "coverage": 1.0,
+      "depth": 0.7778
+    },
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "Kijkwijzer rating category (Q23649978)",
+      "coverage": 0.9997,
+      "depth": 0.7778
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "Kijkwijzer rating category (Q23649978)",
+      "coverage": 0.8909,
+      "depth": 0.7778
+    }
+  ]
+}

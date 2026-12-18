@@ -1,0 +1,33 @@
+{
+  "pid": "P12714",
+  "property_label": "tartan",
+  "tau": 0.5,
+  "n_candidates": 733,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "juridical person (Q155076)",
+    "range": "tartan (Q216797)",
+    "coverage": 0.5333,
+    "depth": 0.6619
+  },
+  "skyline": [
+    {
+      "domain": "juridical person (Q155076)",
+      "range": "tartan (Q216797)",
+      "coverage": 0.5333,
+      "depth": 0.6619
+    },
+    {
+      "domain": "administrative territorial entity (Q56061)",
+      "range": "subnational tartan (Q125471475)",
+      "coverage": 0.5,
+      "depth": 0.6333
+    },
+    {
+      "domain": "political territorial entity (Q1048835)",
+      "range": "tartan (Q216797)",
+      "coverage": 0.5,
+      "depth": 0.5952
+    }
+  ]
+}

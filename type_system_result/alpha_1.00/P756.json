@@ -1,0 +1,69 @@
+{
+  "pid": "P756",
+  "property_label": "removed feature",
+  "tau": 0.5,
+  "n_candidates": 77,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "MediaWiki release (Q21683658)",
+    "range": "software feature (Q4485156)",
+    "coverage": 0.9494,
+    "depth": 0.7738
+  },
+  "skyline": [
+    {
+      "domain": "MediaWiki release (Q21683658)",
+      "range": "software feature (Q4485156)",
+      "coverage": 0.9494,
+      "depth": 0.7738
+    },
+    {
+      "domain": "MediaWiki release (Q21683658)",
+      "range": "MediaWiki configuration setting (Q21481290)",
+      "coverage": 0.7443,
+      "depth": 0.8452
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "software feature (Q4485156)",
+      "coverage": 0.9544,
+      "depth": 0.6071
+    },
+    {
+      "domain": "MediaWiki release (Q21683658)",
+      "range": "property (Q937228)",
+      "coverage": 0.9772,
+      "depth": 0.5595
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "software feature (Q4485156)",
+      "coverage": 0.9544,
+      "depth": 0.5238
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "property (Q937228)",
+      "coverage": 0.9924,
+      "depth": 0.3929
+    },
+    {
+      "domain": "work (Q386724)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9949,
+      "depth": 0.3214
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "property (Q937228)",
+      "coverage": 0.9924,
+      "depth": 0.3095
+    },
+    {
+      "domain": "product (Q2424752)",
+      "range": "abstract entity (Q7048977)",
+      "coverage": 0.9949,
+      "depth": 0.2381
+    }
+  ]
+}

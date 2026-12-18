@@ -1,0 +1,27 @@
+{
+  "pid": "P505",
+  "property_label": "general manager",
+  "tau": 0.5,
+  "n_candidates": 3960,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "cycling team (Q1785271)",
+    "range": "human (Q5)",
+    "coverage": 0.8945,
+    "depth": 0.4
+  },
+  "skyline": [
+    {
+      "domain": "cycling team (Q1785271)",
+      "range": "human (Q5)",
+      "coverage": 0.8945,
+      "depth": 0.4
+    },
+    {
+      "domain": "cycling team season (Q53534649)",
+      "range": "human (Q5)",
+      "coverage": 0.6202,
+      "depth": 0.4333
+    }
+  ]
+}

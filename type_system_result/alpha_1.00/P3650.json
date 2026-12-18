@@ -1,0 +1,45 @@
+{
+  "pid": "P3650",
+  "property_label": "JMK film rating",
+  "tau": 0.5,
+  "n_candidates": 504,
+  "n_below_tau_removed": 0,
+  "winner": {
+    "domain": "moving image (Q10301427)",
+    "range": "JMK rating category (Q28732980)",
+    "coverage": 0.9996,
+    "depth": 0.6667
+  },
+  "skyline": [
+    {
+      "domain": "moving image (Q10301427)",
+      "range": "JMK rating category (Q28732980)",
+      "coverage": 0.9996,
+      "depth": 0.6667
+    },
+    {
+      "domain": "audiovisual work (Q2431196)",
+      "range": "JMK rating category (Q28732980)",
+      "coverage": 0.9996,
+      "depth": 0.6667
+    },
+    {
+      "domain": "film (Q11424)",
+      "range": "JMK rating category (Q28732980)",
+      "coverage": 0.9988,
+      "depth": 0.6667
+    },
+    {
+      "domain": "physical object (Q223557)",
+      "range": "JMK rating category (Q28732980)",
+      "coverage": 1.0,
+      "depth": 0.6
+    },
+    {
+      "domain": "collective entity (Q99527517)",
+      "range": "JMK rating category (Q28732980)",
+      "coverage": 1.0,
+      "depth": 0.5333
+    }
+  ]
+}
